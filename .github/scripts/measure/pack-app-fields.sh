@@ -54,7 +54,8 @@ fi
 # every changed file must have passed write-back: a "written" line for it
 while IFS= read -r f; do
   name=${f#apps/}
-  if ! grep -q "^$name written " "$res/write-back.txt"; then
+  # exact field match: app names are not regular expressions (uhk.agent has a dot)
+  if ! awk -v n="$name" '$1 == n && $2 == "written" {found=1} END {exit !found}' "$res/write-back.txt"; then
     echo "pack-app-fields: $f changed but write-back.txt has no 'written' line for it" >&2
     exit 1
   fi

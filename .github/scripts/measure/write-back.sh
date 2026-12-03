@@ -58,12 +58,12 @@ for app in $apps; do
     size_val[$app]=$(size_field "$rec" || true)
   fi
   raw=$(line_for "$res/requires-raw" "$app" || true)
-  if [ -n "$raw" ] || grep -q "^$app " "$res/requires-raw" 2>/dev/null; then
+  if [ -n "$raw" ] || awk -v a="$app" '$1 == a {found=1} END {exit !found}' "$res/requires-raw" 2>/dev/null; then
     tr ' ' '\n' <<< "$raw" | grep -v '^$' > "$work/raw-$app" || true
     probe=$(line_for "$res/probes" "$app" || true)
     fuse=$(_field_value fuse2 "${rec:-}" || echo no)
     ldd_missing=no
-    if [ -f "$res/static-missing" ] && grep -qx "$app" "$res/static-missing"; then ldd_missing=yes; fi
+    if [ -f "$res/static-missing" ] && grep -Fqx "$app" "$res/static-missing"; then ldd_missing=yes; fi
     req_words[$app]=$(requires_words "$work/raw-$app" "$probe" "$fuse" "$ldd_missing")
   fi
   cp "$file" "$work/orig/$app"
@@ -98,7 +98,7 @@ if [ "${#written[@]}" -gt 0 ]; then
 
   for app in "${!written[@]}"; do
     reason=""
-    if ! grep -qx "validate $app ok" "$work/check.txt"; then
+    if ! grep -Fqx "validate $app ok" "$work/check.txt"; then
       reason="validate-apps: $(grep -v '^$' "$work/log/validate-$app.txt" 2>/dev/null | tail -n 3 | tr '\n' ' ')"
     elif [ ! -s "$work/json/$app.json" ]; then
       reason="convert-app produced no JSON"

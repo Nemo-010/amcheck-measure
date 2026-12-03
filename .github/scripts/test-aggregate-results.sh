@@ -29,5 +29,20 @@ check "raw file has exactly one line per app" "2" "$(wc -l < results/requires-ra
 check "requires: one line per app" "2" "$(wc -l < results/requires | tr -d ' ')"
 check "probes: one line" "app-a opengl=yes vulkan=no" "$(cat results/probes)"
 
+# static-missing is latest-run-wins: an app flagged in run 1 and clean in run 2 is not listed
+cd "$work" || exit 1
+mkdir -p results/job-2/req-app-a
+: > results/job-2/req-app-a/requires-raw-app-a
+: > results/job-2/req-app-a/requires-app-a
+printf 'opengl=no vulkan=no\n' > results/job-2/req-app-a/probe-app-a
+git add -A && git commit -qm run2
+printf 'app-a\n' > results/static-missing   # run 1 flagged app-a (written by the previous run)
+git add -A && git commit -qm run1-state
+bash "$agg" >/dev/null 2>&1
+check "static-missing: app clean in this run is removed" "" "$(grep -x app-a results/static-missing 2>/dev/null)"
+mkdir -p results/job-3/req-app-a && printf 'libfoo.so.3\n' > results/job-3/req-app-a/requires-raw-app-a && printf 'foo3\n' > results/job-3/req-app-a/requires-app-a && : > results/job-3/req-app-a/static-missing-app-a
+bash "$agg" >/dev/null 2>&1
+check "static-missing: flagged again in a later run is listed" "app-a" "$(grep -x app-a results/static-missing 2>/dev/null)"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"

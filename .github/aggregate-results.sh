@@ -90,7 +90,12 @@ for ReqDir in results/req-* results/job-*/req-*; do
   if [ -f "$ReqDir/requires-raw-$reqapp" ]; then
     upsert_line results/requires-raw "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/requires-raw-$reqapp")"
   fi
-  # the app's ldd check found missing libraries (results/static-missing: one app per line)
+  # results/static-missing: one app per line, latest run wins. The app was measured
+  # in this run, so its line is replaced: removed, then added back if the ldd check
+  # found missing libraries this time.
+  if [ -f results/static-missing ]; then
+    awk -v a="$reqapp" '$0 != a' results/static-missing > results/static-missing.tmp && mv results/static-missing.tmp results/static-missing
+  fi
   if [ -e "$ReqDir/static-missing-$reqapp" ]; then
     printf '%s\n' "$reqapp" >> results/static-missing
   fi

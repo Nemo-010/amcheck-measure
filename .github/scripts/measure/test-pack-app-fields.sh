@@ -44,6 +44,15 @@ mkdir -p "$work/r4"; printf 'zk rejected: test\n' > "$work/r4/write-back.txt"
 bash "$here/pack-app-fields.sh" "$s4" "$work/r4" "$work/o4" >/dev/null 2>&1; rc=$?
 check "planted: changed file not marked written is refused" "1" "$rc"
 
+# planted: app names are not regular expressions. "uhk.agent" is changed but only
+# "uhkXagent" is marked written: a regex match would pass the dot as "any character".
+s6="$work/s6"; mkdir -p "$s6/apps"; git -C "$s6" init -q && git -C "$s6" config user.email t@t && git -C "$s6" config user.name t
+cp "$src/zk" "$s6/apps/uhk.agent"; cp "$src/zk" "$s6/apps/uhkXagent"; git -C "$s6" add -A && git -C "$s6" commit -qm base
+printf '# SIZE: 1 2\n' >> "$s6/apps/uhk.agent"
+mkdir -p "$work/r6"; printf 'uhkXagent written size=1 2 requires=-\n' > "$work/r6/write-back.txt"
+bash "$here/pack-app-fields.sh" "$s6" "$work/r6" "$work/o6" >/dev/null 2>&1; rc=$?
+check "regex-like name: uhk.agent is not covered by uhkXagent" "1" "$rc"
+
 # planted: a file outside apps/ changed is not packed (only apps/ is looked at)
 s5="$work/s5"; mksite "$s5"
 echo x >> "$s5/README.md"; printf '# SIZE: 11082007 19434125\n' >> "$s5/apps/zk"
