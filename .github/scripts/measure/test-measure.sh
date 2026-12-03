@@ -80,6 +80,32 @@ MEASURE_REAL=/usr/bin/wget MEASURE_DLOG="$work/dlog-old" PATH="$shimdir:$PATH" w
 check "shim records a file whose mtime is old (wget keeps server time)" "4321	./old.bin	wget" "$(cat "$work/dlog-old" 2>/dev/null | head -1)"
 cd "$here" || exit 1
 
+# downloads that land in subdirectories (the shim used to see only the top level)
+mkdir -p "$work/sub-t1" && cd "$work/sub-t1" || exit 1
+MEASURE_REAL=/usr/bin/wget MEASURE_DLOG="$work/dlog-sub1" PATH="$shimdir:$PATH" wget -q -P sub http://127.0.0.1:18765/dl/payload.tar.xz
+check "wget -P sub: recorded once, under sub" "12345	./sub/payload.tar.xz	wget|1" "$(cat "$work/dlog-sub1" 2>/dev/null | paste -sd'|' -)|$(wc -l < "$work/dlog-sub1" 2>/dev/null | tr -d ' ')"
+mkdir -p "$work/sub-t2/sub" && cd "$work/sub-t2/sub" || exit 1
+MEASURE_REAL=/usr/bin/curl MEASURE_DLOG="$work/dlog-sub2" PATH="$shimdir:$PATH" curl -fsS -o out.bin http://127.0.0.1:18765/dl/payload.tar.xz
+check "cd sub, then curl -o out.bin: recorded from inside sub" "12345	./out.bin	curl" "$(cat "$work/dlog-sub2" 2>/dev/null | head -1)"
+mkdir -p "$work/sub-t3" "$work/outside" && cd "$work/sub-t3" || exit 1
+MEASURE_REAL=/usr/bin/curl MEASURE_DLOG="$work/dlog-sub3" PATH="$shimdir:$PATH" curl -fsS -o "$work/outside/abs.bin" http://127.0.0.1:18765/dl/payload.tar.xz
+check "curl -o to an absolute path outside cwd: recorded" "12345	$work/outside/abs.bin	curl" "$(cat "$work/dlog-sub3" 2>/dev/null | head -1)"
+mkdir -p "$work/sub-t4" && cd "$work/sub-t4" || exit 1
+MEASURE_REAL=/usr/bin/wget MEASURE_DLOG="$work/dlog-sub4" PATH="$shimdir:$PATH" wget -q -P a/b/c http://127.0.0.1:18765/dl/payload.tar.xz
+check "wget -P a/b/c: nested directory recorded once" "12345	./a/b/c/payload.tar.xz	wget|1" "$(cat "$work/dlog-sub4" 2>/dev/null | paste -sd'|' -)|$(wc -l < "$work/dlog-sub4" 2>/dev/null | tr -d ' ')"
+cd "$here" || exit 1
+
+# wget -o is a log file, not a download: it must not be recorded as one
+mkdir -p "$work/sub-t5" && cd "$work/sub-t5" || exit 1
+MEASURE_REAL=/usr/bin/wget MEASURE_DLOG="$work/dlog-sub5" PATH="$shimdir:$PATH" wget -q -o wget.log -O got.bin http://127.0.0.1:18765/dl/payload.tar.xz
+check "wget -o log.txt is not counted; -O got.bin is the only record" "12345	./got.bin	wget|1" "$(cat "$work/dlog-sub5" 2>/dev/null | paste -sd'|' -)|$(wc -l < "$work/dlog-sub5" 2>/dev/null | tr -d ' ')"
+cd "$here" || exit 1
+
+# measure-app warns when a measured app shows no logged download
+mkdir -p "$root/nodl-app" && printf 'x\n' > "$root/nodl-app/nodl-app"
+warn=$(bash "$here/measure-app.sh" "$root" nodl-app nodl-app "$work/dlog-empty" "$work/rec-nodl" 2>&1 >/dev/null)
+check "no logged download: measure-app warns" "yes" "$(printf '%s' "$warn" | grep -q 'no logged download' && echo yes || echo no)"
+
 # planted defect: a shim whose real binary is missing must fail, not pass through silently
 MEASURE_REAL="$work/no-such-binary" MEASURE_DLOG="$work/dlog-x" "$here/download-shim.sh" >/dev/null 2>&1
 check "shim refuses a missing real binary (exit 127)" "127" "$?"

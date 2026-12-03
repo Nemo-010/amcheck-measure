@@ -31,6 +31,11 @@ dload=0
 if [ -s "$dlog" ]; then
   dload=$(awk -F'\t' 'BEGIN{m=0} $1+0>m {m=$1+0} END{print m}' "$dlog")
 fi
+if [ ! -s "$dlog" ]; then
+  # no download was logged: the app fetched with a tool the shim does not see,
+  # or did not download. SIZE is then omitted for it.
+  echo "measure-app: no logged download for $app (SIZE omitted)" >&2
+fi
 
 # AppImage: scan top-level regular files, in name order
 here_dir=$(cd "$(dirname "$0")" && pwd)
