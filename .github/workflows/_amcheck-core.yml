@@ -629,6 +629,7 @@ jobs:
             results/requires-raw
             results/probes
             results/static-missing
+            results/run-apps
             results/excluded
 
       - name: "Show results"
@@ -742,7 +743,8 @@ jobs:
           persist-credentials: false
 
       - name: "Write fields 📝"
-        run: bash amcheck/.github/scripts/measure/write-back.sh site results
+        # only the apps measured in this run: the archive is per-run
+        run: bash amcheck/.github/scripts/measure/write-back.sh site results results/run-apps
 
       - name: "Pack fields 📦"
         env:

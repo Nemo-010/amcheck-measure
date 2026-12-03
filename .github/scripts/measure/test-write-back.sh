@@ -66,5 +66,16 @@ for f in 007-nightfire-remastered zk fx-gl; do
   check "validate-apps passes: $f" "ok" "$(docker run --rm -v "$site":/site -w /site --entrypoint sh "$image" -c "pla-site-tool -i apps/$f validate-apps >/dev/null 2>&1 && echo ok || echo fail")"
 done
 
+# per-run: with a run-apps file, only the listed apps are written
+site2="$work/site2"; mkdir -p "$site2/apps"
+cp "$site_src/007-nightfire-remastered" "$site2/apps/007-nightfire-remastered"
+cp "$site_src/zk" "$site2/apps/zk"
+res2="$work/results2"; rm -rf "$res2"; cp -r "$res" "$res2"
+printf '007-nightfire-remastered\n' > "$work/run-apps"
+(cd "$work" && SITE_TOOL_IMAGE="$image" bash "$here/write-back.sh" site2 results2 run-apps > "$work/run2.txt" 2>&1)
+check "per-run: listed app written" "1" "$(grep -c '^# SIZE' "$site2/apps/007-nightfire-remastered")"
+check "per-run: unlisted app left unchanged" "same" "$(cmp -s "$site_src/zk" "$site2/apps/zk" && echo same || echo changed)"
+check "per-run: manifest has no line for the unlisted app" "0" "$(grep -c '^zk ' "$res2/write-back.txt")"
+
 [ "$fail" -eq 0 ] && echo "all write-back tests passed"
 exit "$fail"

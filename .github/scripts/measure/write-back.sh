@@ -16,8 +16,8 @@ here=$(cd "$(dirname "$0")" && pwd)
 # shellcheck source=fields.sh
 . "$here/fields.sh"
 
-if [ "$#" -ne 2 ]; then
-  echo "usage: write-back.sh <site-root> <results-dir>" >&2
+if [ "$#" -ne 2 ] && [ "$#" -ne 3 ]; then
+  echo "usage: write-back.sh <site-root> <results-dir> [run-apps-file]" >&2
   exit 2
 fi
 site=$1 res=$2
@@ -44,7 +44,18 @@ line_for() {  # line_for <file> <app> -> the rest of the line after the app name
   awk -v a="$a" '$1 == a { sub(/^[^ ]+ ?/, ""); print; found=1; exit } END { exit !found }' "$f"
 }
 
+# Optional third argument: the apps measured in this run (results/run-apps). Only
+# those are written, so the archive holds this run's changes and nothing else.
+# Without it every measured app in the results is written (cumulative).
+run_filter=${3:-}
+if [ -n "$run_filter" ]; then
+  [ -f "$run_filter" ] || { echo "write-back: no run-apps file $run_filter" >&2; exit 1; }
+  run_filter=$(cd "$(dirname "$run_filter")" && pwd)/$(basename "$run_filter")
+fi
 apps=$( { awk '{print $1}' "$res/sizes" 2>/dev/null; awk '{print $1}' "$res/requires-raw" 2>/dev/null; } | sort -u)
+if [ -n "$run_filter" ]; then
+  apps=$(printf '%s\n' $apps | grep -Fxf "$run_filter" || true)
+fi
 [ -n "$apps" ] || { echo "write-back: nothing measured in $res" | tee -a "$manifest"; exit 0; }
 
 declare -A size_val req_words written

@@ -53,5 +53,17 @@ check "sized: one line per app with a size record" "app-a app-b" "$(paste -sd' '
 check "sized: kept across the results reset" "yes" "$(test -f results/sized && echo yes)"
 check "sized: no duplicate lines" "2" "$(wc -l < results/sized | tr -d ' ')"
 
+# run-apps: this run's apps only. An app measured in an earlier run stays in
+# sizes but must not be in run-apps.
+cd "$work" || exit 1
+printf 'old-app dload=1 install=2 appimage=no ai_file=- ai_bytes=- fuse2=no\n' >> results/sizes
+git add -A && git commit -qm old-app-in-results
+mkdir -p results/job-9 && printf 'new-app dload=5 install=6 appimage=no ai_file=- ai_bytes=- fuse2=no\n' > results/job-9/size-new-app
+bash "$agg" >/dev/null 2>&1
+check "run-apps: only the app measured in this run" "new-app" "$(paste -sd' ' results/run-apps)"
+check "run-apps: the older app is still in sizes" "yes" "$(grep -q '^old-app ' results/sizes && echo yes)"
+bash "$agg" >/dev/null 2>&1
+check "run-apps: empty when nothing was measured" "" "$(cat results/run-apps)"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"

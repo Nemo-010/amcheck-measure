@@ -60,11 +60,15 @@ for LogFile in results/out-* results/job-*/out-*; do
   rm -f "$LogFile" "$jobdir/log-$appname" "$jobdir/ok-$appname" "$jobdir/skip-$appname"
 done
 sort -u results/tested -o results/tested
+# Apps measured in THIS run: results/run-apps, written after the rebuild below.
+# Not kept across runs, so it holds this run's apps only.
+run_apps_tmp=$(mktemp)
 # Size records from measured runs (one line per app, latest run wins).
 # Consumed here, before results/ is rebuilt below.
 for SizeFile in results/size-* results/job-*/size-*; do
   [ -f "$SizeFile" ] || continue
   sizeapp=$(awk '{print $1; exit}' "$SizeFile")
+  echo "$sizeapp" >> "$run_apps_tmp"
   if [ -f results/sizes ]; then awk -v a="$sizeapp" '$1 != a' results/sizes > results/sizes.tmp && mv results/sizes.tmp results/sizes; fi
   cat "$SizeFile" >> results/sizes
   rm -f "$SizeFile"
@@ -89,6 +93,7 @@ upsert_line() {  # upsert_line <file> <app> <line>
 for ReqDir in results/req-* results/job-*/req-*; do
   [ -d "$ReqDir" ] || continue
   reqapp=${ReqDir##*/req-}
+  echo "$reqapp" >> "$run_apps_tmp"
   if [ -f "$ReqDir/requires-$reqapp" ]; then
     upsert_line results/requires "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/requires-$reqapp")"
   fi
@@ -121,8 +126,11 @@ mkdir -p results
 for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing; do
   [ -f "/tmp/keep-$f" ] && cp "/tmp/keep-$f" "results/$f"
 done
+# results/run-apps: the apps this run measured, sorted, one per line (may be empty)
+LC_ALL=C sort -u "$run_apps_tmp" | grep -v '^$' > results/run-apps || : > results/run-apps
+rm -f "$run_apps_tmp"
 git add -A results
-if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' | grep -q '^A '; then
+if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' -e 'results/run-apps$' | grep -q '^A '; then
   echo "unexpected new tracked file under results/"
   exit 1
 fi
