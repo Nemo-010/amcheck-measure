@@ -1,2 +1,458 @@
 007-nightfire-remastered Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+trae-workbuddy-switch EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trailinspector EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trajectory EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trans 
+transcribeaiui Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+transcriptionsuite Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+transcritorio EGL1 GL1 avcodec59 avcodec60 avdevice59 avdevice60 avdevice61 avfilter10 avfilter8 avfilter9 avformat59 avformat60 avutil57 avutil58 drm2 pcsclite1 sox swresample4 swscale6 swscale7 wayland-client wayland-cursor wayland-egl1 wayland-server
+transel gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 xdo3
+transfernow Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+transformer 
+transgentic Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+transit asound2
+transkit-desktop EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz
+translation Xcomposite1 Xdamage1 Xfixes3 Xrandr2 Xt6 asound2 atk-1.0 atk-bridge-2.0 atspi c.musl-x86_641 cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pulse pulse-simple smime3
+translation-overlay Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+translatium Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+translator EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+translatorhoi4 
+transmission-electron-gui Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+transmission-gtk 
+transmission-qt 
+transmissionic Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tranzit EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+travel-agent Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+traycer Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tree-monk Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tree-todo EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+treeix EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+treesheets SM6 fribidi harfbuzz wayland-client
+trelby 
+trellis EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trellis-card EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trenchbroom EGL1 GL1 GLX OpenGL X11-xcb1
+trenino EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trezor-suite Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi c.musl-x86_641 cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+trgui-ng EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz
+triaevum GL1 vulkan1
+triagem-touch X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo2 cups2 dbus-glib-12 gdk-x11-2.0 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-x11-2.0 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+trial-submission-studio 
+tributary EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+trifa-material 
+trilium Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+trim Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+trinity-desktop X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3 xcb-dri3
+trip-viewer EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trndi Qt6Pas6 curl4
+tron Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tron-terminal 
+tronbrowser-dev 
+tropy Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 vips-cpp42 vips42
+troupe Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+trove EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+trs-launcher EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+tsm-app-linux EGL1 GL1 Qt6EglFsKmsGbmSupport6 Qt6WaylandCompositorIviapplication6 Qt6WaylandCompositorPresentationTime6 Qt6WaylandCompositorWLShell6 Qt6WaylandCompositorXdgShell6 X11-xcb1 Xcomposite1 Xdamage1 Xfixes3 Xi6 Xrandr2 Xtst6 asound2 atk-1.0 atomic1 cairo-gobject2 cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gssapi_krb52 gthread-2.0 gtk-3 mimerapi mysqlclient21 nspr4 nss3 nssutil3 odbc2 pango-1.0 pangocairo-1.0 pcsclite1 plc4 plds4 pq5 pulse smime3 speechd2 wayland-client wayland-cursor wayland-egl1 wayland-server xcb-dri3 xcb-glx xcb-randr xcb-sync1 xcb-xfixes xkbfile1 xshmfence1
+tsmuxer GL1 glib-2.0 harfbuzz
+tsukuyomi Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tsumugi EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+tt X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+tterm EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+ttrpg-convert-cli-ui EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+tts-now Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ttth X11-xcb1 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+tty7 
+ttyper 
+tube-ultimate-player EGL1 GL1 drm2 wayland-client
+tube2go EGL1 GL1 Qt53DAnimation5 Qt53DCore5 Qt53DExtras5 Qt53DInput5 Qt53DLogic5 Qt53DQuick5 Qt53DQuickScene2D5 Qt53DRender5 Qt5Gamepad5 Qt5Pdf5 drm2 gbm1 gstallocators-1.0 gstapp-1.0 gstaudio-1.0 gstbase-1.0 gstpbutils-1.0 gstreamer-1.0 gstvideo-1.0 odbc2 pq5 pulse-mainloop-glib speechd2
+tubefast asound2
+tubeglass asound2
+tucano Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gomp1 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tuck EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+tuck-filemanager 
+tuff Xcomposite1 Xdamage1 Xfixes3 Xrandr2 Xt6 asound2 atk-1.0 atk-bridge-2.0 atspi c c.musl-x86_641 cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 wayland-client
+tuim 
+tuma EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+tumblr-downloader-gui GL1 glib-2.0
+tumblr-scraper Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo2 cups2 dbus-glib-12 gdk-x11-2.0 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-x11-2.0 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+tunarrtube Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi gbm1 gio-2.0 glib-2.0 gobject-2.0 nspr4 nss3 nssutil3
+tunelle Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tunepack X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+tunneldock EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+tunor lttng-ust
+tur-tauri EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+tura EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+turbo-decky- 
+turbo-reader EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+turborec 
+turbowarp Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+turing-ce 
+turnout EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+turtlesintimereshelled X11-xcb1 wayland-client
+turtletracer Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+turul-app Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tusk X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+tusk-gnome 
+tutabridge EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+tutanota Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tux-manager EGL1 GLX OpenGL harfbuzz
+tuxfootball 
+tuxlink EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz usb-1.0
+tuxplorer config11 sixel1
+tuxpuck 
+tuxrgb glib-2.0 harfbuzz pipewire-0.3
+tuxtalk wayland-client
+tuxundl 
+tuzi-switch EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+tvbox-desktop EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+tvhplayer EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz usb-1.0 wayland-client xcb-dri3
+twake Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 xshmfence1
+tweakphp Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tweaks-for-cosmic 
+tweaksophia X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+tweet-tray X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo2 cups2 dbus-glib-12 gdk-x11-2.0 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-x11-2.0 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+twetter X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo2 cups2 dbus-glib-12 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+twig Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+twindesk Xcomposite1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+twinmap-forever Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi c.musl-x86_641 cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+twinova EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+twinsanityevolved EGL1 GL1 GLX OpenGL X11-xcb1
+twinverse 
+twirchat 
+twistedharnessdesigner EGL1 GL1 GLX OpenGL X11-xcb1
+twitch-drops-miner EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+twitch-miner EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+twitch-retold Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+twitch-wrapper X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xft2 Xi6 Xrandr2 Xss1 Xtst6 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+txdedit EGL1 GL1 GLX OpenGL X11-xcb1
+typability EGL1 GL1 GLX OpenGL X11-xcb1 drm2 fribidi gbm1 harfbuzz
+typefree EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+typer EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+typewriter-nocturne Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+typex2-recomp EGL1 GL1 GLX GLdispatch gbm1 wayland-client xcb-dri3
+typioca 
+typos EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+typsastra EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+typst-ide EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+tysa Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tyslin-studio Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+tyutool EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+u-download EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+u1-filament-automation EGL1 GL1 drm2 pulse wayland-client wayland-cursor wayland-egl1 wayland-server xcb-dri3
+u2-cht X11-xcb1 asound2 drm2 gbm1 harfbuzz wayland-client
+u3-cht drm2 gbm1
+uad-ng 
+uartx EGL1 GLX OpenGL harfbuzz
+ubiquity EGL1 GLX drm2 fribidi gbm1 harfbuzz thai
+ubports-installer Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 usb-1.0
+ubuntu-macos-theme 
+udcalc GL1 ICE6 SM6 lcms22
+udcap-control EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 wayland-client wayland-cursor wayland-egl1 wayland-server
+udeler-reborn Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+uefitool 
+ueli Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ufc3mons X11-xcb1 wayland-client
+uhk.agent Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+uivonim Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 xshmfence1
+ulbox360 Qt6Core6 Qt6Gui6 Qt6Widgets6 fuse34
+ultima5 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ultimate-discord-selfbot EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+ultimate-nag52-config-app 
+ultimate-video-tool Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ultimate64-manager asound2
+ultimatter EGL1 GL1 X11-xcb1 drm2 gbm1 harfbuzz wayland-client
+ultimavless Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ultra-tracker Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ultra-tv Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ultracombo 
+ultragrid EGL1 GL1 GLX GLdispatch X11-xcb1 asound2 drm2 harfbuzz
+ultralytics-lite EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+ultrascreen Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+ultrastarkaraokemaker EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+ultraview EGL1 GL1 asound2
+umani EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+umbrage EGL1 GL1 X11-xcb1 wayland-client wayland-egl1
+umlcraft 
+umless asound2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gomp1 gtk-3 javascriptcoregtk-4.1 soup-3.0 webkit2gtk-4.1
+ums Xi6 Xtst6 asound2
+unbagrnd EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unchained 
+uncov 
+uncso2 EGL1 GL1 GLX OpenGL X11-xcb1
+undertaker141 GL1
+undertale-spaghetti-project lttng-ust
+underworld-exhumed 
+unfocus EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+ungoogled-chromium Qt5Core5 Qt5Gui5 Qt5Widgets5 Qt6Core6 Qt6Gui6 Qt6Widgets6 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 nspr4 nss3 nssutil3 pango-1.0 smime3
+uni-switch EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+unicorn-overlord 
+unifi-access-orchestrator Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+unified-auctions-ui Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+unifyterm 
+unilaunch 
+unioncrax-direct Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+unishellect 
+unisic EGL1 GL1 GLX X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz jack pipewire-0.3 usb-1.0 wayland-client wayland-cursor wayland-egl1 xcb-dri3
+unison-editor EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unissh EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+unitctrl EGL1 GLX OpenGL harfbuzz pulse pulse-simple
+unity secret-1
+unityhub 
+universal-session-viewer Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+universial-file-converter Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+university-helper EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unkai-mail EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unleashedrecomp 
+unlimotion 
+unlocr EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unnamed-sdvx-clone 
+unofficial-homestuck-collection X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3 xcb-dri3
+unreal-ng EGL1 GL1 GLX OpenGL X11-xcb1
+unrealeasypackage EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unreallauncher Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+unreel X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+unseen Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+unshuffle EGL1 GL1 drm2 wayland-client wayland-cursor wayland-egl1
+unsloth-desktop EGL1 GL1 X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xinerama1 Xrandr2 drm2 fribidi gbm1 harfbuzz nghttp214 wayland-client wayland-cursor wayland-egl1 wayland-server
+unstream EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+unsub EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+unterm fribidi harfbuzz wayland-client
+unveil 
+unwall 
+unyo GL1 X11-xcb1 asound2 atk-1.0 cairo-gobject2 cairo2 drm2 epoxy gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 harfbuzz pango-1.0 pangocairo-1.0 pulse wayland-client
+uo-outlands 
+up2b EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+updainium EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+updatedeployqt Qt5Core5 Qt5Gui5 Qt5Network5 Qt5Widgets5 Qt5XcbQpa5
+upgit 
+upload-iasd EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+upnote Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+upnotes Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 xshmfence1
+upscayl Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gomp1 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+urbanterror SDL-1.2
+urbudget EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+usage-monitor EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+usageatlas Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+usagebar-tauri EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+usagedeck EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+usbsid-configtool 
+usdx GL1
+usg EGL1 GL1 X11-xcb1 Xrandr2 atk-1.0 cairo-gobject2 cairo2 drm2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gssapi_krb52 gthread-2.0 gtk-3 ldap2 mimerapi odbc2 pango-1.0 pangocairo-1.0 pulse wayland-client wayland-cursor wayland-egl1 xcb-glx xcb-randr xcb-sync1 xcb-xfixes
+utool EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+utsuwa EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+uv 
+uvtools lttng-ust
+uwufetch 
+uxnan EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+uyou Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+uzdoom asound2
+v-swift EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+v2link-client EGL1 GL1 X11-xcb1 drm2 wayland-client
+v2net EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+v2ray-rs fribidi harfbuzz wayland-client
+v2rayx Imlib21 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 giblib1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vacs EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+vacuumtube Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vail-zoomer EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz
+vailabel-studio EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+valen Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 nspr4 nss3 nssutil3 pango-1.0 smime3
+valeronoi EGL1 GL1 GLX OpenGL X11-xcb1
+vandalhearts-pcport GL1 X11-xcb1 asound2 drm2 gbm1 wayland-client
+vandcloud fribidi harfbuzz wayland-client
+vanehub-ai EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz
+vanta-dota2-hub Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vantage X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo-gobject2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 pango-1.0 pangocairo-1.0
+vapour Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vapourbox atk-1.0 cairo-gobject2 cairo2 epoxy gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 harfbuzz pango-1.0 pangocairo-1.0 wayland-client wayland-egl1
+vapourkit-nightly Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+varda GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz jack pipewire-0.3 usb-1.0 vulkan1 wayland-client xcb-dri3
+varia 
+varlens Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vars Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+varve EGL1 GL1 drm2 gbm1 wayland-client wayland-cursor wayland-egl1 wayland-server
+vasya-go-to-home asound2
+vaulted-money Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vaultite Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vaultsync lttng-ust
+vayu Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vbcdr-electron Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vcad EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vcard-studio atk-1.0 cairo2 gdk-x11-2.0 gdk_pixbuf-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gthread-2.0 gtk-x11-2.0 pango-1.0
+vcc 
+vcloudcam GL1 asound2 drm2 xcb-dri3
+vcmi 
+vcop3-recomp 
+vcraft EGL1 GL1 SDL2-2.0
+vcw EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+vda5050-visualizer Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vde-dataset-viewer Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vdpi EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+ve-foundry-client Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vease Xcomposite1 Xdamage1 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 xcb-dri2 xcb-dri3
+vechain X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+vectile EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vector EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+vectorcraft 
+ved 
+veditor Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vega-desktop EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vegha 
+vegord Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+veil EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vela EGL1 Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 fribidi gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 harfbuzz lcms22 nspr4 nss3 nssutil3 pango-1.0 pulse smime3 va-drm2 va2 vdpau1
+velashell lttng-ust
+veld Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vellium Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vellora EGL1 GL1 X11-xcb1
+vellum EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vellumstyle EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+velo EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+velocity-bridge EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+velopopuli EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+velorn Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+veloxdb EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+velq EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+velta EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+veluna EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz jack pipewire-0.3 usb-1.0 wayland-client xcb-dri3
+venera-next EGL1 GL1 drm2 gbm1
+venerax EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vengi asound2 drm2 gbm1
+ventic EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+venture EGL1 GL1 X11-xcb1 drm2 gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+venture-unknownsourceedition 
+venturi asound2
+venvstudio EGL1 GL1 drm2 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+veracrypt atk-1.0 cairo-gobject2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gthread-2.0 gtk-3 pango-1.0 pangocairo-1.0 pangoft2-1.0
+verba EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+verdent-account-manager EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+verdent-token-mng EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+verdite1 
+vergeslim Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 secret-1 smime3 xshmfence1
+veritypdf EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vermouth EGL1 GLX OpenGL harfbuzz wayland-client
+veronica EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+versadown EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+versekit 
+verso EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+verso-notes Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vertexlauncher EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+verto X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+verun EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+verzeta-studio EGL1 GL1 GLX OpenGL X11-xcb1 asound2 drm2 gbm1 wayland-client xcb-dri3
+veskforge EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vesktop Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vespera EGL1 GL1 GLX OpenGL X11-xcb1
+vessel-browser Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+veyamux EGL1 GLX OpenGL X11-xcb1 drm2 fribidi harfbuzz va-drm2 va-x112 va2 vulkan1
+veyndesk EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vfinder EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vgmtrans GL1 harfbuzz
+vi-ime 
+via Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+via-desktop Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vial EGL1 GL1 Qt5EglFSDeviceIntegration5 X11-xcb1 Xi6 atk-1.0 cairo-gobject2 drm2 gdk-3 gdk_pixbuf-2.0 gio-2.0 gtk-3 harfbuzz usb-1.0
+vibe-assistant EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vibe-desktop Xcomposite1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi c.musl-x86_641 cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibe-pet Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibe-shot Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibe-station EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vibe-tree Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibe-typer EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client
+vibe3d GL1 wayland-client
+vibearound EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vibebasic EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vibecad /home/runner/work/vibecad/vibecad/package/rattler-build/.pixi/envs/default/lib/libsqlite3 Qt63DAnimation6 Qt63DCore6 Qt63DExtras6 Qt63DInput6 Qt63DLogic6 Qt63DRender6 Qt6Charts6 Qt6DataVisualization6 Qt6Graphs6 Qt6GraphsWidgets6 Qt6Multimedia6 Qt6MultimediaWidgets6 Qt6Quick3D6 Qt6SpatialAudio6 drm2
+vibecheck EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vibeclip-pro EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vibeconf-app Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibecrew Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibedstudio Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibehub EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vibemux EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vibeprint-studio 
+viber EGL1 GL1 ICE6 SM6 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client xcb-dri3
+vibeshell EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vibex Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibeyard Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vibez asound2
+vibrante-node EGL1 GL1 Qt53DAnimation5 Qt53DCore5 Qt53DExtras5 Qt53DInput5 Qt53DLogic5 Qt53DQuick5 Qt53DQuickScene2D5 Qt53DRender5 Qt5Bodymovin5 Qt5Gamepad5 Qt5Pdf5 Qt5WebEngine5 Qt5WebEngineCore5 X11-xcb1 Xcomposite1 asound2 cups2 drm2 glib-2.0 gobject-2.0 gssapi_krb52 gstallocators-1.0 gstapp-1.0 gstaudio-1.0 gstbase-1.0 gstpbutils-1.0 gstreamer-1.0 gstvideo-1.0 gthread-2.0 odbc2 pq5 pulse pulse-mainloop-glib speechd2 wayland-client wayland-cursor wayland-egl1 xcb-glx xcb-randr xcb-sync1 xcb-xfixes
+vice 
+vicelauncher 
+vici Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vicinae EGL1 GLX OpenGL X11-xcb1 wayland-client
+vicu Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vid-translate EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client wayland-cursor wayland-egl1 wayland-server
+vidbee Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vidboards Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vidcutter EGL1 GL1 asound2 cairo2 drm2 fribidi gbm1 gio-2.0 glib-2.0 gobject-2.0 gssapi_krb52 harfbuzz jack ndr-krb5pac pango-1.0 pangocairo-1.0 usb-1.0
+video-helper Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi avcodec60 avdevice60 avfilter9 avformat60 avutil58 cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 postproc57 smime3 swresample4 swscale7
+video-hub Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+video-trimmer 
+video-uniquifier clntsh231 drm2 mimerapi pcsclite1 speechd2 wayland-client wayland-cursor wayland-egl1
+video2x X11-xcb1 asound2 drm2 fribidi harfbuzz vulkan1 xcb-dri3
+videojanai cuda1 cudart13 lttng-ust nvinfer11
+videomass EGL1 GL1 SM6 Xcursor1 Xi6 Xinerama1 Xrandr2 Xss1 Xtst6 Xxf86vm1 asound2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gstreamer-1.0 gstvideo-1.0 gtk-3 javascriptcoregtk-4.018 notify4 pango-1.0 pangocairo-1.0 pangoft2-1.0 pulse tiff5 wayland-client wayland-cursor wayland-egl1 webkit2gtk-4.037
+videoswarm Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vidmask GL1 ICE6 SM6 Xft2 Xss1 avcodec58 avdevice58 avfilter7 avformat58 avutil56 gdbm6 glib-2.0 gthread-2.0 nsl2 postproc55 sqlite3 swresample3 swscale5 tirpc3 v4l2
+vieb Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+viewskater 
+vifm 
+vigad Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vigia-ai Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vigil Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pcsclite1 secret-1 smime3 tss2-esys tss2-mu tss2-tctildr
+vigil-at-home Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vigil-cli Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vigils EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vikunja Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vilauncher EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vimeflow Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vimeo-dl 
+vimma X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo-gobject2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 pango-1.0 pangocairo-1.0
+vinela EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vintage-radio-desktop EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+vinylflowplus 
+viper Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+viper-browser GL1 asound2 drm2 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 harfbuzz keyutils1 nss3 nssutil3 pango-1.0 pangocairo-1.0
+viplestream EGL1 GLX OpenGL X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz wayland-client xcb-dri3
+vipster EGL1 GL1 crypto11 gdbm3 gdbm_compat3 glib-2.0 ncursesw5 panelw5 readline6 sqlite3 ssl11 tcl8.6 tinfo5 tk8.6
+vircadia GL1 GLX OpenGL cups2 drm2 gdk-3 gtk-3 harfbuzz mysqlclient21 nss3 nssutil3 odbc2 pango-1.0 pq5 sybdb5 tiff5 xcb-glx
+virt-manager 
+virtaudio gbm1 input10
+virtscreen EGL1 GL1 Qt53DAnimation5 Qt53DCore5 Qt53DExtras5 Qt53DInput5 Qt53DLogic5 Qt53DQuick5 Qt53DQuickScene2D5 Qt53DRender5 Qt5EglFSDeviceIntegration5 Qt5EglFsKmsSupport5 Qt5Gamepad5 Qt5MultimediaGstTools5 Qt5MultimediaQuick5 Qt5TextToSpeech5 Qt5WaylandClient5 Qt5WaylandCompositor5 Qt5WebView5 X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 Xtst6 asound2 atk-1.0 cairo-gobject2 cairo2 cups2 drm2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gstapp-1.0 gstaudio-1.0 gstbase-1.0 gstpbutils-1.0 gstreamer-1.0 gstvideo-1.0 gthread-2.0 gtk-3 mysqlclient18 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 plc4 plds4 pq5 pulse pulse-mainloop-glib smime3 speechd2 wayland-client wayland-cursor wayland-egl1 wayland-server xcb-glx
+virtual-display Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+virtual-mic-soundboard EGL1 GL1 Qt63DAnimation6 Qt63DCore6 Qt63DExtras6 Qt63DInput6 Qt63DLogic6 Qt63DQuick6 Qt63DQuickScene2D6 Qt63DQuickScene3D6 Qt63DRender6 Qt6EglFsKmsGbmSupport6 Qt6EglFsKmsSupport6 Qt6QmlCompiler6 Qt6QmlCore6 Qt6QmlLocalStorage6 Qt6QmlNetwork6 Qt6QmlXmlListModel6 Qt6Quick3DParticleEffects6 Qt6QuickControls2FluentWinUI3StyleImpl6 Qt6QuickShapesDesignHelpers6 Qt6QuickVectorImageHelpers6 Qt6Scxml6 Qt6WebEngineCore6 Qt6WebEngineQuick6 Qt6WebView6 Qt6WebViewQuick6 X11-xcb1 Xrandr2 asound2 atk-1.0 cairo-gobject2 cairo2 clntsh231 cups2 drm2 fbclient2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gssapi_krb52 gthread-2.0 gtk-3 harfbuzz jack mimerapi mysqlclient21 odbc2 pango-1.0 pangocairo-1.0 pcsclite1 pq5 pulse speechd2 wayland-client wayland-cursor wayland-egl1 xcb-glx xcb-randr xcb-sync1 xcb-xfixes
+virtual-surround-manager 
+virtualbox 
+virtualjaguar-libretro 
+virtualtabletop c.musl-x86_641
+vis EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+visigit Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+visigrid 
+vision-export-studio EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+visipics ffi6 mspack pcre3
+visual-define-xml-editor Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 xshmfence1
+visual-lvm 
+visual-studio-code 
+visualboyadvance-m 
+visualfamilytree X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 dbus-glib-12 dbusmenu-glib4 dbusmenu-gtk4 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gmodule-2.0 gobject-2.0 gtk-3 gtk-x11-2.0 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+visualgasic openmpt
+visualhub 
+vita3k 
+vitaeum-ac 
+vitathemecreator Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vitomu Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3 xshmfence1
+viu 
+viva Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vivaldi-snapshot glib-2.0
+vivaldi-stable glib-2.0
+vivestream-revived Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vivi EGL1 asound2 drm2 fribidi harfbuzz pulse
+vivifylive Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+vivifyscrum X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+vizgraph X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+vizier EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+vk-desktop X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+vk-fast pipewire-0.3
+vk-music-fs 
+vkdt 
 zk 
