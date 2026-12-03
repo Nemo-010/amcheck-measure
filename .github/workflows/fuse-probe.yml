@@ -1,0 +1,31 @@
+name: fuse-probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    steps:
+      - name: Host FUSE
+        run: |
+          ls -l /dev/fuse || echo "no /dev/fuse on the host"
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 >/dev/null || true
+      - name: Download 007 AppImage
+        run: |
+          curl -fsSL -o 007.AppImage "https://github.com/papand7/007-NightFire-Remastered/releases/download/v1.6.6/007Remastered-x86_64.AppImage"
+          chmod +x 007.AppImage && ls -l 007.AppImage
+      - name: Mount in a container (FUSE, no extraction) and check ldd on the mount
+        run: |
+          docker run --rm --device /dev/fuse --cap-add SYS_ADMIN --security-opt apparmor=unconfined \
+            -v "$PWD":/w -w /w ubuntu@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 bash -c '
+              apt-get update -qq >/dev/null 2>&1; apt-get install -y -qq libfuse2t64 binutils >/dev/null 2>&1
+              echo "libfuse2 present: $(ldconfig -p | grep -c libfuse.so.2)"
+              (./007.AppImage --appimage-mount > /w/mount.txt 2>&1 &)
+              sleep 5
+              M=$(grep -o "/tmp/.mount_[^ ]*" /w/mount.txt | head -1)
+              echo "mount: $M"
+              test -n "$M" && ls "$M" | head -3
+              echo "not-found libraries on the mount:"
+              LD_LIBRARY_PATH="$M/usr/lib:$M/lib" ldd "$M/nightfire-launcher" 2>&1 | grep "not found" | head -4
+              echo "extracted copies on the runner disk: none (nothing was extracted)"
+            '
