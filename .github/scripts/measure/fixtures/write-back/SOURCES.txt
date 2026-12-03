@@ -1,6 +1,8 @@
 Golden inputs for test-write-back.sh. Every value is a measured output.
 
-007/   Nemo-010/amcheck-measure results/ on main: run 47032668033 (sizes from run 47039886662, which has fuse2=yes)
+007/   Nemo-010/amcheck-measure results/ on main from run 47049584708 (measure=always, success):
+       static-missing (ldd found missing libraries, so no runtime check and no probe),
+       requires-raw, requires, sizes (fuse2=yes). probes is empty: the probe was skipped.
        (measure=always, success): sizes, requires-raw, probes, requires.
        Probe for 007: opengl=needs_libraries_from_host, first missing
        opengl_missing=libglib-2.0.so.0 (also in its run log: "error while

@@ -1,1 +1,0 @@
-007-nightfire-remastered opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libglib-2.0.so.0 vulkan_missing=libglib-2.0.so.0
