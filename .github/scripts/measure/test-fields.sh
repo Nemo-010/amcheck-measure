@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Tests for the REQUIRES words (fields.sh). Pure logic, no docker.
+# Exit 0 only when every case matches.
+set -uo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+. "$here/fields.sh"
+work=$(mktemp -d "${TMPDIR:-/tmp}/fields-test.XXXXXX") || exit 1
+trap 'rm -rf "$work"' EXIT
+fail=0
+check() { if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1: want [$2] got [$3]"; fail=1; fi; }
+
+printf 'libnss3.so\n' > "$work/raw"
+check "needs host libs: first missing entry, then Host_Libraries" \
+  "nss3 asound2 Host_Libraries" \
+  "$(requires_words "$work/raw" 'opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libasound.so.2 vulkan_missing=-')"
+check "needs host libs, no missing name: marker only" \
+  "nss3 Host_Libraries" \
+  "$(requires_words "$work/raw" 'opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-')"
+check "vulkan stopped the app: its missing name is used" \
+  "nss3 nosuchthing9 Host_Libraries" \
+  "$(requires_words "$work/raw" 'opengl=no vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=libnosuchthing.so.9')"
+check "OpenGL confirmed: no marker" \
+  "OpenGL nss3" \
+  "$(requires_words "$work/raw" 'opengl=yes vulkan=no opengl_missing=- vulkan_missing=-')"
+check "FUSE2 after the probe features, before the sonames" \
+  "OpenGL FUSE2 nss3" \
+  "$(requires_words "$work/raw" 'opengl=yes vulkan=no opengl_missing=- vulkan_missing=-' yes)"
+check "FUSE2 with no probe features" "FUSE2 nss3" "$(requires_words "$work/raw" 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' yes)"
+printf 'libfuse.so.2\nlibnss3.so\n' > "$work/rawfuse"
+check "FUSE2 replaces a libfuse soname" "FUSE2 nss3" "$(requires_words "$work/rawfuse" 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' yes)"
+check "no FUSE2 keeps a libfuse soname" "fuse2 nss3" "$(requires_words "$work/rawfuse" 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' no)"
+check "FUSE2 with host libraries marker" "FUSE2 nss3 asound2 Host_Libraries" "$(requires_words "$work/raw" 'opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libasound.so.2 vulkan_missing=-' yes)"
+
+printf 'libglib-2.0.so.0\nlibnss3.so\n' > "$work/rawglib"
+check "marker entry already listed: marker only, no duplicate" \
+  "glib-2.0 nss3 Host_Libraries" \
+  "$(requires_words "$work/rawglib" 'opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libglib-2.0.so.0 vulkan_missing=libglib-2.0.so.0')"
+check "marker entry not listed: entry and marker" \
+  "nss3 glib-2.0 Host_Libraries" \
+  "$(requires_words "$work/raw" 'opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libglib-2.0.so.0 vulkan_missing=libglib-2.0.so.0')"
+
+check "ldd found missing libraries, no probe: entries and marker" \
+  "nss3 Host_Libraries" \
+  "$(requires_words "$work/raw" '' no yes)"
+check "runtime-only missing library (no ldd miss): no marker" \
+  "OpenGL nss3" \
+  "$(requires_words "$work/raw" 'opengl=yes vulkan=no opengl_missing=- vulkan_missing=-' no no)"
+: > "$work/rawnone"
+check "nothing missing, no probe: no marker" "" "$(requires_words "$work/rawnone" '' no no)"
+
+[ "$fail" -eq 0 ] && echo "all field tests passed"
+exit "$fail"

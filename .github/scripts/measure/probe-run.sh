@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+# OpenGL and Vulkan probe for one installed GUI app, on the sweep host.
+# Usage: probe-run.sh <opt-root> <install-dir> <app> <out-dir>
+# Output in <out-dir>:
+#   probe-<app>   "opengl=<v> vulkan=<v>"  (v is yes, no or unknown)
+#   probe-log-<api>-run<N>-<app>.txt  the probe's own output, per run
+# Rule: a verdict is yes or no only when both runs agree. Otherwise unknown.
+#   yes      the app launched and loaded the API library, in both runs
+#   no       the app launched and did not load it, in both runs
+#   needs_libraries_from_host  the loader stopped the app on a missing library
+#                              in both runs
+#   unknown  the app did not launch for another reason, or the runs disagree
+#
+# Env: PROBE_GL_IMAGE  (default amcheck-req-gl:local)
+#      REQ_XVFB        (default amcheck-req-xvfb:local)
+#      PROBE_SECS      seconds before sampling (default 20)
+set -uo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+
+if [ "$#" -ne 4 ]; then
+  echo "usage: probe-run.sh <opt-root> <install-dir> <app> <out-dir>" >&2
+  exit 2
+fi
+root=$1 dir=$2 app=$3 out=$4
+tree="$root/$dir"
+[ -d "$tree" ] || { echo "probe-run: no directory $tree" >&2; exit 1; }
+gl_img=${PROBE_GL_IMAGE:-amcheck-req-gl:local}
+xvfb_img=${REQ_XVFB:-amcheck-req-xvfb:local}
+secs=${PROBE_SECS:-20}
+mkdir -p "$out" || exit 1
+
+work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/probe.XXXXXX") || exit 1
+xdir="$work/x11"
+xname="probe-x-$$"
+mkdir -p "$xdir"
+cleanup() {
+  docker rm -f "$xname" >/dev/null 2>&1 || true
+  docker run --rm -v "$work":/w "$gl_img" sh -c 'rm -rf /w/* /w/.[!.]* 2>/dev/null' >/dev/null 2>&1 || true
+  rm -rf "$work" 2>/dev/null || true
+}
+trap cleanup EXIT
+
+docker run -d --rm --name "$xname" -v "$xdir":/tmp/.X11-unix "$xvfb_img" \
+  Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset >/dev/null || {
+    echo "probe-run: could not start Xvfb sidecar" >&2; exit 1; }
+for _ in $(seq 1 30); do [ -S "$xdir/X99" ] && break; sleep 1; done
+[ -S "$xdir/X99" ] || { echo "probe-run: Xvfb socket never appeared" >&2; exit 1; }
+
+declare -A verdict miss
+for api in opengl vulkan; do
+  icd=""
+  [ "$api" = vulkan ] && icd="/usr/share/vulkan/icd.d/lvp_icd.json"
+  for run in 1 2; do
+    txt="$out/probe-log-$api-run$run-$app.txt"
+    docker run --rm --network none \
+      -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
+      -e APPIMAGE_EXTRACT_AND_RUN=1 ${icd:+-e VK_ICD_FILENAMES=$icd} \
+      -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \
+      "$gl_img" bash /scripts/probe-inside.sh /app "$app" "$secs" "$api" > "$txt" 2>&1
+    v=$(sed -n 's/.*verdict=\([a-z_]*\).*/\1/p' "$txt" | head -1)
+    verdict["$api$run"]=${v:-unknown}
+    m=$(sed -n 's/.*missing=\([^ ]*\).*/\1/p' "$txt" | head -1)
+    miss["$api$run"]=${m:--}
+  done
+  a=${verdict[${api}1]}
+  b=${verdict[${api}2]}
+  if [ "$a" = "$b" ] && [ "$a" != unknown ]; then v=$a; else v=unknown; fi
+  verdict[$api]=$v
+  # the missing library counts only when both runs name the same one
+  if [ "${miss[${api}1]}" = "${miss[${api}2]}" ]; then mv=${miss[${api}1]}; else mv=-; fi
+  miss[$api]=$mv
+done
+echo "opengl=${verdict[opengl]} vulkan=${verdict[vulkan]} opengl_missing=${miss[opengl]} vulkan_missing=${miss[vulkan]}" > "$out/probe-$app"
+echo "probe $app: $(cat "$out/probe-$app") (runs: opengl ${verdict[opengl1]}/${verdict[opengl2]}, vulkan ${verdict[vulkan1]}/${verdict[vulkan2]})"

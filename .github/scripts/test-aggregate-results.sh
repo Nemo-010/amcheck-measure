@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Regression test for aggregate-results.sh: a multi-line requirement record
+# must become one line per app. Runs the real aggregator in a scratch repo.
+# Usage: test-aggregate-results.sh [path-to-aggregate-results.sh]
+set -uo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+agg=${1:-$here/../aggregate-results.sh}
+agg=$(cd "$(dirname "$agg")" && pwd)/$(basename "$agg")
+work=$(mktemp -d "${TMPDIR:-/tmp}/agg-test.XXXXXX") || exit 1
+trap 'rm -rf "$work"' EXIT
+fail=0
+check() { if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1: want [$2] got [$3]"; fail=1; fi; }
+
+cd "$work" && git init -q . && git config user.email t@t && git config user.name t
+mkdir -p results/job-1/req-app-a results/job-1/req-app-b
+echo 0ad > results/tested
+# app-a: three sonames, one per line, as requires-run.sh writes them
+printf 'libGL.so.1\nlibasound.so.2\nlibnss3.so\n' > results/job-1/req-app-a/requires-raw-app-a
+printf 'asound2 nss3\n' > results/job-1/req-app-a/requires-app-a
+printf 'opengl=yes vulkan=no\n' > results/job-1/req-app-a/probe-app-a
+# app-b: nothing needed
+: > results/job-1/req-app-b/requires-raw-app-b
+: > results/job-1/req-app-b/requires-app-b
+git add -A && git commit -qm base
+bash "$agg" >/dev/null 2>&1; echo "aggregator exit $?"
+
+check "raw: one line per app, sonames joined" "app-a libGL.so.1 libasound.so.2 libnss3.so" "$(head -n 1 results/requires-raw)"
+check "raw file has exactly one line per app" "2" "$(wc -l < results/requires-raw | tr -d ' ')"
+check "requires: one line per app" "2" "$(wc -l < results/requires | tr -d ' ')"
+check "probes: one line" "app-a opengl=yes vulkan=no" "$(cat results/probes)"
+
+[ "$fail" -eq 0 ] && echo "all aggregate tests passed"
+exit "$fail"

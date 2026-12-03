@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Tests for Phase 3 (write-back.sh). Needs docker with the site tool image.
+# Inputs are golden outputs of real runs, listed with their sources in
+# fixtures/write-back/SOURCES.txt. The site files are real app files from the
+# site repo; fx-gl is a test-only copy of zk under another name.
+# Exit 0 only when all checks pass.
+set -uo pipefail
+
+here=$(cd "$(dirname "$0")" && pwd)
+G="$here/fixtures/write-back"
+image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:68d5c14834ad12b106267109fc2c12ad9fccf4ce69444b2a4a238f6c13906f0d}
+site_src=${SITE_SRC:-/workspace/work/pla/apps}
+work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/wb-test.XXXXXX") || exit 1
+cleanup() {
+  docker run --rm -v "$work":/w --entrypoint sh "$image" -c 'rm -rf /w/* /w/.[!.]* 2>/dev/null' >/dev/null 2>&1 || true
+  rm -rf "$work" 2>/dev/null || true
+}
+trap cleanup EXIT
+fail=0
+check() {  # check <name> <want> <got>
+  if [ "$2" = "$3" ]; then echo "ok   $1"; else echo "FAIL $1"; echo "     want: [$2]"; echo "     got:  [$3]"; fail=1; fi
+}
+fields() { grep -E '^# (SIZE|REQUIRES):' "$1" | paste -sd'|' -; }
+
+# results directory: the golden files of each app, concatenated
+res="$work/results"; mkdir -p "$res"
+cat "$G/007/sizes" "$G/zk/sizes" "$G/fx-gl/sizes" > "$res/sizes"
+cat "$G/007/requires-raw" "$G/zk/requires-raw" "$G/fx-gl/requires-raw" > "$res/requires-raw"
+cat "$G/007/probes" "$G/fx-gl/probes" > "$res/probes"
+# apps whose ldd check found missing libraries (golden: from the run)
+cat "$G/007/static-missing" 2>/dev/null > "$res/static-missing" || : > "$res/static-missing"
+
+# site: real app files, one test-only copy, and one planted bad size
+site="$work/site"; mkdir -p "$site/apps"
+cp "$site_src/007-nightfire-remastered" "$site/apps/007-nightfire-remastered"
+cp "$site_src/zk" "$site/apps/zk"
+cp "$site_src/zk" "$site/apps/fx-gl"
+cp "$site_src/zk" "$site/apps/bad-dload"
+printf 'bad-dload dload=abc install=- appimage=no ai_file=- ai_bytes=-\n' >> "$res/sizes"
+printf 'bad-dload libz.so.1\n' >> "$res/requires-raw"
+for f in 007-nightfire-remastered zk fx-gl bad-dload; do cp "$site/apps/$f" "$work/before-$f"; done
+
+# relative paths on purpose: docker -v with a relative path names a volume
+(cd "$work" && SITE_TOOL_IMAGE="$image" bash "$here/write-back.sh" site results > "$work/run.txt" 2>&1)
+echo "write-back exit $?"
+
+# 1. measured OpenGL-less app, host libraries: SIZE, then the real entries and the marker
+want_007="# SIZE: 130520867|# REQUIRES: FUSE2 $(cut -d' ' -f2- "$G/007/requires") Host_Libraries"
+check "007: SIZE and REQUIRES from the real run" "$want_007" "$(fields "$site/apps/007-nightfire-remastered")"
+
+# 2. archive app, measured and nothing needed: SIZE with install, no REQUIRES line
+check "zk: SIZE with install, no REQUIRES line" "# SIZE: 11082007 19434125" "$(fields "$site/apps/zk")"
+
+# 3. GL fixture: probe confirmed OpenGL, libGL soname dropped. dload 0, so no SIZE line.
+check "fx-gl: OpenGL, no SIZE (dload 0)" "# REQUIRES: OpenGL" "$(fields "$site/apps/fx-gl")"
+
+# 4. planted: a non-numeric download size is refused and the file restored
+check "bad-dload: restored byte for byte" "same" "$(cmp -s "$work/before-bad-dload" "$site/apps/bad-dload" && echo same || echo changed)"
+check "bad-dload: listed as rejected" "1" "$(grep -c '^bad-dload rejected' "$res/write-back.txt")"
+
+# 5. the manifest has one line per app (3 written + 1 rejected)
+check "manifest lines" "4" "$(grep -c . "$res/write-back.txt")"
+
+# 6. every written file still passes the site's validator
+for f in 007-nightfire-remastered zk fx-gl; do
+  check "validate-apps passes: $f" "ok" "$(docker run --rm -v "$site":/site -w /site --entrypoint sh "$image" -c "pla-site-tool -i apps/$f validate-apps >/dev/null 2>&1 && echo ok || echo fail")"
+done
+
+[ "$fail" -eq 0 ] && echo "all write-back tests passed"
+exit "$fail"
