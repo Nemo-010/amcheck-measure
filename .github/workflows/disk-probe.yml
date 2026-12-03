@@ -1,0 +1,30 @@
+name: disk-probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 40
+    steps:
+      - name: Disk before
+        run: |
+          df -B1 / /tmp 2>&1 | tee disk-report.txt
+          docker system df 2>/dev/null | tee -a disk-report.txt || true
+      - name: Download 0ad (about 1.8 GB)
+        run: |
+          mkdir -p /tmp/probe && cd /tmp/probe
+          curl -fL -o 0ad.AppImage https://releases.wildfiregames.com/0ad-0.28.0-x86_64.AppImage
+          ls -l 0ad.AppImage | tee -a $GITHUB_WORKSPACE/disk-report.txt
+          df -B1 / /tmp | tee -a $GITHUB_WORKSPACE/disk-report.txt
+      - name: Extract and measure
+        run: |
+          cd /tmp/probe && chmod +x 0ad.AppImage
+          ./0ad.AppImage --appimage-extract >/dev/null 2>&1; echo "extract exit $?"
+          du -sb squashfs-root | tee -a $GITHUB_WORKSPACE/disk-report.txt
+          df -B1 / /tmp | tee -a $GITHUB_WORKSPACE/disk-report.txt
+      - name: Remove and measure again
+        run: |
+          rm -rf /tmp/probe
+          df -B1 / /tmp | tee -a $GITHUB_WORKSPACE/disk-report.txt
+      - name: Show report
+        run: cat disk-report.txt
