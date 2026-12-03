@@ -17,6 +17,7 @@ jobs:
           docker build -q -f Dockerfile.base -t amcheck-req-base:local .
           docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
           docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+          docker build -q -f Dockerfile.fuse -t amcheck-req-fuse:local .
       - name: Download 007
         run: |
           mkdir -p "$RUNNER_TEMP/cmp/opt/007-nightfire-remastered"
