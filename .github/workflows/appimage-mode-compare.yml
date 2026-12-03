@@ -28,13 +28,17 @@ jobs:
           for mode in extract mount; do
             out="$ROOT/out-$mode"; mkdir -p "$out"
             t0=$(date +%s)
-            REQ_APPIMAGE_MODE=$mode REQ_SECS=20 bash $C/requires-run.sh "$ROOT/opt" 007-nightfire-remastered 007-nightfire-remastered yes "$out" > "$ROOT/req-$mode.log" 2>&1
-            echo "MODE $mode requires-run rc=$? seconds=$(( $(date +%s) - t0 ))"
+            REQ_APPIMAGE_MODE=$mode REQ_SECS=20 bash $C/requires-run.sh "$ROOT/opt" 007-nightfire-remastered 007-nightfire-remastered yes "$out" > "$ROOT/req-$mode.log" 2>&1; rc=$?
+            echo "MODE $mode requires-run rc=$rc seconds=$(( $(date +%s) - t0 ))"
             t1=$(date +%s)
-            REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" 007-nightfire-remastered 007-nightfire-remastered "$out" > "$ROOT/probe-$mode.log" 2>&1
-            echo "MODE $mode probe rc=$? seconds=$(( $(date +%s) - t1 ))"
+            REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" 007-nightfire-remastered 007-nightfire-remastered "$out" > "$ROOT/probe-$mode.log" 2>&1; rc=$?
+            echo "MODE $mode probe rc=$rc seconds=$(( $(date +%s) - t1 ))"
           done
+          echo "--- requires-run log (mount) ---"; tail -n 40 "$ROOT/req-mount.log" || true
+          echo "--- probe log (mount) ---"; tail -n 40 "$ROOT/probe-mount.log" || true
+          echo "--- docker ps ---"; docker ps -a --format '{{.Names}} {{.Status}}' | head -5 || true
       - name: Compare
+        if: always()
         run: |
           ROOT="$RUNNER_TEMP/cmp"
           for f in requires-raw-007-nightfire-remastered requires-007-nightfire-remastered probe-007-nightfire-remastered static-missing-007-nightfire-remastered; do
