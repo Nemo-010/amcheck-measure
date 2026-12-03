@@ -35,4 +35,6 @@ jobs:
     needs: [gate, update]
     runs-on: ubuntu-latest
     steps:
-      - run: echo "probe: result of update is ${{ needs.update.result }}, gate measure is ${{ needs.gate.outputs.measure }}"
+      - run: |
+          echo "update result: ${{ needs.update.result }}"
+          echo "gate measure: ${{ needs.gate.outputs.measure }}"
