@@ -1,4 +1,7 @@
 007-nightfire-remastered libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+0ad libGL.so.1 libSM.so.6 libX11-xcb.so.1 libasound.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0 libwayland-client.so.0
+0ad-prerelease libGL.so.1 libSM.so.6 libX11-xcb.so.1 libasound.so.2 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0 libwayland-client.so.0
+0x808 libGLX.so.0 libOpenGL.so.0 libSDL2-2.0.so.0 libasound.so.2
 trae-workbuddy-switch libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0
 trailinspector libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0
 trajectory libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0

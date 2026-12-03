@@ -1,4 +1,7 @@
 007-nightfire-remastered dload=130520867 install=- appimage=yes ai_file=007-nightfire-remastered.real ai_bytes=130520867 fuse2=yes
+0ad dload=1820944888 install=- appimage=yes ai_file=0ad ai_bytes=1820944888 fuse2=no
+0ad-prerelease dload=1820944888 install=- appimage=yes ai_file=0ad-prerelease ai_bytes=1820944888 fuse2=no
+0x808 dload=10144248 install=- appimage=yes ai_file=0x808 ai_bytes=10144248 fuse2=no
 trae-workbuddy-switch dload=100129272 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=100129272 fuse2=no
 trailinspector dload=87984632 install=- appimage=yes ai_file=trailinspector ai_bytes=87984632 fuse2=no
 trajectory dload=81213944 install=- appimage=yes ai_file=trajectory ai_bytes=81213944 fuse2=no
