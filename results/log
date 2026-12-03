@@ -56782,3 +56782,15 @@ GITHUB='yes'
 SITE="trace-boardviewer/trace-boardviewer"
 DURATION=10
 -----------------------------------------------------------------
+APP="007-nightfire-remastered"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="papand7/007-nightfire-remastered"
+DURATION=46
+-----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=7
+-----------------------------------------------------------------
