@@ -27,7 +27,7 @@ jobs:
       - run: echo ok
   fields:
     needs: [gate, update]
-    if: ${{ needs.gate.outputs.measure == 'true' && needs.update.result == 'success' }}
+    if: ${{ always() && needs.gate.outputs.measure == 'true' && needs.update.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - run: echo "fields ran"
