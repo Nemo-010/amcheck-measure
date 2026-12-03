@@ -155,6 +155,8 @@ jobs:
         run: |
           bash .github/scripts/test-measure-gate.sh
           bash .github/scripts/measure/test-measure.sh
+          bash .github/scripts/test-select-apps.sh
+          bash .github/scripts/test-aggregate-results.sh
 
       - name: "Decide 📏"
         id: decide
@@ -182,7 +184,7 @@ jobs:
   generate-matrix:
     name: "matrix 🌀"
     if: inputs.reset_stats != 'true'
-    needs: show-stats
+    needs: [show-stats, measure-gate]
     runs-on: ubuntu-26.04
     outputs:
       skip: ${{ steps.set-matrix.outputs.skip }}
@@ -199,24 +201,18 @@ jobs:
       - name: "Generate Matrix 🏆"
         id: set-matrix
         run: |
-          if [[ -f results/tested ]]; then
-            echo "tested exist"
-            if diff -q appslist results/tested; then
-              echo "Everything checked"
-              echo "skip=true" >> $GITHUB_OUTPUT
-              exit 0
-            else
-              echo "Getting temp list"
-              comm --check-order -23 appslist results/tested > totest_tmp.list
-            fi
-          else
-            echo "First run!"
-            cp appslist totest_tmp.list
+          # measured run: apps not yet sized. Other runs: apps not yet tested.
+          # Rule and tests: .github/scripts/select-apps.sh
+          mode=no
+          if [ "${{ needs.measure-gate.outputs.measure }}" = true ]; then mode=yes; fi
+          bash .github/scripts/select-apps.sh appslist results/tested results/sized results/excluded "$mode" > totest.list
+          if [ ! -s totest.list ]; then
+            echo "Nothing left to run for this mode (measure=$mode): every app is done"
+            echo "Everything checked"
+            echo "skip=true" >> $GITHUB_OUTPUT
+            exit 0
           fi
-          if [[ -f results/excluded ]]; then
-            echo "Excluded exists — retesting excluded apps too"
-          fi
-          mv totest_tmp.list totest.list
+          echo "pool for measure=$mode: $(wc -l < totest.list) apps"
           TOTEST_LIST=$(mktemp)
           if [ ! -z "${{ inputs.what_test }}" ]; then
             echo "Testing only: ${{ inputs.what_test }}"
@@ -811,12 +807,14 @@ jobs:
   already-tested:
     name: "all 🏁"
     runs-on: ubuntu-26.04
-    needs: generate-matrix
+    needs: [generate-matrix, measure-gate]
     # Same push-serializing group as update-results: rotation also commits.
     concurrency:
       group: amcheck-results-push
       cancel-in-progress: false
-    if: ${{ needs.generate-matrix.outputs.skip == 'true' }}
+    # Rotate tested only on an unmeasured run. A measured run that finds nothing
+    # left to size must not reset the tested cycle.
+    if: ${{ needs.generate-matrix.outputs.skip == 'true' && needs.measure-gate.outputs.measure != 'true' }}
     steps:
       - name: "Checkout"
         uses: actions/checkout@v7

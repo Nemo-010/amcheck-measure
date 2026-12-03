@@ -70,6 +70,11 @@ for SizeFile in results/size-* results/job-*/size-*; do
   rm -f "$SizeFile"
 done
 [ -f results/sizes ] && sort -u results/sizes -o results/sizes
+# results/sized: every app with a size record. Derived from results/sizes, so the
+# two cannot disagree. The sweep measures apps that are not in this list.
+if [ -f results/sizes ]; then
+  awk '{print $1}' results/sizes | LC_ALL=C sort -u > results/sized
+fi
 # Requirement records from measured runs (one line per app, latest run wins):
 #   results/requires      "<app> <REQUIRES entries>"
 #   results/requires-raw  "<app> <sonames the loader reported>"
@@ -108,16 +113,16 @@ for f in requires requires-raw probes static-missing; do
   [ -f "results/$f" ] && sort -u "results/$f" -o "results/$f"
 done
 mkdir -p /tmp/keep
-for f in tested tested.prev excluded log sizes requires requires-raw probes static-missing; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing; do
   [ -f "results/$f" ] && cp "results/$f" "/tmp/keep-$f"
 done
 rm -rf results
 mkdir -p results
-for f in tested tested.prev excluded log sizes requires requires-raw probes static-missing; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing; do
   [ -f "/tmp/keep-$f" ] && cp "/tmp/keep-$f" "results/$f"
 done
 git add -A results
-if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' | grep -q '^A '; then
+if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' | grep -q '^A '; then
   echo "unexpected new tracked file under results/"
   exit 1
 fi

@@ -44,5 +44,14 @@ mkdir -p results/job-3/req-app-a && printf 'libfoo.so.3\n' > results/job-3/req-a
 bash "$agg" >/dev/null 2>&1
 check "static-missing: flagged again in a later run is listed" "app-a" "$(grep -x app-a results/static-missing 2>/dev/null)"
 
+# results/sized lists every app with a size record, and only those
+cd "$work" || exit 1
+printf 'app-a dload=1 install=2 appimage=no ai_file=- ai_bytes=- fuse2=no\napp-b dload=0 install=- appimage=no ai_file=- ai_bytes=- fuse2=no\n' > results/sizes
+git add -A && git commit -qm sizes-base
+bash "$agg" >/dev/null 2>&1
+check "sized: one line per app with a size record" "app-a app-b" "$(paste -sd' ' results/sized)"
+check "sized: kept across the results reset" "yes" "$(test -f results/sized && echo yes)"
+check "sized: no duplicate lines" "2" "$(wc -l < results/sized | tr -d ' ')"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"
