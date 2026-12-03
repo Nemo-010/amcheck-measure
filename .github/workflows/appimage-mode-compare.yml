@@ -24,6 +24,7 @@ jobs:
           chmod +x "$RUNNER_TEMP/cmp/opt/007-nightfire-remastered/007-nightfire-remastered"
       - name: Run both modes
         run: |
+          set +e
           ROOT="$RUNNER_TEMP/cmp"; C=amcheck/.github/scripts/measure
           for mode in extract mount; do
             out="$ROOT/out-$mode"; mkdir -p "$out"
