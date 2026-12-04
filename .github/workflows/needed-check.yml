@@ -30,15 +30,8 @@ jobs:
           docker run --rm --network none -v "$W/mpv":/w -w /w amcheck-req-base:local sh -c "./mpv --appimage-extract > /w/ext.txt 2>&1" ; cp "$W/mpv/ext.txt" "$W/mpv.ext.txt" 2>/dev/null; echo "EXTRACT mpv files=$(find "$W/mpv" -type f | wc -l) ls=$(ls -A "$W/mpv" | paste -sd' ' -)"; tail -n 3 "$W/mpv.ext.txt" | cut -c1-200
           mkdir -p "$W/gimp" && curl -fsSL -o "$W/gimp/gimp" "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.8-2%402026-12-02_1796194853/GIMP-3.2.8-2-anylinux-x86_64.AppImage" && chmod +x "$W/gimp/gimp"
           docker run --rm --network none -v "$W/gimp":/w -w /w amcheck-req-base:local sh -c "./gimp --appimage-extract > /w/ext.txt 2>&1" ; cp "$W/gimp/ext.txt" "$W/gimp.ext.txt" 2>/dev/null; echo "EXTRACT gimp files=$(find "$W/gimp" -type f | wc -l) ls=$(ls -A "$W/gimp" | paste -sd' ' -)"; tail -n 3 "$W/gimp.ext.txt" | cut -c1-200
+          echo "IyEvYmluL2Jhc2gKIyBydW5zIGluIGFtY2hlY2stcmVxLWJhc2Ugd2l0aCAkVyBtb3VudGVkIGF0IC9uOyBhcmd1bWVudDogYXBwIG5hbWUKYT0kMTsgcm9vdD0vbi8kYS9zcXVhc2hmcy1yb290CmFwdC1nZXQgdXBkYXRlIC1xcSA+L2Rldi9udWxsIDI+JjE7IGFwdC1nZXQgaW5zdGFsbCAteSAtcXEgYmludXRpbHMgPi9kZXYvbnVsbCAyPiYxCmVjaG8gInJlYWRlbGY9JChjb21tYW5kIC12IHJlYWRlbGYpIHN0cmluZ3M9JChjb21tYW5kIC12IHN0cmluZ3MpIgplY2hvICJ0cmVlIGZpbGVzOiAkKGZpbmQgJHJvb3QgLXR5cGUgZiB8IHdjIC1sKSIKZmluZCAkcm9vdCAtdHlwZSBmIHwgd2hpbGUgcmVhZCAtciBmOyBkbwogIGhlYWQgLWM0ICIkZiIgMj4vZGV2L251bGwgfCBncmVwIC1xIEVMRiB8fCBjb250aW51ZQogIHJlbD0ke2YjJHJvb3QvfQogIG49JChyZWFkZWxmIC1kICIkZiIgMj4vZGV2L251bGwgfCBncmVwIE5FRURFRCB8IGdyZXAgLUUgJ2xpYkdMfGxpYkVHTHxsaWJ2dWxrYW58bGliR0xYfGxpYkdMRVMnIHwgc2VkICdzLy4qU2hhcmVkIGxpYnJhcnk6IC8vJyB8IHRyIC1kICdbXScgfCB0ciAnXG4nICcgJykKICBbIC1uICIkbiIgXSAmJiBlY2hvICJORUVERUQgJHJlbDogJG4iCiAgcz0kKGdyZXAgLWFvRSAnbGliR0xcLnNvWy4wLTldKnxsaWJ2dWxrYW5cLnNvWy4wLTldKnxsaWJ2dWxrYW5fbHZwXC5zb3xsaWJFR0xcLnNvWy4wLTldKnxsaWJHTEVTdjJcLnNvWy4wLTldKicgIiRmIiAyPi9kZXYvbnVsbCB8IHNvcnQgLXUgfCB0ciAnXG4nICcgJykKICBbIC1uICIkcyIgXSAmJiBlY2hvICJTVFJJTkdTICRyZWw6ICRzIgpkb25lCmVjaG8gIkJVTkRMRUQ6IjsgZmluZCAkcm9vdCBcKCAtbmFtZSAnbGliR0wqJyAtbyAtbmFtZSAnbGlidnVsa2FuKicgLW8gLW5hbWUgJ2xpYkVHTConIFwpIHwgc2VkICJzfCRyb290L3x8IiB8IGhlYWQgLTEyCg==" | base64 -d > "$W/inspect.sh"
           for a in xenia-canary ioquake3 corsixth kdenlive lutris mariokart64recomp mpv gimp; do
-            echo "== $a: NEEDED GL/Vulkan entries (readelf -d)"
-            find "$W/$a/squashfs-root" -type f -perm -u+x 2>/dev/null | while read -r f; do
-              if head -c4 "$f" 2>/dev/null | grep -q ELF; then readelf -d "$f" 2>/dev/null | grep NEEDED | grep -E 'libGL|libEGL|libvulkan|libGLX|libGLES' | sed "s|^|  ${f#$W/$a/squashfs-root/}: |"; fi
-            done
-            echo "== $a: GL/Vulkan library names mentioned in ELF files (strings)"
-            find "$W/$a/squashfs-root" -type f 2>/dev/null | while read -r f; do
-              if head -c4 "$f" 2>/dev/null | grep -q ELF; then grep -aoE 'libGL\.so[.0-9]*|libvulkan\.so[.0-9]*|libvulkan_lvp\.so|libEGL\.so[.0-9]*|libGLESv2\.so[.0-9]*' "$f" 2>/dev/null | sort -u | sed "s|^|  ${f#$W/$a/squashfs-root/}: |"; fi
-            done | head -40
-            echo "== $a: GL/Vulkan libraries bundled in the tree"
-            find "$W/$a/squashfs-root" \( -name 'libGL*' -o -name 'libvulkan*' -o -name 'libEGL*' \) 2>/dev/null | sed "s|^|  |" | head -10
+            echo "=== $a"
+            docker run --rm -v "$W":/n amcheck-req-base:local bash /n/inspect.sh $a 2>&1 | head -60
           done
