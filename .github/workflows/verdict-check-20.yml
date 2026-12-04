@@ -1,0 +1,214 @@
+name: verdict-check-20
+on:
+  workflow_dispatch:
+jobs:
+  g0:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download group 0
+        run: |
+          ROOT="$RUNNER_TEMP/opt"; mkdir -p "$ROOT/azahar" "$ROOT/cemu" "$ROOT/corsixth" "$ROOT/dolphin-emu" "$ROOT/duckstation-gpl"
+          curl -fsSL -o "$ROOT/azahar/azahar" "https://github.com/pkgforge-dev/Azahar-AppImage-Enhanced/releases/download/2126.2%402026-11-01_1793557844/Azahar-2126.2-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED azahar"
+          curl -fsSL -o "$ROOT/cemu/cemu" "https://github.com/pkgforge-dev/Cemu-AppImage-Enhanced/releases/download/2.6-4%402026-02-01_1769935971/Cemu-2.6-4-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED cemu"
+          curl -fsSL -o "$ROOT/corsixth/corsixth" "https://github.com/pkgforge-dev/CorsixTH-AppImage-Enhanced/releases/download/v0.70.3%402026-12-02_1796195442/CorsixTH-v0.70.3-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED corsixth"
+          curl -fsSL -o "$ROOT/dolphin-emu/dolphin-emu" "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-02_1796196889/Dolphin_Emulator-2609b-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED dolphin-emu"
+          curl -fsSL -o "$ROOT/duckstation-gpl/duckstation-gpl" "https://github.com/pkgforge-dev/DuckStation-GPL-AppImage-Enhanced/releases/download/0.1.7465-7%402026-05-01_1777674496/DuckStation-0.1.7465-7-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED duckstation-gpl"
+          chmod +x "$ROOT"/azahar/azahar "$ROOT"/cemu/cemu "$ROOT"/corsixth/corsixth "$ROOT"/dolphin-emu/dolphin-emu "$ROOT"/duckstation-gpl/duckstation-gpl
+      - name: Gate tests (probe and single launch)
+        run: |
+          set +e
+          C=amcheck/.github/scripts/measure
+          bash $C/test-probe.sh > "$RUNNER_TEMP/tp.log" 2>&1; echo "TEST test-probe rc=$?"; grep -E "^ok|^FAIL|passed" "$RUNNER_TEMP/tp.log" | cut -c1-160
+          bash $C/test-single.sh > "$RUNNER_TEMP/ts.log" 2>&1; echo "TEST test-single rc=$?"; grep -E "^ok|^FAIL|passed" "$RUNNER_TEMP/ts.log" | cut -c1-160
+      - name: Both paths, then compare
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"; C=amcheck/.github/scripts/measure
+          for app in azahar cemu corsixth dolphin-emu duckstation-gpl; do
+            for mode in extract single; do
+              out="$ROOT/out-$mode-$app"; mkdir -p "$out"
+              t0=$(date +%s)
+              REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app yes "$out" > "$ROOT/log-$mode-$app.txt" 2>&1; rc1=$?
+              t1=$(date +%s)
+              if [ ! -e "$out/static-missing-$app" ]; then
+                REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1
+              fi
+              t2=$(date +%s)
+              echo "TIME $mode $app rc=$rc1 requires=$((t1-t0))s probe=$((t2-t1))s"
+              echo "VERDICT $mode $app: $(cat "$out/probe-$app" 2>/dev/null || echo none)"
+            done
+            for f in requires-raw requires static-missing probe; do
+              a="$ROOT/out-extract-$app/$f-$app"; b="$ROOT/out-single-$app/$f-$app"
+              if [ ! -e "$a" ] && [ ! -e "$b" ]; then r=ABSENT-BOTH
+              elif diff -q "$a" "$b" >/dev/null 2>&1; then r=SAME
+              else r=DIFF; fi
+              echo "CMP $app $f $r"
+              if [ "$r" = DIFF ]; then echo "   extract: $(paste -sd' ' "$a" 2>/dev/null | cut -c1-240)"; echo "   single : $(paste -sd' ' "$b" 2>/dev/null | cut -c1-240)"; fi
+            done
+          done
+          echo "--- single-path messages:"; grep -h "single-run:\|single launch\|launch-once" "$ROOT"/log-single-*.txt | cut -c1-200 | head -20
+  g1:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download group 1
+        run: |
+          ROOT="$RUNNER_TEMP/opt"; mkdir -p "$ROOT/flycast" "$ROOT/gimp" "$ROOT/godot" "$ROOT/ioquake3" "$ROOT/kdenlive"
+          curl -fsSL -o "$ROOT/flycast/flycast" "https://github.com/pkgforge-dev/Flycast-AppImage-Enhanced/releases/download/2.7%402026-12-02_1796196824/Flycast-2.7-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED flycast"
+          curl -fsSL -o "$ROOT/gimp/gimp" "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.8-2%402026-12-02_1796194853/GIMP-3.2.8-2-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED gimp"
+          curl -fsSL -o "$ROOT/godot/godot" "https://github.com/pkgforge-dev/Godot-AppImage/releases/download/4.7.2%402026-11-07_1794064877/Godot_Engine-4.7.2-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED godot"
+          curl -fsSL -o "$ROOT/ioquake3/ioquake3" "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/52088b9ea%402026-12-02_1796196488/Quake_III_Arena-52088b9ea-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED ioquake3"
+          curl -fsSL -o "$ROOT/kdenlive/kdenlive" "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.08.3-1%402026-12-02_1796197185/Kdenlive-26.08.3-1-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED kdenlive"
+          chmod +x "$ROOT"/flycast/flycast "$ROOT"/gimp/gimp "$ROOT"/godot/godot "$ROOT"/ioquake3/ioquake3 "$ROOT"/kdenlive/kdenlive
+      - name: Both paths, then compare
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"; C=amcheck/.github/scripts/measure
+          for app in flycast gimp godot ioquake3 kdenlive; do
+            for mode in extract single; do
+              out="$ROOT/out-$mode-$app"; mkdir -p "$out"
+              t0=$(date +%s)
+              REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app yes "$out" > "$ROOT/log-$mode-$app.txt" 2>&1; rc1=$?
+              t1=$(date +%s)
+              if [ ! -e "$out/static-missing-$app" ]; then
+                REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1
+              fi
+              t2=$(date +%s)
+              echo "TIME $mode $app rc=$rc1 requires=$((t1-t0))s probe=$((t2-t1))s"
+              echo "VERDICT $mode $app: $(cat "$out/probe-$app" 2>/dev/null || echo none)"
+            done
+            for f in requires-raw requires static-missing probe; do
+              a="$ROOT/out-extract-$app/$f-$app"; b="$ROOT/out-single-$app/$f-$app"
+              if [ ! -e "$a" ] && [ ! -e "$b" ]; then r=ABSENT-BOTH
+              elif diff -q "$a" "$b" >/dev/null 2>&1; then r=SAME
+              else r=DIFF; fi
+              echo "CMP $app $f $r"
+              if [ "$r" = DIFF ]; then echo "   extract: $(paste -sd' ' "$a" 2>/dev/null | cut -c1-240)"; echo "   single : $(paste -sd' ' "$b" 2>/dev/null | cut -c1-240)"; fi
+            done
+          done
+          echo "--- single-path messages:"; grep -h "single-run:\|single launch\|launch-once" "$ROOT"/log-single-*.txt | cut -c1-200 | head -20
+  g2:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download group 2
+        run: |
+          ROOT="$RUNNER_TEMP/opt"; mkdir -p "$ROOT/lutris" "$ROOT/mgba" "$ROOT/mpv" "$ROOT/obs-studio" "$ROOT/xenia-canary"
+          curl -fsSL -o "$ROOT/lutris/lutris" "https://github.com/pkgforge-dev/Lutris-AppImage/releases/download/0.5.23-2%402026-12-02_1796197191/Lutris%2Bwine-0.5.23-2-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED lutris"
+          curl -fsSL -o "$ROOT/mgba/mgba" "https://github.com/pkgforge-dev/mGBA-AppImage-Enhanced/releases/download/0.10.5-5%402026-12-02_1796197460/mGBA-0.10.5-5-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED mgba"
+          curl -fsSL -o "$ROOT/mpv/mpv" "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-11-07_1794059289/mpv-v0.42.0-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED mpv"
+          curl -fsSL -o "$ROOT/obs-studio/obs-studio" "https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.0.3-1%402026-12-02_1796196858/OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED obs-studio"
+          curl -fsSL -o "$ROOT/xenia-canary/xenia-canary" "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/download/02d2cb5%402026-12-02_1796196750/Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED xenia-canary"
+          chmod +x "$ROOT"/lutris/lutris "$ROOT"/mgba/mgba "$ROOT"/mpv/mpv "$ROOT"/obs-studio/obs-studio "$ROOT"/xenia-canary/xenia-canary
+      - name: Both paths, then compare
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"; C=amcheck/.github/scripts/measure
+          for app in lutris mgba mpv obs-studio xenia-canary; do
+            for mode in extract single; do
+              out="$ROOT/out-$mode-$app"; mkdir -p "$out"
+              t0=$(date +%s)
+              REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app yes "$out" > "$ROOT/log-$mode-$app.txt" 2>&1; rc1=$?
+              t1=$(date +%s)
+              if [ ! -e "$out/static-missing-$app" ]; then
+                REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1
+              fi
+              t2=$(date +%s)
+              echo "TIME $mode $app rc=$rc1 requires=$((t1-t0))s probe=$((t2-t1))s"
+              echo "VERDICT $mode $app: $(cat "$out/probe-$app" 2>/dev/null || echo none)"
+            done
+            for f in requires-raw requires static-missing probe; do
+              a="$ROOT/out-extract-$app/$f-$app"; b="$ROOT/out-single-$app/$f-$app"
+              if [ ! -e "$a" ] && [ ! -e "$b" ]; then r=ABSENT-BOTH
+              elif diff -q "$a" "$b" >/dev/null 2>&1; then r=SAME
+              else r=DIFF; fi
+              echo "CMP $app $f $r"
+              if [ "$r" = DIFF ]; then echo "   extract: $(paste -sd' ' "$a" 2>/dev/null | cut -c1-240)"; echo "   single : $(paste -sd' ' "$b" 2>/dev/null | cut -c1-240)"; fi
+            done
+          done
+          echo "--- single-path messages:"; grep -h "single-run:\|single launch\|launch-once" "$ROOT"/log-single-*.txt | cut -c1-200 | head -20
+  g3:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download group 3
+        run: |
+          ROOT="$RUNNER_TEMP/opt"; mkdir -p "$ROOT/audio-sharing" "$ROOT/eyedropper" "$ROOT/mariokart64recomp" "$ROOT/qtcreator" "$ROOT/tuxfootball"
+          curl -fsSL -o "$ROOT/audio-sharing/audio-sharing" "https://github.com/pkgforge-dev/Audio-Sharing-AppImage/releases/download/0.2.4-4%402026-12-02_1796183196/Audio_Sharing-0.2.4-4-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED audio-sharing"
+          curl -fsSL -o "$ROOT/eyedropper/eyedropper" "https://github.com/pkgforge-dev/Eyedropper-AppImage/releases/download/2.2.2-1%402026-12-02_1796197202/Eyedropper-2.2.2-1-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED eyedropper"
+          curl -fsSL -o "$ROOT/mariokart64recomp/mariokart64recomp" "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/download/0.9.2%402026-12-02_1796184259/MarioKart64Recompiled-0.9.2-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED mariokart64recomp"
+          curl -fsSL -o "$ROOT/qtcreator/qtcreator" "https://github.com/pkgforge-dev/QtCreator-AppImage/releases/download/20.0.2-3%402026-10-27_1793080187/Qt_Creator-20.0.2-3-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED qtcreator"
+          curl -fsSL -o "$ROOT/tuxfootball/tuxfootball" "https://github.com/pkgforge-dev/Tux-Football-AppImage/releases/download/0.3.1-1%402026-11-01_1793557796/Tux_Football-0.3.1-1-anylinux-x86_64.AppImage" || echo "DOWNLOAD FAILED tuxfootball"
+          chmod +x "$ROOT"/audio-sharing/audio-sharing "$ROOT"/eyedropper/eyedropper "$ROOT"/mariokart64recomp/mariokart64recomp "$ROOT"/qtcreator/qtcreator "$ROOT"/tuxfootball/tuxfootball
+      - name: Both paths, then compare
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"; C=amcheck/.github/scripts/measure
+          for app in audio-sharing eyedropper mariokart64recomp qtcreator tuxfootball; do
+            for mode in extract single; do
+              out="$ROOT/out-$mode-$app"; mkdir -p "$out"
+              t0=$(date +%s)
+              REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app yes "$out" > "$ROOT/log-$mode-$app.txt" 2>&1; rc1=$?
+              t1=$(date +%s)
+              if [ ! -e "$out/static-missing-$app" ]; then
+                REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1
+              fi
+              t2=$(date +%s)
+              echo "TIME $mode $app rc=$rc1 requires=$((t1-t0))s probe=$((t2-t1))s"
+              echo "VERDICT $mode $app: $(cat "$out/probe-$app" 2>/dev/null || echo none)"
+            done
+            for f in requires-raw requires static-missing probe; do
+              a="$ROOT/out-extract-$app/$f-$app"; b="$ROOT/out-single-$app/$f-$app"
+              if [ ! -e "$a" ] && [ ! -e "$b" ]; then r=ABSENT-BOTH
+              elif diff -q "$a" "$b" >/dev/null 2>&1; then r=SAME
+              else r=DIFF; fi
+              echo "CMP $app $f $r"
+              if [ "$r" = DIFF ]; then echo "   extract: $(paste -sd' ' "$a" 2>/dev/null | cut -c1-240)"; echo "   single : $(paste -sd' ' "$b" 2>/dev/null | cut -c1-240)"; fi
+            done
+          done
+          echo "--- single-path messages:"; grep -h "single-run:\|single launch\|launch-once" "$ROOT"/log-single-*.txt | cut -c1-200 | head -20
