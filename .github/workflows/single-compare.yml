@@ -1,0 +1,69 @@
+name: single-compare
+on:
+  workflow_dispatch:
+jobs:
+  compare:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download the four apps
+        run: |
+          ROOT="$RUNNER_TEMP/opt"; mkdir -p "$ROOT/007-nightfire-remastered" "$ROOT/zk" "$ROOT/alacritty" "$ROOT/audacity"
+          curl -fsSL -o "$ROOT/007-nightfire-remastered/007-nightfire-remastered" "https://github.com/papand7/007-NightFire-Remastered/releases/download/v1.6.6/007Remastered-x86_64.AppImage"
+          curl -fsSL -o "$RUNNER_TEMP/zk.tgz" "https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-linux-amd64.tar.gz"
+          tar -xzf "$RUNNER_TEMP/zk.tgz" -C "$ROOT/zk"
+          curl -fsSL -o "$ROOT/alacritty/alacritty" "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-x86_64.AppImage"
+          curl -fsSL -o "$ROOT/audacity/audacity" "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-1%402026-12-02_1796197439/Audacity-3.7.9-1-anylinux-x86_64.AppImage"
+          chmod +x "$ROOT"/007-nightfire-remastered/* "$ROOT"/zk/zk "$ROOT"/alacritty/alacritty "$ROOT"/audacity/audacity
+          ls -l "$ROOT"/*/*
+      - name: Test the launch step (real, then a planted defect that must fail)
+        run: |
+          set +e
+          C=amcheck/.github/scripts/measure
+          bash $C/test-single.sh > "$RUNNER_TEMP/test-real.log" 2>&1; echo "REAL test-single rc=$?"; cat "$RUNNER_TEMP/test-real.log"
+          python3 -c "import sys; s=open(sys.argv[1]).read(); old=\"if has '^libGL\"; assert s.count(old)==1; open(sys.argv[2],'w').write(s.replace(old,\"if false && has '^libGL\"))" "$C/launch-once.sh" "$RUNNER_TEMP/launch-mut.sh"
+          bash $C/test-single.sh "$RUNNER_TEMP/launch-mut.sh" > "$RUNNER_TEMP/test-mut.log" 2>&1; echo "PLANTED test-single rc=$? (expect non-zero)"; grep -E "^FAIL" "$RUNNER_TEMP/test-mut.log" | cut -c1-120
+      - name: Run both paths on the four apps
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"; C=amcheck/.github/scripts/measure
+          for mode in extract single; do
+            for spec in 007-nightfire-remastered:yes zk:no alacritty:yes audacity:yes; do
+              app=${spec%%:*}; gui=${spec##*:}
+              out="$ROOT/out-$mode-$app"; mkdir -p "$out"
+              t0=$(date +%s)
+              REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app $gui "$out" > "$ROOT/log-$mode-$app.txt" 2>&1; rc1=$?
+              t1=$(date +%s)
+              REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1; rc2=$?
+              t2=$(date +%s)
+              echo "TIME $mode $app requires=$((t1-t0))s probe=$((t2-t1))s rc=$rc1/$rc2"
+            done
+          done
+      - name: Compare the two paths
+        if: always()
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"
+          for app in 007-nightfire-remastered zk alacritty audacity; do
+            echo "=================== $app"
+            for f in requires-raw requires static-missing probe; do
+              a="$ROOT/out-extract-$app/$f-$app"; b="$ROOT/out-single-$app/$f-$app"
+              if [ ! -e "$a" ] && [ ! -e "$b" ]; then echo "  $f: absent in both"; continue; fi
+              if diff -q "$a" "$b" >/dev/null 2>&1; then r=SAME; else r=DIFFERENT; fi
+              echo "  $f: $r"
+              echo "     extract: $(paste -sd' ' "$a" 2>/dev/null | cut -c1-220)"
+              echo "     single : $(paste -sd' ' "$b" 2>/dev/null | cut -c1-220)"
+            done
+            echo "  single log:"; grep -E "^requires |single-run|single launch" "$ROOT/log-single-$app.txt" | cut -c1-200 | head -4
+          done
