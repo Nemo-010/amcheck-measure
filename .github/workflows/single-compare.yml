@@ -45,7 +45,8 @@ jobs:
               t0=$(date +%s)
               REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app $gui "$out" > "$ROOT/log-$mode-$app.txt" 2>&1; rc1=$?
               t1=$(date +%s)
-              REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1; rc2=$?
+              rc2=0
+              if [ "$gui" = yes ]; then REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$out" >> "$ROOT/log-$mode-$app.txt" 2>&1; rc2=$?; fi
               t2=$(date +%s)
               echo "TIME $mode $app requires=$((t1-t0))s probe=$((t2-t1))s rc=$rc1/$rc2"
             done
@@ -58,6 +59,7 @@ jobs:
           for app in 007-nightfire-remastered zk alacritty audacity; do
             echo "=================== $app"
             for f in requires-raw requires static-missing probe; do
+              if [ "$f" = probe ] && [ "$app" = zk ]; then continue; fi
               a="$ROOT/out-extract-$app/$f-$app"; b="$ROOT/out-single-$app/$f-$app"
               if [ ! -e "$a" ] && [ ! -e "$b" ]; then echo "  $f: absent in both"; continue; fi
               if diff -q "$a" "$b" >/dev/null 2>&1; then r=SAME; else r=DIFFERENT; fi
