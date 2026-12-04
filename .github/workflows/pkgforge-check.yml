@@ -1,0 +1,47 @@
+name: pkgforge-check
+on:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download pkgforge-dev Anylinux AppImages
+        run: |
+          ROOT="$RUNNER_TEMP/pk/opt"
+          mkdir -p "$ROOT/alacritty" "$ROOT/audacity"
+          curl -fsSL -o "$ROOT/alacritty/alacritty" "https://github.com/pkgforge-dev/alacritty-AppImage/releases/download/v0.17.0%402026-12-02_1796197183/Alacritty-v0.17.0-anylinux-x86_64.AppImage"
+          curl -fsSL -o "$ROOT/audacity/audacity" "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-1%402026-12-02_1796197439/Audacity-3.7.9-1-anylinux-x86_64.AppImage"
+          chmod +x "$ROOT"/*/*
+          ls -l "$ROOT"/*/*
+      - name: Requirement check (extract mode, as the sweep runs it)
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP/pk"; C=amcheck/.github/scripts/measure
+          for app in alacritty audacity; do
+            mkdir -p "$ROOT/out-$app"
+            REQ_SECS=20 bash $C/requires-run.sh "$ROOT/opt" $app $app yes "$ROOT/out-$app" > "$ROOT/req-$app.log" 2>&1
+            echo "== $app requires-run rc=$?"
+            grep -E "^requires " "$ROOT/req-$app.log" | cut -c1-400
+            echo "-- runtime stderr (first lines):"; head -n 4 "$ROOT/out-$app/runtime-run1-$app.log" 2>/dev/null | cut -c1-300
+          done
+      - name: Probe (OpenGL and Vulkan)
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP/pk"; C=amcheck/.github/scripts/measure
+          for app in alacritty audacity; do
+            PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" $app $app "$ROOT/out-$app" > "$ROOT/probe-$app.log" 2>&1
+            echo "== $app probe rc=$?"; cat "$ROOT/out-$app/probe-$app" 2>/dev/null
+            head -n 1 "$ROOT/out-$app"/probe-log-opengl-run1-$app.txt 2>/dev/null
+          done
