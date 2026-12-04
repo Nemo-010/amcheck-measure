@@ -1,0 +1,41 @@
+name: needed-check
+on:
+  workflow_dispatch:
+jobs:
+  needed:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 90
+    steps:
+      - name: Extract and inspect
+        run: |
+          set +e
+          sudo apt-get update -qq >/dev/null 2>&1; sudo apt-get install -y -qq binutils >/dev/null 2>&1
+          W="$RUNNER_TEMP/n"; mkdir -p "$W"
+          mkdir -p "$W/xenia-canary" && curl -fsSL -o "$W/xenia-canary/xenia-canary" "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/download/02d2cb5%402026-12-02_1796196750/Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage" && chmod +x "$W/xenia-canary/xenia-canary"
+          (cd "$W/xenia-canary" && "./xenia-canary" --appimage-extract >/dev/null 2>&1); echo "EXTRACT xenia-canary rc=$? files=$(find "$W/xenia-canary/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/ioquake3" && curl -fsSL -o "$W/ioquake3/ioquake3" "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/52088b9ea%402026-12-02_1796196488/Quake_III_Arena-52088b9ea-anylinux-x86_64.AppImage" && chmod +x "$W/ioquake3/ioquake3"
+          (cd "$W/ioquake3" && "./ioquake3" --appimage-extract >/dev/null 2>&1); echo "EXTRACT ioquake3 rc=$? files=$(find "$W/ioquake3/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/corsixth" && curl -fsSL -o "$W/corsixth/corsixth" "https://github.com/pkgforge-dev/CorsixTH-AppImage-Enhanced/releases/download/v0.70.3%402026-12-02_1796195442/CorsixTH-v0.70.3-anylinux-x86_64.AppImage" && chmod +x "$W/corsixth/corsixth"
+          (cd "$W/corsixth" && "./corsixth" --appimage-extract >/dev/null 2>&1); echo "EXTRACT corsixth rc=$? files=$(find "$W/corsixth/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/kdenlive" && curl -fsSL -o "$W/kdenlive/kdenlive" "https://github.com/pkgforge-dev/kdenlive-AppImage-Enhanced/releases/download/26.08.3-1%402026-12-02_1796197185/Kdenlive-26.08.3-1-anylinux-x86_64.AppImage" && chmod +x "$W/kdenlive/kdenlive"
+          (cd "$W/kdenlive" && "./kdenlive" --appimage-extract >/dev/null 2>&1); echo "EXTRACT kdenlive rc=$? files=$(find "$W/kdenlive/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/lutris" && curl -fsSL -o "$W/lutris/lutris" "https://github.com/pkgforge-dev/Lutris-AppImage/releases/download/0.5.23-2%402026-12-02_1796197191/Lutris%2Bwine-0.5.23-2-anylinux-x86_64.AppImage" && chmod +x "$W/lutris/lutris"
+          (cd "$W/lutris" && "./lutris" --appimage-extract >/dev/null 2>&1); echo "EXTRACT lutris rc=$? files=$(find "$W/lutris/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/mariokart64recomp" && curl -fsSL -o "$W/mariokart64recomp/mariokart64recomp" "https://github.com/pkgforge-dev/MarioKart64Recomp-AppImage/releases/download/0.9.2%402026-12-02_1796184259/MarioKart64Recompiled-0.9.2-anylinux-x86_64.AppImage" && chmod +x "$W/mariokart64recomp/mariokart64recomp"
+          (cd "$W/mariokart64recomp" && "./mariokart64recomp" --appimage-extract >/dev/null 2>&1); echo "EXTRACT mariokart64recomp rc=$? files=$(find "$W/mariokart64recomp/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/mpv" && curl -fsSL -o "$W/mpv/mpv" "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-11-07_1794059289/mpv-v0.42.0-anylinux-x86_64.AppImage" && chmod +x "$W/mpv/mpv"
+          (cd "$W/mpv" && "./mpv" --appimage-extract >/dev/null 2>&1); echo "EXTRACT mpv rc=$? files=$(find "$W/mpv/squashfs-root" -type f 2>/dev/null | wc -l)"
+          mkdir -p "$W/gimp" && curl -fsSL -o "$W/gimp/gimp" "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.8-2%402026-12-02_1796194853/GIMP-3.2.8-2-anylinux-x86_64.AppImage" && chmod +x "$W/gimp/gimp"
+          (cd "$W/gimp" && "./gimp" --appimage-extract >/dev/null 2>&1); echo "EXTRACT gimp rc=$? files=$(find "$W/gimp/squashfs-root" -type f 2>/dev/null | wc -l)"
+          for a in xenia-canary ioquake3 corsixth kdenlive lutris mariokart64recomp mpv gimp; do
+            echo "== $a: NEEDED GL/Vulkan entries (readelf -d)"
+            find "$W/$a/squashfs-root" -type f -perm -u+x 2>/dev/null | while read -r f; do
+              if head -c4 "$f" 2>/dev/null | grep -q ELF; then readelf -d "$f" 2>/dev/null | grep NEEDED | grep -E 'libGL|libEGL|libvulkan|libGLX|libGLES' | sed "s|^|  ${f#$W/$a/squashfs-root/}: |"; fi
+            done
+            echo "== $a: GL/Vulkan library names mentioned in ELF files (strings)"
+            find "$W/$a/squashfs-root" -type f 2>/dev/null | while read -r f; do
+              if head -c4 "$f" 2>/dev/null | grep -q ELF; then grep -aoE 'libGL\.so[.0-9]*|libvulkan\.so[.0-9]*|libvulkan_lvp\.so|libEGL\.so[.0-9]*|libGLESv2\.so[.0-9]*' "$f" 2>/dev/null | sort -u | sed "s|^|  ${f#$W/$a/squashfs-root/}: |"; fi
+            done | head -40
+            echo "== $a: GL/Vulkan libraries bundled in the tree"
+            find "$W/$a/squashfs-root" \( -name 'libGL*' -o -name 'libvulkan*' -o -name 'libEGL*' \) 2>/dev/null | sed "s|^|  |" | head -10
+          done
