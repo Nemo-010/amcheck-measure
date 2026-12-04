@@ -59,6 +59,18 @@ trap cleanup EXIT
 # 1. static check (ldd), twice. It runs in the base container with the
 #    AppImage's own libraries on LD_LIBRARY_PATH, so the runner's libraries
 #    cannot satisfy it.
+# A fresh X server for every launch. Launches that share one server are not
+# independent: GIMP maps libGL on the first client on a server and not on a second
+# (debug run 47363008652). start_xvfb stops the previous sidecar and waits for the socket.
+start_xvfb() {
+  docker rm -f "$xname" >/dev/null 2>&1 || true
+  rm -rf "$xdir" && mkdir -p "$xdir"
+  docker run -d --rm --name "$xname" -v "$xdir":/tmp/.X11-unix "$xvfb_img" \
+    Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset >/dev/null || return 1
+  for _ in $(seq 1 30); do [ -S "$xdir/X99" ] && return 0; sleep 1; done
+  return 1
+}
+
 for run in 1 2; do
   runwork="$work/run$run"
   mkdir -p "$runwork/extract"
@@ -82,17 +94,12 @@ if [ -s "$work/static-missing" ]; then
   echo "requires $app: ldd reports missing libraries, runtime check skipped"
 else
   # 2. runtime check (GUI apps only), twice. The static check found nothing.
-  if [ "$gui" = yes ]; then
-    docker run -d --rm --name "$xname" -v "$xdir":/tmp/.X11-unix "$xvfb_img" \
-      Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset >/dev/null || {
-        echo "requires-run: could not start Xvfb sidecar" >&2; exit 1; }
-    for _ in $(seq 1 30); do [ -S "$xdir/X99" ] && break; sleep 1; done
-    [ -S "$xdir/X99" ] || { echo "requires-run: Xvfb socket never appeared" >&2; exit 1; }
-  fi
   for run in 1 2; do
     runwork="$work/run$run"
     : > "$runwork/runtime.txt"
     if [ "$gui" = yes ]; then
+      # a fresh X server for every launch: a second client on a shared server behaves differently
+      start_xvfb || { echo "requires-run: Xvfb did not start for run $run" >&2; exit 1; }
       docker run --rm --network none $appimage_flags \
         -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
         $appimage_env \

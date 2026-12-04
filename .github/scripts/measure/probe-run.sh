@@ -55,11 +55,17 @@ cleanup() {
 }
 trap cleanup EXIT
 
-docker run -d --rm --name "$xname" -v "$xdir":/tmp/.X11-unix "$xvfb_img" \
-  Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset >/dev/null || {
-    echo "probe-run: could not start Xvfb sidecar" >&2; exit 1; }
-for _ in $(seq 1 30); do [ -S "$xdir/X99" ] && break; sleep 1; done
-[ -S "$xdir/X99" ] || { echo "probe-run: Xvfb socket never appeared" >&2; exit 1; }
+# A fresh X server for every launch. Launches that share one server are not
+# independent: GIMP maps libGL on the first client on a server and not on a second
+# (debug run 47363008652). start_xvfb stops the previous sidecar and waits for the socket.
+start_xvfb() {
+  docker rm -f "$xname" >/dev/null 2>&1 || true
+  rm -rf "$xdir" && mkdir -p "$xdir"
+  docker run -d --rm --name "$xname" -v "$xdir":/tmp/.X11-unix "$xvfb_img" \
+    Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset >/dev/null || return 1
+  for _ in $(seq 1 30); do [ -S "$xdir/X99" ] && return 0; sleep 1; done
+  return 1
+}
 
 declare -A verdict miss
 for api in opengl vulkan; do
@@ -67,6 +73,7 @@ for api in opengl vulkan; do
   [ "$api" = vulkan ] && icd="/usr/share/vulkan/icd.d/lvp_icd.json"
   for run in 1 2; do
     txt="$out/probe-log-$api-run$run-$app.txt"
+    start_xvfb || { echo "probe-run: Xvfb did not start for $api run $run" >&2; exit 1; }
     docker run --rm --network none \
       -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
       $appimage_env $appimage_flags ${icd:+-e VK_ICD_FILENAMES=$icd} \
