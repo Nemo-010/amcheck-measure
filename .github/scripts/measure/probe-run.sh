@@ -28,6 +28,21 @@ gl_img=${PROBE_GL_IMAGE:-amcheck-req-gl:local}
 xvfb_img=${REQ_XVFB:-amcheck-req-xvfb:local}
 secs=${PROBE_SECS:-20}
 mkdir -p "$out" || exit 1
+# single mode: requires-run.sh already wrote the probe from its one launch
+if [ "${REQ_APPIMAGE_MODE:-extract}" = single ]; then
+  echo "probe-run: single mode, the probe for $app was written by requires-run.sh" >&2
+  exit 0
+fi
+# How AppImages run inside containers. extract (default): the AppImage is extracted
+# or run with APPIMAGE_EXTRACT_AND_RUN=1, no FUSE. mount: the container gets FUSE
+# (privileged: SYS_ADMIN, /dev/fuse, AppArmor unconfined) and the AppImage runs from
+# its FUSE mount, with no extraction.
+mode=${REQ_APPIMAGE_MODE:-extract}
+case "$mode" in
+  extract) appimage_flags="-e REQ_APPIMAGE_MODE=extract"; appimage_env="-e APPIMAGE_EXTRACT_AND_RUN=1" ;;
+  mount) appimage_flags="-e REQ_APPIMAGE_MODE=mount --device /dev/fuse --cap-add SYS_ADMIN --security-opt apparmor=unconfined"; appimage_env="" ;;
+  *) echo "REQ_APPIMAGE_MODE must be extract or mount" >&2; exit 2 ;;
+esac
 
 work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/probe.XXXXXX") || exit 1
 xdir="$work/x11"
@@ -54,7 +69,7 @@ for api in opengl vulkan; do
     txt="$out/probe-log-$api-run$run-$app.txt"
     docker run --rm --network none \
       -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
-      -e APPIMAGE_EXTRACT_AND_RUN=1 ${icd:+-e VK_ICD_FILENAMES=$icd} \
+      $appimage_env $appimage_flags ${icd:+-e VK_ICD_FILENAMES=$icd} \
       -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \
       "$gl_img" bash /scripts/probe-inside.sh /app "$app" "$secs" "$api" > "$txt" 2>&1
     v=$(sed -n 's/.*verdict=\([a-z_]*\).*/\1/p' "$txt" | head -1)

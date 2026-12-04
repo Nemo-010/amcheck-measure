@@ -22,10 +22,26 @@ root=$1 dir=$2 app=$3 gui=$4 out=$5
 tree="$root/$dir"
 [ -d "$tree" ] || { echo "requires-run: no directory $tree" >&2; exit 1; }
 case "$gui" in yes | no) ;; *) echo "requires-run: gui must be yes or no" >&2; exit 2 ;; esac
-base=${REQ_BASE:-amcheck-req-base:local}
+# mount mode needs libfuse2 in the static and runtime container; extract mode must not have it
+base=${REQ_BASE:-$([ "${REQ_APPIMAGE_MODE:-extract}" = mount ] && echo amcheck-req-fuse:local || echo amcheck-req-base:local)}
 xvfb_img=${REQ_XVFB:-amcheck-req-xvfb:local}
 secs=${REQ_SECS:-30}
 mkdir -p "$out" || exit 1
+# How AppImages run inside containers. extract (default): the AppImage is extracted
+# or run with APPIMAGE_EXTRACT_AND_RUN=1, no FUSE. mount: the container gets FUSE
+# (privileged: SYS_ADMIN, /dev/fuse, AppArmor unconfined) and the AppImage runs from
+# its FUSE mount, with no extraction.
+mode=${REQ_APPIMAGE_MODE:-extract}
+case "$mode" in
+  extract) appimage_flags="-e REQ_APPIMAGE_MODE=extract"; appimage_env="-e APPIMAGE_EXTRACT_AND_RUN=1" ;;
+  mount) appimage_flags="-e REQ_APPIMAGE_MODE=mount --device /dev/fuse --cap-add SYS_ADMIN --security-opt apparmor=unconfined"; appimage_env="" ;;
+  single) appimage_flags="-e REQ_APPIMAGE_MODE=single"; appimage_env="" ;;
+  *) echo "REQ_APPIMAGE_MODE must be extract, mount or single" >&2; exit 2 ;;
+esac
+# single: one extraction, one static pass, one launch (single-run.sh writes all outputs)
+if [ "$mode" = single ]; then
+  exec bash "$here/single-run.sh" "$root" "$dir" "$app" "$gui" "$out"
+fi
 
 work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/req.XXXXXX") || exit 1
 xdir="$work/x11"
@@ -46,7 +62,7 @@ trap cleanup EXIT
 for run in 1 2; do
   runwork="$work/run$run"
   mkdir -p "$runwork/extract"
-  docker run --rm --network none \
+  docker run --rm --network none $appimage_flags \
     -v "$tree":/app:ro -v "$runwork/extract":/work -v "$here":/scripts:ro \
     "$base" bash /scripts/requires-static.sh /app "$app" /work \
     > "$runwork/static.txt" 2> "$runwork/static.err" || {
@@ -77,9 +93,9 @@ else
     runwork="$work/run$run"
     : > "$runwork/runtime.txt"
     if [ "$gui" = yes ]; then
-      docker run --rm --network none \
+      docker run --rm --network none $appimage_flags \
         -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
-        -e APPIMAGE_EXTRACT_AND_RUN=1 \
+        $appimage_env \
         -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \
         "$base" bash /scripts/requires-runtime.sh /app "$app" "$secs" \
         > "$runwork/runtime.txt" 2> "$runwork/runtime.err"
