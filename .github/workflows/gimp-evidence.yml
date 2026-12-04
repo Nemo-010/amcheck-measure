@@ -1,0 +1,36 @@
+name: gimp-evidence
+on:
+  workflow_dispatch:
+jobs:
+  gimp:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download gimp
+        run: |
+          ROOT="$RUNNER_TEMP/opt"; mkdir -p "$ROOT/gimp"
+          curl -fsSL -o "$ROOT/gimp/gimp" "https://github.com/pkgforge-dev/GIMP-and-PhotoGIMP-AppImage/releases/download/3.2.8-2%402026-12-02_1796194853/GIMP-3.2.8-2-anylinux-x86_64.AppImage"
+          chmod +x "$ROOT/gimp/gimp"
+      - name: Both paths and their evidence
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP"; C=amcheck/.github/scripts/measure
+          for mode in extract single; do
+            out="$ROOT/out-$mode"; mkdir -p "$out"
+            REQ_APPIMAGE_MODE=$mode REQ_SECS=20 SINGLE_SECS=20 bash $C/requires-run.sh "$ROOT/opt" gimp gimp yes "$out" > "$ROOT/log-$mode.txt" 2>&1
+            REQ_APPIMAGE_MODE=$mode PROBE_SECS=20 bash $C/probe-run.sh "$ROOT/opt" gimp gimp "$out" >> "$ROOT/log-$mode.txt" 2>&1
+            echo "===== $mode: probe file"; cat "$out/probe-gimp" 2>/dev/null
+            for f in "$out"/probe-log-*; do echo "----- $f"; cat "$f" | cut -c1-300; done
+            for f in "$out"/runtime-run*.log "$out"/static-run1-gimp.log; do [ -f "$f" ] && { echo "----- $f"; head -n 8 "$f" | cut -c1-300; }; done
+          done
