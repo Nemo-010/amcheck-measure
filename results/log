@@ -59830,3 +59830,9 @@ GITHUB='yes'
 SITE="papand7/007-nightfire-remastered"
 DURATION=31
 -----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=28
+-----------------------------------------------------------------
