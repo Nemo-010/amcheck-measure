@@ -183,11 +183,16 @@ jobs:
           docker build -q -t amcheck-req-evidence:local -f .github/scripts/measure/requirements-images/Dockerfile.evidence .github/scripts/measure/requirements-images
 
       - name: "Check image package records 📦"
+        if: ${{ steps.decide.outputs.measure == 'true' }}
         run: |
-          # every image must carry the snapshot record written by apt-snapshot.sh record
+          # every image must carry the snapshot record written by apt-snapshot.sh record.
+          # No pipe here: a pipe would report the status of tee, not of docker run.
           for img in amcheck-req-base:local amcheck-req-xvfb:local amcheck-req-gl:local; do
-            docker run --rm "$img" sh -c 'test -s /etc/amcheck-packages.txt && echo "$(wc -l < /etc/amcheck-packages.txt) packages"' \
-              | sed "s|^|$img: |" | tee -a "$GITHUB_STEP_SUMMARY"
+            out=$(docker run --rm "$img" sh -c 'test -s /etc/amcheck-packages.txt && echo "$(wc -l < /etc/amcheck-packages.txt) packages"') || {
+              echo "::error::$img has no package record"
+              exit 1
+            }
+            echo "$img: $out" | tee -a "$GITHUB_STEP_SUMMARY"
           done
 
       - name: "Test requirement check 🧪"
