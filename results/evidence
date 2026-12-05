@@ -1,0 +1,2 @@
+
+zk MAIN=zk NEEDED=libc.so.6,libm.so.6 DLOPEN=2e0.so,entropy.so,flag.so,go-toml.so,html.EastAsianLineBreaks.so,http.Header.so,http.so,incoming.so,l.so,ld-linux-x86-64.so.2,net.so,outgoing.so,quotedprintable.so,s.so,syscall.so,tc.so,terminal.so,toml.so BUNDLED=-
