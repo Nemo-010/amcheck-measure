@@ -158,6 +158,11 @@ jobs:
           bash .github/scripts/measure/test-measure.sh
           bash .github/scripts/test-select-apps.sh
           bash .github/scripts/test-aggregate-results.sh
+          bash .github/scripts/measure/test-fields.sh
+          bash .github/scripts/measure/test-fuse-check.sh
+          bash .github/scripts/measure/test-pack-app-fields.sh
+          bash .github/scripts/measure/test-write-back.sh
+          bash .github/scripts/measure/test-write-app-fields.sh
 
       - name: "Decide 📏"
         id: decide
