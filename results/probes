@@ -86,3 +86,4 @@ vivaldi-snapshot opengl=needs_libraries_from_host vulkan=needs_libraries_from_ho
 vivaldi-stable opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libglib-2.0.so.0 vulkan_missing=libglib-2.0.so.0
 vk-music-fs opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-
 vkdt opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
+xenia-canary opengl=no vulkan=no opengl_missing=- vulkan_missing=-

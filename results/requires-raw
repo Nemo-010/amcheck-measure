@@ -461,4 +461,5 @@ vk-desktop libX11-xcb.so.1 libXcomposite.so.1 libXcursor.so.1 libXdamage.so.1 li
 vk-fast libpipewire-0.3.so.0
 vk-music-fs 
 vkdt 
+xenia-canary 
 zk 

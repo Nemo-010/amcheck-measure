@@ -59842,3 +59842,9 @@ GITHUB='yes'
 SITE="zk-org/zk"
 DURATION=46
 -----------------------------------------------------------------
+APP="xenia-canary"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="pkgforge-dev/xenia-canary-AppImage"
+DURATION=132
+-----------------------------------------------------------------

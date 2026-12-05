@@ -483,4 +483,5 @@ vk-desktop dload=82499792 install=- appimage=yes ai_file=vk-desktop.real ai_byte
 vk-fast dload=15723000 install=- appimage=yes ai_file=vk-fast ai_bytes=15723000 fuse2=no
 vk-music-fs dload=3544256 install=- appimage=yes ai_file=vk-music-fs.real ai_bytes=3544256 fuse2=yes
 vkdt dload=12855800 install=- appimage=yes ai_file=vkdt ai_bytes=12855800 fuse2=no
+xenia-canary dload=43006790 install=- appimage=yes ai_file=xenia-canary ai_bytes=43006790 fuse2=no
 zk dload=11082007 install=19434125 appimage=no ai_file=- ai_bytes=- fuse2=no

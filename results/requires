@@ -461,4 +461,5 @@ vk-desktop X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 at
 vk-fast pipewire-0.3
 vk-music-fs 
 vkdt 
+xenia-canary 
 zk 
