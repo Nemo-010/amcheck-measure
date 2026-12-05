@@ -4,6 +4,8 @@
 # loader for those is what the runtime check is meant to report.
 FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive
+COPY apt-snapshot.sh /usr/local/sbin/apt-snapshot.sh
+RUN /usr/local/sbin/apt-snapshot.sh pin
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
       libx11-6 libxcb1 libxext6 libxrender1 libxkbcommon0 libxkbcommon-x11-0 \
@@ -11,4 +13,5 @@ RUN apt-get update \
       libxcb-shape0 libxcb-xinerama0 libxcb-xkb1 libxcb-cursor0 \
       libdbus-1-3 libfontconfig1 libfreetype6 \
       ca-certificates coreutils findutils gawk sed \
+ && /usr/local/sbin/apt-snapshot.sh record \
  && rm -rf /var/lib/apt/lists/*

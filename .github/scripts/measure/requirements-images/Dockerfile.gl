@@ -9,4 +9,5 @@ RUN apt-get update \
  && apt-get install -y --no-install-recommends \
       libgl1 libglx-mesa0 libgl1-mesa-dri libegl1 libegl-mesa0 libgles2 \
       libvulkan1 mesa-vulkan-drivers libfuse2t64 \
+ && /usr/local/sbin/apt-snapshot.sh record \
  && rm -rf /var/lib/apt/lists/*
