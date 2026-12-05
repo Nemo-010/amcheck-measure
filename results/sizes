@@ -410,7 +410,7 @@ vidboards dload=123214728 install=- appimage=yes ai_file=vidboards.real ai_bytes
 vidcord dload=3327975 install=20883 appimage=no ai_file=- ai_bytes=- fuse2=no
 vidcutter dload=158535656 install=- appimage=yes ai_file=vidcutter.real ai_bytes=158535656 fuse2=yes
 viddy dload=3623684 install=20892 appimage=no ai_file=- ai_bytes=- fuse2=no
-video-cut dload=205380088 install=20897 appimage=no ai_file=- ai_bytes=- fuse2=no
+video-cut dload=205380088 install=- appimage=yes ai_file=video-cut ai_bytes=205380088 fuse2=no
 video-helper dload=378715368 install=- appimage=yes ai_file=video-helper.real ai_bytes=378715368 fuse2=yes
 video-hub dload=176414743 install=- appimage=yes ai_file=video-hub.real ai_bytes=176414743 fuse2=yes
 video-trimmer dload=109942373 install=- appimage=yes ai_file=video-trimmer ai_bytes=109942373 fuse2=no

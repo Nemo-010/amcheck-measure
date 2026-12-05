@@ -64,7 +64,7 @@ vi-ime opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 vibeprint-studio opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 vice opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 vicelauncher opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-
-video-cut opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-
+video-cut opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 video-trimmer opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 viewskater opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 vifm opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-
