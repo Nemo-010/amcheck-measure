@@ -65872,3 +65872,15 @@ GITHUB='yes'
 SITE="craig7351/bookmdviewer"
 DURATION=13
 -----------------------------------------------------------------
+APP="xenia-canary"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="pkgforge-dev/xenia-canary-AppImage"
+DURATION=67
+-----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=6
+-----------------------------------------------------------------
