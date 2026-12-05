@@ -3,7 +3,7 @@
 # scratch git repo built from real app files. Exit 0 only when all pass.
 set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
-src=${SITE_SRC:-/workspace/work/pla/apps}
+src=${SITE_SRC:-$here/fixtures/app-files}
 work=$(mktemp -d "${TMPDIR:-/tmp}/pack-test.XXXXXX") || exit 1
 trap 'rm -rf "$work"' EXIT
 fail=0
