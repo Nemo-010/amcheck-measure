@@ -432,9 +432,17 @@ jobs:
           if [ "$MEASURE" = true ]; then
             # Replaces /usr/bin/wget and curl on this runner (disposable).
             # sudo resets PATH for install scripts, so a PATH entry would not reach them.
-            bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-shim.sh" \
-              "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/download-shim.sh"
-            echo "measure: download shim installed over /usr/bin/wget and curl" | tee -a "$GITHUB_STEP_SUMMARY"
+            if bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-shim.sh" \
+                "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/download-shim.sh"; then
+              echo "measure: download shim installed over /usr/bin/wget and curl" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              # Without the shim, downloads are not counted, so a size would be wrong. Apps are still
+              # installed and tested, but this chunk writes no sizes or requirements: they stay unsized
+              # and a later run measures them. The chunk does not fail, so the run keeps its results.
+              echo "::error::download shim not installed; this chunk installs without measuring"
+              echo "measure: download shim NOT installed, this chunk measures nothing" | tee -a "$GITHUB_STEP_SUMMARY"
+              MEASURE=false
+            fi
           fi
           # Time budget for the chunk: no new app starts after CHUNK_BUDGET_S seconds. An app
           # skipped here gets no marker, so the aggregator leaves it unlisted and a later run tests it.
