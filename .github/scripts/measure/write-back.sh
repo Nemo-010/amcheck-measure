@@ -72,6 +72,13 @@ for app in $apps; do
   if [ -n "$raw" ] || awk -v a="$app" '$1 == a {found=1} END {exit !found}' "$res/requires-raw" 2>/dev/null; then
     tr ' ' '\n' <<< "$raw" | grep -v '^$' > "$work/raw-$app" || true
     probe=$(line_for "$res/probes" "$app" || true)
+    # static evidence rule (fields.sh): a no or unknown verdict with the library named and shipped
+    ev=$(line_for "$res/evidence" "$app" || true)
+    probe_out=$(assume_from_evidence "$probe" "$ev")
+    probe=$(printf '%s\n' "$probe_out" | sed -n '1p')
+    printf '%s\n' "$probe_out" | tail -n +2 | while IFS= read -r reason; do
+      [ -n "$reason" ] && echo "$app $reason" >> "$manifest"
+    done
     fuse=$(_field_value fuse2 "${rec:-}" || echo no)
     ldd_missing=no
     if [ -f "$res/static-missing" ] && grep -Fqx "$app" "$res/static-missing"; then ldd_missing=yes; fi

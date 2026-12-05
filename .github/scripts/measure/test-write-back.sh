@@ -27,6 +27,7 @@ res="$work/results"; mkdir -p "$res"
 cat "$G/007/sizes" "$G/zk/sizes" "$G/fx-gl/sizes" > "$res/sizes"
 cat "$G/007/requires-raw" "$G/zk/requires-raw" "$G/fx-gl/requires-raw" > "$res/requires-raw"
 cat "$G/007/probes" "$G/fx-gl/probes" > "$res/probes"
+cat "$G/fx-gl/evidence" > "$res/evidence"
 # apps whose ldd check found missing libraries (golden: from the run)
 cat "$G/007/static-missing" 2>/dev/null > "$res/static-missing" || : > "$res/static-missing"
 
@@ -52,14 +53,16 @@ check "007: SIZE and REQUIRES from the real run" "$want_007" "$(fields "$site/ap
 check "zk: SIZE with install, no REQUIRES line" "# SIZE: 11082007 19434125" "$(fields "$site/apps/zk")"
 
 # 3. GL fixture: probe confirmed OpenGL, libGL soname dropped. dload 0, so no SIZE line.
-check "fx-gl: OpenGL, no SIZE (dload 0)" "# REQUIRES: OpenGL" "$(fields "$site/apps/fx-gl")"
+# Its static evidence names and ships libvulkan.so.1 and the probe said vulkan=no, so Vulkan is assumed yes.
+check "fx-gl: OpenGL and assumed Vulkan, no SIZE (dload 0)" "# REQUIRES: OpenGL Vulkan" "$(fields "$site/apps/fx-gl")"
+check "fx-gl: manifest records the assumption" "1" "$(grep -c '^fx-gl assumed vulkan=yes: libvulkan.so.1 ' "$res/write-back.txt")"
 
 # 4. planted: a non-numeric download size is refused and the file restored
 check "bad-dload: restored byte for byte" "same" "$(cmp -s "$work/before-bad-dload" "$site/apps/bad-dload" && echo same || echo changed)"
 check "bad-dload: listed as rejected" "1" "$(grep -c '^bad-dload rejected' "$res/write-back.txt")"
 
-# 5. the manifest has one line per app (3 written + 1 rejected)
-check "manifest lines" "4" "$(grep -c . "$res/write-back.txt")"
+# 5. the manifest has one line per app (3 written + 1 rejected) and one assumption line
+check "manifest lines" "5" "$(grep -c . "$res/write-back.txt")"
 
 # 6. every written file still passes the site's validator
 for f in 007-nightfire-remastered zk fx-gl; do

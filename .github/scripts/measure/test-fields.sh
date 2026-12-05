@@ -48,5 +48,43 @@ check "runtime-only missing library (no ldd miss): no marker" \
 : > "$work/rawnone"
 check "nothing missing, no probe: no marker" "" "$(requires_words "$work/rawnone" '' no no)"
 
+# static evidence rule (assume_from_evidence)
+ev_named='xenia-canary MAIN=bin/x NEEDED=libc.so.6 DLOPEN=libvulkan.so.1 BUNDLED=libvulkan.so.1'
+check "named and shipped: vulkan no becomes yes, with the reason" \
+  "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
+assumed vulkan=yes: libvulkan.so.1 is named by the static evidence and shipped" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' "$ev_named")"
+check "named but not shipped: no stays no" \
+  "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' 'x MAIN=bin/x NEEDED=libc.so.6 DLOPEN=libvulkan.so.1 BUNDLED=-')"
+check "shipped but not named: no stays no" \
+  "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' 'x MAIN=bin/x NEEDED=libc.so.6 DLOPEN=- BUNDLED=-')"
+check "wrong family: a shipped libvulkan does not set opengl" \
+  "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
+assumed vulkan=yes: libvulkan.so.1 is named by the static evidence and shipped" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' "$ev_named")"
+check "probe already yes: unchanged, no reason" \
+  "opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-" \
+  "$(assume_from_evidence 'opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-' "$ev_named")"
+check "unknown (runs disagree) becomes yes when named and shipped" \
+  "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-
+assumed vulkan=yes: libvulkan.so.1 is named by the static evidence and shipped" \
+  "$(assume_from_evidence 'opengl=no vulkan=unknown opengl_missing=- vulkan_missing=-' "$ev_named")"
+check "needs_libraries_from_host is not overridden" \
+  "opengl=no vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=libx.so" \
+  "$(assume_from_evidence 'opengl=no vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=libx.so' "$ev_named")"
+check "no probe line (probe did not run): nothing added" "" \
+  "$(assume_from_evidence '' "$ev_named")"
+ev_both='mpv MAIN=bin/mpv NEEDED=libEGL.so.1 DLOPEN=libvulkan.so.1 BUNDLED=libEGL.so.1,libvulkan.so.1'
+check "both APIs named and shipped: both set, one reason each" \
+  "opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
+assumed opengl=yes: libEGL.so.1 is named by the static evidence and shipped
+assumed vulkan=yes: libvulkan.so.1 is named by the static evidence and shipped" \
+  "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' "$ev_both")"
+check "requires_words after the assumption: Vulkan word from the assumption" \
+  "Vulkan nss3" \
+  "$(requires_words "$work/raw" "$(assume_from_evidence 'opengl=no vulkan=no opengl_missing=- vulkan_missing=-' "$ev_named" | head -n 1)")"
+
 [ "$fail" -eq 0 ] && echo "all field tests passed"
 exit "$fail"

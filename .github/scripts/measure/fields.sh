@@ -84,3 +84,45 @@ requires_words() {  # requires_words <raw-file> <probe-line>
   fi
   printf '%s\n' "$words"
 }
+
+# Static evidence rule: an API verdict of no or unknown becomes yes when the static
+# evidence names that API's library and the AppImage ships it. Named means the
+# library is in NEEDED or DLOPEN of the main executable; ships means it is in BUNDLED.
+# The name patterns are the probe's own (probe-inside.sh). A verdict of yes, or
+# needs_libraries_from_host, is left as it is. No probe line (the probe did not run)
+# is left as it is.
+OPENGL_LIB_RE='^libGL\.so\.1(\.|$)|^libEGL\.so|^libGLX|^libGLESv2\.so'
+VULKAN_LIB_RE='^libvulkan\.so\.1(\.|$)'
+
+_evidence_field() {  # _evidence_field <key> <evidence-line> -> value, or "-" when absent
+  local kv
+  for kv in $2; do
+    case "$kv" in "$1="*) printf '%s\n' "${kv#"$1="}"; return 0 ;; esac
+  done
+  printf '%s\n' "-"
+}
+
+assume_from_evidence() {  # assume_from_evidence <probe-line> <evidence-line>
+  # Prints the probe line first, then one "assumed <api>=yes: <library>" line per change.
+  local probe=$1 ev=$2 bundled api re verdict name kv key out="" reasons=""
+  bundled=$(_evidence_field BUNDLED "$ev")
+  [ "$bundled" = "-" ] && bundled=""
+  bundled=$(printf '%s\n' "$bundled" | tr ',' '\n' | sed '/^$/d')
+  for api in opengl vulkan; do
+    case "$api" in opengl) re=$OPENGL_LIB_RE ;; vulkan) re=$VULKAN_LIB_RE ;; esac
+    verdict=$(_field_value "$api" "$probe") || continue
+    case "$verdict" in no|unknown) ;; *) continue ;; esac
+    name=$(printf '%s\n' "$bundled" | grep -E "$re" | head -n 1 || true)
+    [ -n "$name" ] || continue
+    reasons="${reasons}assumed $api=yes: $name is named by the static evidence and shipped"$'\n'
+    out=""
+    for kv in $probe; do
+      key=${kv%%=*}
+      if [ "$key" = "$api" ]; then out="${out:+$out }$api=yes"; else out="${out:+$out }$kv"; fi
+    done
+    probe=$out
+  done
+  printf '%s\n' "$probe"
+  [ -n "$reasons" ] && printf '%s' "$reasons"
+  return 0
+}
