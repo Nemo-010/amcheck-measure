@@ -427,7 +427,6 @@ jobs:
           fi
           # Time budget for the chunk: no new app starts after CHUNK_BUDGET_S seconds. An app
           # skipped here gets no marker, so the aggregator leaves it unlisted and a later run tests it.
-          CHUNK_BUDGET_S=1   # TEMPORARY budget test on this test copy; reverted after the run
           chunk_start=$(date +%s)
           for app in ${{ matrix.files }}; do
             if [ $(( $(date +%s) - chunk_start )) -gt "${CHUNK_BUDGET_S:-2400}" ]; then
