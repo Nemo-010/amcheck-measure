@@ -16,6 +16,8 @@
 #      PROBE_SECS      seconds before sampling (default 20)
 set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
+# shellcheck source=lib-main.sh
+. "$here/lib-main.sh"
 
 if [ "$#" -ne 4 ]; then
   echo "usage: probe-run.sh <opt-root> <install-dir> <app> <out-dir>" >&2
@@ -28,16 +30,22 @@ gl_img=${PROBE_GL_IMAGE:-amcheck-req-gl:local}
 xvfb_img=${REQ_XVFB:-amcheck-req-xvfb:local}
 secs=${PROBE_SECS:-20}
 mkdir -p "$out" || exit 1
-# single mode: requires-run.sh already wrote the probe from its one launch
-if [ "${REQ_APPIMAGE_MODE:-extract}" = single ]; then
-  echo "probe-run: single mode, the probe for $app was written by requires-run.sh" >&2
-  exit 0
+# single mode: the single launch of an AppImage already wrote the probe. A non-AppImage
+# (archive install) has no single launch, so it takes the extract path, as single-run.sh does.
+if [ "${REQ_APPIMAGE_MODE:-single}" = single ]; then
+  main=$(find_main "$tree" "$app") || { echo "probe-run: no main file for $app" >&2; exit 1; }
+  if is_appimage "$main"; then
+    echo "probe-run: single mode, the probe for $app was written by requires-run.sh" >&2
+    exit 0
+  fi
+  echo "probe-run: $app is not an AppImage, using the extract path" >&2
+  exec env REQ_APPIMAGE_MODE=extract bash "$0" "$@"
 fi
-# How AppImages run inside containers. extract (default): the AppImage is extracted
+# How AppImages run inside containers. single (default) is handled by requires-run.sh; extract: the AppImage is extracted
 # or run with APPIMAGE_EXTRACT_AND_RUN=1, no FUSE. mount: the container gets FUSE
 # (privileged: SYS_ADMIN, /dev/fuse, AppArmor unconfined) and the AppImage runs from
 # its FUSE mount, with no extraction.
-mode=${REQ_APPIMAGE_MODE:-extract}
+mode=${REQ_APPIMAGE_MODE:-single}
 case "$mode" in
   extract) appimage_flags="-e REQ_APPIMAGE_MODE=extract"; appimage_env="-e APPIMAGE_EXTRACT_AND_RUN=1" ;;
   mount) appimage_flags="-e REQ_APPIMAGE_MODE=mount --device /dev/fuse --cap-add SYS_ADMIN --security-opt apparmor=unconfined"; appimage_env="" ;;

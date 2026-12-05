@@ -23,15 +23,16 @@ tree="$root/$dir"
 [ -d "$tree" ] || { echo "requires-run: no directory $tree" >&2; exit 1; }
 case "$gui" in yes | no) ;; *) echo "requires-run: gui must be yes or no" >&2; exit 2 ;; esac
 # mount mode needs libfuse2 in the static and runtime container; extract mode must not have it
-base=${REQ_BASE:-$([ "${REQ_APPIMAGE_MODE:-extract}" = mount ] && echo amcheck-req-fuse:local || echo amcheck-req-base:local)}
+base=${REQ_BASE:-$([ "${REQ_APPIMAGE_MODE:-single}" = mount ] && echo amcheck-req-fuse:local || echo amcheck-req-base:local)}
 xvfb_img=${REQ_XVFB:-amcheck-req-xvfb:local}
 secs=${REQ_SECS:-30}
 mkdir -p "$out" || exit 1
-# How AppImages run inside containers. extract (default): the AppImage is extracted
+# How AppImages run inside containers. single (default): one extraction and one launch (single-run.sh).
+# extract: the AppImage is extracted
 # or run with APPIMAGE_EXTRACT_AND_RUN=1, no FUSE. mount: the container gets FUSE
 # (privileged: SYS_ADMIN, /dev/fuse, AppArmor unconfined) and the AppImage runs from
 # its FUSE mount, with no extraction.
-mode=${REQ_APPIMAGE_MODE:-extract}
+mode=${REQ_APPIMAGE_MODE:-single}
 case "$mode" in
   extract) appimage_flags="-e REQ_APPIMAGE_MODE=extract"; appimage_env="-e APPIMAGE_EXTRACT_AND_RUN=1" ;;
   mount) appimage_flags="-e REQ_APPIMAGE_MODE=mount --device /dev/fuse --cap-add SYS_ADMIN --security-opt apparmor=unconfined"; appimage_env="" ;;

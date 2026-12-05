@@ -4,10 +4,9 @@ on:
   repository_dispatch:
     types: [check]
 
-  # Fast path for changed apps: repository_dispatch (or manual dispatch) with
-  # what_test set to the changed app names tests only those apps; the hourly
-  # sweep covers the remainder. There is no push trigger in this repo because
-  # install scripts live in the AM repo, not here.
+  # Dispatch only: there is no schedule. what_test set to app names tests only those
+  # apps; an empty what_test takes the first how_many apps of the pool (default 500).
+  # There is no push trigger in this repo because install scripts live in the AM repo.
   workflow_dispatch:
     inputs:
       reset_stats:
@@ -40,7 +39,7 @@ on:
           - always
           - never
 
-  # Test copy: the hourly schedule is removed on purpose (dispatch only).
+  # No schedule: the sweep is started by hand (workflow_dispatch). See the header.
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
