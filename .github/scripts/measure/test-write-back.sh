@@ -24,9 +24,9 @@ fields() { grep -E '^# (SIZE|REQUIRES):' "$1" | paste -sd'|' -; }
 
 # results directory: the golden files of each app, concatenated
 res="$work/results"; mkdir -p "$res"
-cat "$G/007/sizes" "$G/zk/sizes" "$G/fx-gl/sizes" > "$res/sizes"
-cat "$G/007/requires-raw" "$G/zk/requires-raw" "$G/fx-gl/requires-raw" > "$res/requires-raw"
-cat "$G/007/probes" "$G/fx-gl/probes" > "$res/probes"
+cat "$G/007/sizes" "$G/zk/sizes" "$G/fx-gl/sizes" "$G/fx-skip/sizes" > "$res/sizes"
+cat "$G/007/requires-raw" "$G/zk/requires-raw" "$G/fx-gl/requires-raw" "$G/fx-skip/requires-raw" > "$res/requires-raw"
+cat "$G/007/probes" "$G/fx-gl/probes" "$G/fx-skip/probes" > "$res/probes"
 cat "$G/fx-gl/evidence" > "$res/evidence"
 # apps whose ldd check found missing libraries (golden: from the run)
 cat "$G/007/static-missing" 2>/dev/null > "$res/static-missing" || : > "$res/static-missing"
@@ -37,12 +37,15 @@ cp "$site_src/007-nightfire-remastered" "$site/apps/007-nightfire-remastered"
 cp "$site_src/zk" "$site/apps/zk"
 cp "$site_src/zk" "$site/apps/fx-gl"
 cp "$site_src/zk" "$site/apps/bad-dload"
+# fx-skip: listed in the skip list, with a hand-set REQUIRES that must survive write-back
+cp "$site_src/zk" "$site/apps/fx-skip"
+sed -i '/^# SITES:/a # REQUIRES: Hand set' "$site/apps/fx-skip"
 printf 'bad-dload dload=abc install=- appimage=no ai_file=- ai_bytes=-\n' >> "$res/sizes"
 printf 'bad-dload libz.so.1\n' >> "$res/requires-raw"
-for f in 007-nightfire-remastered zk fx-gl bad-dload; do cp "$site/apps/$f" "$work/before-$f"; done
+for f in 007-nightfire-remastered zk fx-gl bad-dload fx-skip; do cp "$site/apps/$f" "$work/before-$f"; done
 
 # relative paths on purpose: docker -v with a relative path names a volume
-(cd "$work" && SITE_TOOL_IMAGE="$image" bash "$here/write-back.sh" site results > "$work/run.txt" 2>&1)
+(cd "$work" && REQ_SKIP_FILE="$G/skip-list" SITE_TOOL_IMAGE="$image" bash "$here/write-back.sh" site results > "$work/run.txt" 2>&1)
 echo "write-back exit $?"
 
 # 1. measured OpenGL-less app, host libraries: SIZE, then the real entries and the marker
@@ -57,12 +60,16 @@ check "zk: SIZE with install, no REQUIRES line" "# SIZE: 11082007 19434125" "$(f
 check "fx-gl: OpenGL and assumed Vulkan, no SIZE (dload 0)" "# REQUIRES: OpenGL Vulkan" "$(fields "$site/apps/fx-gl")"
 check "fx-gl: manifest records the assumption" "1" "$(grep -c '^fx-gl assumed vulkan=yes: libvulkan.so.1 ' "$res/write-back.txt")"
 
+# 3b. skip list: the SIZE is written, the hand-set REQUIRES stays, and the manifest says so
+check "fx-skip: SIZE written, hand-set REQUIRES kept" "# SIZE: 1000|# REQUIRES: Hand set" "$(fields "$site/apps/fx-skip")"
+check "fx-skip: manifest records the kept requirements" "1" "$(grep -c '^fx-skip kept: listed in the requirements skip list' "$res/write-back.txt")"
+
 # 4. planted: a non-numeric download size is refused and the file restored
 check "bad-dload: restored byte for byte" "same" "$(cmp -s "$work/before-bad-dload" "$site/apps/bad-dload" && echo same || echo changed)"
 check "bad-dload: listed as rejected" "1" "$(grep -c '^bad-dload rejected' "$res/write-back.txt")"
 
-# 5. the manifest has one line per app (3 written + 1 rejected) and one assumption line
-check "manifest lines" "5" "$(grep -c . "$res/write-back.txt")"
+# 5. the manifest: 3 written + 1 rejected + fx-skip written + fx-skip kept, and one assumption line
+check "manifest lines" "7" "$(grep -c . "$res/write-back.txt")"
 
 # 6. every written file still passes the site's validator
 for f in 007-nightfire-remastered zk fx-gl; do

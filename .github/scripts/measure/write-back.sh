@@ -15,6 +15,11 @@ set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 # shellcheck source=fields.sh
 . "$here/fields.sh"
+# shellcheck source=skip-list.sh
+. "$here/skip-list.sh"
+# apps listed here keep their hand-set REQUIRES (REQ_SKIP_FILE overrides the list: tests)
+SKIP_LIST=${REQ_SKIP_FILE:-$here/../../amcheck-requirements-skip.txt}
+skip_list_check "$SKIP_LIST" || { echo "write-back: bad requirements skip list $SKIP_LIST" >&2; exit 1; }
 
 if [ "$#" -ne 2 ] && [ "$#" -ne 3 ]; then
   echo "usage: write-back.sh <site-root> <results-dir> [run-apps-file]" >&2
@@ -69,7 +74,9 @@ for app in $apps; do
     size_val[$app]=$(size_field "$rec" || true)
   fi
   raw=$(line_for "$res/requires-raw" "$app" || true)
-  if [ -n "$raw" ] || awk -v a="$app" '$1 == a {found=1} END {exit !found}' "$res/requires-raw" 2>/dev/null; then
+  if requirements_skipped "$app" "$SKIP_LIST"; then
+    echo "$app kept: listed in the requirements skip list, REQUIRES left as it is" >> "$manifest"
+  elif [ -n "$raw" ] || awk -v a="$app" '$1 == a {found=1} END {exit !found}' "$res/requires-raw" 2>/dev/null; then
     tr ' ' '\n' <<< "$raw" | grep -v '^$' > "$work/raw-$app" || true
     probe=$(line_for "$res/probes" "$app" || true)
     # static evidence rule (fields.sh): a no or unknown verdict with the library named and shipped

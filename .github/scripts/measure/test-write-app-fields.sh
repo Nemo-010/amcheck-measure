@@ -41,6 +41,15 @@ bash "$writer" "$work/c" --requires "OpenGL"
 check "absent --size keeps SIZE" "1" "$(grep -c '^# SIZE: 5 6$' "$work/c")"
 check "--requires replaces, one line only" "1" "$(grep -c '^# REQUIRES: ' "$work/c")"
 
+# 4b. SIZE added to a file that already has a REQUIRES line goes before it (the site order)
+printf '%s\n# REQUIRES: Hand set\n' "$base" > "$work/f"
+bash "$writer" "$work/f" --size 9
+check "SIZE inserted before an existing REQUIRES line" \
+  "# SITES: https://example.org
+# SIZE: 9
+# REQUIRES: Hand set" \
+  "$(grep -E '^# (SITES|SIZE|REQUIRES):' "$work/f")"
+
 # 5. no header line: refuse with exit 3, file untouched
 printf 'plain text\n' > "$work/d"
 bash "$writer" "$work/d" --size 1 >/dev/null 2>&1

@@ -43,11 +43,17 @@ if [ -z "$last" ]; then
   exit 3
 fi
 
+# SIZE goes before an existing REQUIRES line (hand-set or from an earlier run), so the order holds
+split=$last
+if [ "$has_size" = yes ] && [ -n "$size" ]; then
+  req_at=$(grep -nE '^# REQUIRES: ' "$tmp.rem" | head -n 1 | cut -d: -f1 || true)
+  if [ -n "$req_at" ]; then split=$((req_at - 1)); fi
+fi
 {
-  head -n "$last" "$tmp.rem"
+  head -n "$split" "$tmp.rem"
   [ "$has_size" = yes ] && [ -n "$size" ] && printf '# SIZE: %s\n' "$size"
   [ "$has_req" = yes ] && [ -n "$req" ] && printf '# REQUIRES: %s\n' "$req"
-  tail -n +"$((last + 1))" "$tmp.rem"
+  tail -n +"$((split + 1))" "$tmp.rem"
 } > "$tmp"
 
 mv "$tmp" "$file"

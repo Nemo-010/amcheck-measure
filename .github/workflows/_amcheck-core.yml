@@ -164,6 +164,7 @@ jobs:
           bash .github/scripts/measure/test-write-back.sh
           bash .github/scripts/measure/test-write-app-fields.sh
           bash .github/scripts/measure/test-extract-readable.sh
+          bash .github/scripts/measure/test-skip-list.sh
 
       - name: "Decide 📏"
         id: decide
@@ -430,6 +431,10 @@ jobs:
           CHUNK="${{ matrix.chunk }}"
           mkdir -p results/job-$CHUNK
           if [ "$MEASURE" = true ]; then
+            # Requirements skip list: a bad line fails the run before any app is installed.
+            . "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/skip-list.sh"
+            skip_list_check "$GITHUB_WORKSPACE/amcheck/.github/amcheck-requirements-skip.txt" || {
+              echo "::error::bad requirements skip list (amcheck-requirements-skip.txt)"; exit 1; }
             # Replaces /usr/bin/wget and curl on this runner (disposable).
             # sudo resets PATH for install scripts, so a PATH entry would not reach them.
             if bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-shim.sh" \
@@ -573,6 +578,9 @@ jobs:
                   bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/measure-app.sh" \
                     /opt "$LASTDIR" "$app" /var/lib/am-measure/dlog "results/job-$CHUNK/size-$app" \
                     || echo "measure failed for $app, no size record" | tee -a "$GITHUB_STEP_SUMMARY"
+                  if requirements_skipped "$app" "$GITHUB_WORKSPACE/amcheck/.github/amcheck-requirements-skip.txt"; then
+                    echo "$app: requirements check skipped (amcheck-requirements-skip.txt), size kept" | tee -a "$GITHUB_STEP_SUMMARY"
+                  else
                   # Requirements: gui=yes only when AM wrote a launcher with Exec=<app>
                   gui=no
                   if grep -qs "^Exec=$app\\b" /usr/local/share/applications/*AM.desktop 2>/dev/null; then gui=yes; fi
@@ -585,6 +593,7 @@ jobs:
                     bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/probe-run.sh" \
                       /opt "$LASTDIR" "$app" "results/job-$CHUNK/req-$app" \
                       || echo "probe failed for $app, no probe record" | tee -a "$GITHUB_STEP_SUMMARY"
+                  fi
                   fi
                 fi
 
