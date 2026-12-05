@@ -1,0 +1,39 @@
+name: evidence-check
+on:
+  workflow_dispatch:
+jobs:
+  ev:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: Nemo-010/amcheck
+          ref: size-requirements
+          path: amcheck
+      - name: Build images
+        run: |
+          cd amcheck/.github/scripts/measure/requirements-images
+          docker build -q -f Dockerfile.base -t amcheck-req-base:local .
+          docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
+          docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+      - name: Download and run the extract path
+        run: |
+          set +e
+          ROOT="$RUNNER_TEMP/opt"; C=amcheck/.github/scripts/measure
+          for spec in ioquake3:ioquake3:yes mpv:mpv:yes xenia-canary:xenia-canary:yes; do
+            app=${spec%%:*}; rest=${spec#*:}; url=$(echo "$rest" | cut -d: -f1)
+            true
+          done
+          mkdir -p "$ROOT/ioquake3" "$ROOT/mpv" "$ROOT/xenia-canary"
+          curl -fsSL -o "$ROOT/ioquake3/ioquake3" "https://github.com/pkgforge-dev/ioquake3-AppImage/releases/download/52088b9ea%402026-12-02_1796196488/Quake_III_Arena-52088b9ea-anylinux-x86_64.AppImage"
+          curl -fsSL -o "$ROOT/mpv/mpv" "https://github.com/pkgforge-dev/mpv-AppImage/releases/download/v0.42.0%402026-11-07_1794059289/mpv-v0.42.0-anylinux-x86_64.AppImage"
+          curl -fsSL -o "$ROOT/xenia-canary/xenia-canary" "https://github.com/pkgforge-dev/xenia-canary-AppImage/releases/download/02d2cb5%402026-12-02_1796196750/Xenia_Canary-02d2cb5-anylinux-x86_64.AppImage"
+          chmod +x "$ROOT"/*/*
+          for app in ioquake3 mpv xenia-canary; do
+            out="$RUNNER_TEMP/ev-out/$app"; mkdir -p "$out"
+            REQ_APPIMAGE_MODE=extract REQ_SECS=20 bash $C/requires-run.sh "$ROOT" $app $app yes "$out" > "$RUNNER_TEMP/ev-$app.log" 2>&1
+            echo "RC $app $?"
+            cat "$out/evidence-$app" 2>/dev/null || echo "NO EVIDENCE $app"
+            head -n 3 "$RUNNER_TEMP/ev-$app.log" | cut -c1-200
+          done
