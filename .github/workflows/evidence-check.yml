@@ -17,6 +17,7 @@ jobs:
           docker build -q -f Dockerfile.base -t amcheck-req-base:local .
           docker build -q -f Dockerfile.xvfb -t amcheck-req-xvfb:local .
           docker build -q -f Dockerfile.gl -t amcheck-req-gl:local .
+          docker build -q -f Dockerfile.evidence -t amcheck-req-evidence:local .
       - name: Download and run the extract path
         run: |
           set +e
