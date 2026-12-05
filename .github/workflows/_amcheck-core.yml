@@ -163,6 +163,7 @@ jobs:
           bash .github/scripts/measure/test-pack-app-fields.sh
           bash .github/scripts/measure/test-write-back.sh
           bash .github/scripts/measure/test-write-app-fields.sh
+          bash .github/scripts/measure/test-extract-readable.sh
 
       - name: "Decide 📏"
         id: decide

@@ -36,7 +36,8 @@ if is_appimage "$main"; then
     [ -n "$root" ] && [ -d "$root" ] || { echo "requires-static: AppImage did not mount for $main" >&2; cat "$work/mount.log" >&2; exit 1; }
     trap '[ -n "$mount_pid" ] && kill "$mount_pid" 2>/dev/null; true' EXIT
   else
-    (cd "$work" && "$main" --appimage-extract >/dev/null 2>&1) || {
+    # the tree is root-owned and mode 0700 after extraction; the host reads it for evidence, so open it up
+    (cd "$work" && "$main" --appimage-extract >/dev/null 2>&1 && chmod -R a+rX squashfs-root) || {
       echo "requires-static: --appimage-extract failed for $main" >&2
       exit 1
     }

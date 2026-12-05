@@ -48,9 +48,10 @@ cleanup() {
 }
 trap cleanup EXIT
 
-# 1. extract once: the AppImage writes squashfs-root into the working directory
+# 1. extract once: the AppImage writes squashfs-root into the working directory. The tree is
+# root-owned and mode 0700; chmod opens it for the host, which reads it for evidence.
 docker run --rm --network none -v "$tree":/app:ro -v "$work/ext":/work -w /work "$base" \
-  sh -c "\"/app/$mainname\" --appimage-extract >/work/extract.log 2>&1" || true
+  sh -c "\"/app/$mainname\" --appimage-extract >/work/extract.log 2>&1 && chmod -R a+rX /work/squashfs-root" || true
 x="$work/ext/squashfs-root"
 [ -d "$x" ] || { echo "single-run: extraction produced no tree for $app" >&2; exit 1; }
 
