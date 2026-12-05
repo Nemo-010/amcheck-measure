@@ -23,6 +23,11 @@ on:
         required: false
         default: 'false'
         type: string
+      open_pr:
+        description: "Open a PR to the site with the fields (needs PLA_APP_ID, PLA_APP_KEY)"
+        required: false
+        default: 'false'
+        type: string
       retest_excluded:
         description: "TEST excluded"
         required: false
@@ -818,6 +823,92 @@ jobs:
           path: out
           if-no-files-found: error
           retention-days: 14
+
+  open-pr:
+    name: "open PR 🔀"
+    needs: [measure-gate, app-fields]
+    # Opt-in: only with open_pr=true. One PR per run, from the current site main, with the
+    # SIZE and REQUIRES lines this run wrote. Nothing is pushed unless the fields changed.
+    if: ${{ always() && inputs.open_pr == 'true' && needs.measure-gate.outputs.measure == 'true' && needs.app-fields.result == 'success' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    env:
+      SITE_REPO: Portable-Linux-Apps/Portable-Linux-Apps.github.io
+      PR_BRANCH: amcheck/size-requirements-${{ github.run_number }}-${{ github.run_attempt }}
+    steps:
+      - name: "Checkout AMCHECK"
+        uses: actions/checkout@v7
+        with:
+          path: amcheck
+
+      - name: "App token 🔑"
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.PLA_APP_ID }}
+          private-key: ${{ secrets.PLA_APP_KEY }}
+          owner: Portable-Linux-Apps
+          repositories: Portable-Linux-Apps.github.io
+
+      - name: "Download aggregated results"
+        uses: actions/download-artifact@v8
+        with:
+          name: aggregated-results
+          path: results
+
+      - name: "Checkout site main 📥"
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.SITE_REPO }}
+          ref: main
+          path: site
+          token: ${{ steps.app-token.outputs.token }}
+
+      - name: "Write fields to main 📝"
+        run: bash amcheck/.github/scripts/measure/write-back.sh site results results/run-apps
+
+      - name: "Commit and push branch 🌿"
+        id: push
+        working-directory: site
+        run: |
+          if git diff --quiet -- apps; then
+            echo "no field changed on main: no PR" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # house rule: commits are authored as Nemo, the repo identity of this bot
+          git config user.name "Nemo"
+          git config user.email "328747105+Nemo-010@users.noreply.github.com"
+          git checkout -b "$PR_BRANCH"
+          git add -- apps
+          git commit -m "Size and requirements fields from AMCHECK run $GITHUB_RUN_NUMBER"
+          git push origin "$PR_BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: "Open PR 🔀"
+        if: ${{ steps.push.outputs.changed == 'true' }}
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          {
+            echo "greetings from Port Edwards"
+            echo
+            echo "Size and requirements fields measured by AMCHECK run $GITHUB_RUN_NUMBER (attempt $GITHUB_RUN_ATTEMPT)."
+            echo "Only the SIZE and REQUIRES lines of the apps measured in that run are changed."
+            echo
+            echo "Apps (from write-back.txt of the run):"
+            grep ' written ' "$GITHUB_WORKSPACE/results/write-back.txt" | sed 's/^/- /'
+            echo
+            echo "We aim to provide the software that shapes the world of tomorrow."
+            echo
+            echo "---"
+            echo "Requested by The Watermelon 🍉 via errand."
+            echo "Conversation: https://discord.com/channels/1313385177703256064/1577682853406310531"
+          } > "$RUNNER_TEMP/pr-body.md"
+          gh pr create --repo "$SITE_REPO" --base main --head "$PR_BRANCH" \
+            --title "Size and requirements fields (AMCHECK run $GITHUB_RUN_NUMBER)" \
+            --body-file "$RUNNER_TEMP/pr-body.md" | tee -a "$GITHUB_STEP_SUMMARY"
 
   verdict:
     name: "verdict 📋"
