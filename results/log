@@ -59860,3 +59860,15 @@ GITHUB='yes'
 SITE="pkgforge-dev/xenia-canary-AppImage"
 DURATION=33
 -----------------------------------------------------------------
+APP="video-cut"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="thor27/video-cut"
+DURATION=64
+-----------------------------------------------------------------
+APP="xenia-canary"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="pkgforge-dev/xenia-canary-AppImage"
+DURATION=31
+-----------------------------------------------------------------
