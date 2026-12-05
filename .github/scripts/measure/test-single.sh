@@ -38,12 +38,19 @@ cat > "$work/none.c" <<'C'
 #include <unistd.h>
 int main(void){ sleep(300); return 0; }
 C
+cat > "$work/exits.c" <<'C'
+int main(void){ return 3; }
+C
+cat > "$work/glerr.c" <<'C'
+#include <stdio.h>
+int main(void){ fprintf(stderr, "glXCreateContext failed: no framebuffer config\n"); return 3; }
+C
 cat > "$work/missing.c" <<'C'
 #include <dlfcn.h>
 #include <stdio.h>
 int main(void){ void*h=dlopen("libnosuchthing.so.9",RTLD_NOW); if(!h){fprintf(stderr,"%s\n",dlerror());return 1;} return 0; }
 C
-for n in gl vk none missing; do
+for n in gl vk none missing exits glerr; do
   mkdir -p "$work/fx-$n"
   gcc -o "$work/fx-$n/bin" "$work/$n.c" -ldl || { echo "gcc failed for $n"; exit 1; }
   printf '#!/bin/sh\nexec "$(dirname "$0")/bin" "$@"\n' > "$work/fx-$n/AppRun"
@@ -68,6 +75,10 @@ check "Vulkan fixture: vulkan yes, opengl no" \
   "launched=yes loader_error=no missing=-|opengl=no vulkan=yes opengl_missing=- vulkan_missing=-" "$(run vk)"
 check "no GL, no Vulkan: both no" \
   "launched=yes loader_error=no missing=-|opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run none)"
+check "exits 3, no loader error, no init error: both no" \
+  "launched=no loader_error=no missing=-|opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run exits)"
+check "GL init error printed, exit 3: opengl yes" \
+  "launched=no loader_error=no missing=-|opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(run glerr)"
 check "missing dlopen library: needs_libraries_from_host with its name" \
   "launched=no loader_error=yes missing=libnosuchthing.so.9|opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libnosuchthing.so.9 vulkan_missing=libnosuchthing.so.9" "$(run missing)"
 

@@ -115,6 +115,12 @@ else
   comm -12 "$work/run1/union.txt" "$work/run2/union.txt" | grep -v '^$' > "$out/requires-raw-$app" || true
 fi
 
+# static evidence (what the main executable names): NEEDED, DLOPEN strings, named bundled libs.
+# Written next to the verdicts; not written into REQUIRES.
+ev_root=$work/run1/extract/squashfs-root
+[ -d "$ev_root" ] || ev_root=$tree
+bash "$here/evidence-run.sh" "$ev_root" "$app" "$out/evidence-$app" \
+  || echo "requires-run: evidence failed for $app" >&2
 if [ -s "$out/requires-raw-$app" ]; then
   while IFS= read -r s; do bash "$here/soname-name.sh" "$s"; done < "$out/requires-raw-$app" \
     | sort -u | paste -sd' ' - > "$out/requires-$app"

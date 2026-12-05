@@ -83,6 +83,7 @@ fi
 #   results/requires      "<app> <REQUIRES entries>"
 #   results/requires-raw  "<app> <sonames the loader reported>"
 #   results/probes        "<app> opengl=<v> vulkan=<v>"
+#   results/evidence      "<app> MAIN=.. NEEDED=.. DLOPEN=.. BUNDLED=.." (evidence.sh)
 # Consumed here, before results/ is rebuilt below.
 upsert_line() {  # upsert_line <file> <app> <line>
   local f=$1 a=$2 line=$3
@@ -109,28 +110,31 @@ for ReqDir in results/req-* results/job-*/req-*; do
   if [ -e "$ReqDir/static-missing-$reqapp" ]; then
     printf '%s\n' "$reqapp" >> results/static-missing
   fi
+  if [ -f "$ReqDir/evidence-$reqapp" ]; then
+    upsert_line results/evidence "$reqapp" "$(cat "$ReqDir/evidence-$reqapp")"
+  fi
   if [ -f "$ReqDir/probe-$reqapp" ]; then
     upsert_line results/probes "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/probe-$reqapp")"
   fi
   rm -rf "$ReqDir"
 done
-for f in requires requires-raw probes static-missing; do
+for f in requires requires-raw probes static-missing evidence; do
   [ -f "results/$f" ] && sort -u "results/$f" -o "results/$f"
 done
 mkdir -p /tmp/keep
-for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence; do
   [ -f "results/$f" ] && cp "results/$f" "/tmp/keep-$f"
 done
 rm -rf results
 mkdir -p results
-for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing; do
+for f in tested tested.prev excluded log sizes sized requires requires-raw probes static-missing evidence; do
   [ -f "/tmp/keep-$f" ] && cp "/tmp/keep-$f" "results/$f"
 done
 # results/run-apps: the apps this run measured, sorted, one per line (may be empty)
 LC_ALL=C sort -u "$run_apps_tmp" | grep -v '^$' > results/run-apps || : > results/run-apps
 rm -f "$run_apps_tmp"
 git add -A results
-if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' -e 'results/run-apps$' | grep -q '^A '; then
+if git status --porcelain -- results | grep -v -e 'results/tested$' -e 'results/tested.prev$' -e 'results/excluded$' -e 'results/log$' -e 'results/sizes$' -e 'results/sized$' -e 'results/requires$' -e 'results/requires-raw$' -e 'results/probes$' -e 'results/static-missing$' -e 'results/run-apps$' -e 'results/evidence$' | grep -q '^A '; then
   echo "unexpected new tracked file under results/"
   exit 1
 fi

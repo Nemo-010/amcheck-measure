@@ -64,11 +64,15 @@ int main(void) {
   return 0;
 }
 C
+cat > "$work/glerr.c" <<'C'
+#include <stdio.h>
+int main(void){ fprintf(stderr, "glXCreateContext failed: no framebuffer config\n"); return 3; }
+C
 cat > "$work/exits.c" <<'C'
 int main(void) { return 3; }
 C
 fx="$work/opt"
-for n in gl vk none missing exits; do mkdir -p "$fx/fx-$n"; gcc -o "$fx/fx-$n/fx-$n" "$work/$n.c" -ldl || { echo "gcc failed for $n"; exit 1; }; done
+for n in gl vk none missing exits glerr; do mkdir -p "$fx/fx-$n"; gcc -o "$fx/fx-$n/fx-$n" "$work/$n.c" -ldl || { echo "gcc failed for $n"; exit 1; }; done
 
 run() {  # run <app> -> "opengl=<v> vulkan=<v>"
   rm -rf "$work/out-$1"
@@ -79,7 +83,8 @@ check "GL fixture loads libGL: opengl yes, no vulkan" "opengl=yes vulkan=no open
 check "Vulkan fixture creates an instance: vulkan yes, no opengl" "opengl=no vulkan=yes opengl_missing=- vulkan_missing=-" "$(run vk)"
 check "program with no GL or Vulkan: both no" "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run none)"
 check "loader stops on a missing library: needs_libraries_from_host" "opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=libnosuchthing.so.9 vulkan_missing=libnosuchthing.so.9" "$(run missing)"
-check "program exits with no loader error: both unknown" "opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-" "$(run exits)"
+check "program exits with no loader error and no init error: both no" "opengl=no vulkan=no opengl_missing=- vulkan_missing=-" "$(run exits)"
+check "GL init error printed, exit 3: opengl yes (the app tried GL)" "opengl=yes vulkan=no opengl_missing=- vulkan_missing=-" "$(run glerr)"
 
 [ "$fail" -eq 0 ] && echo "all probe tests passed"
 exit "$fail"

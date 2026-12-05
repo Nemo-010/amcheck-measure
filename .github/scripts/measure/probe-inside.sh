@@ -6,11 +6,11 @@
 #             loader error; no otherwise
 #   libs      the GL or Vulkan libraries mapped into the app's process tree
 #   missing   the first soname the loader reported missing, or "-"
-#   verdict   yes  launched and the API library is mapped (the app uses it)
+#   verdict   yes  the API library is mapped, or an init error for this API was printed
 #             no   launched and the API library is not mapped
 #             needs_libraries_from_host  the loader stopped the app on a library
 #                  the probe image lacks; nothing can be said about GL or Vulkan
-#             unknown  did not launch for another reason (exit, crash)
+#             no       anything else: exit 0, a crash, a timeout (no init error seen)
 # maps show resolved file names (libvulkan.so.1.3.275), so patterns match the
 # soname followed by a dot or the end of the name.
 # opengl maps: libGL.so.1, libEGL.so*, libGLX*, libGLESv2.so*
@@ -73,16 +73,19 @@ launched=yes
 if [ "$alive" = no ] || [ "$loader_error" = yes ]; then launched=no; fi
 
 has() { printf '%s\n' $libs | grep -qE "$1"; }
-verdict=unknown
-if [ "$launched" = yes ]; then
-  if [ "$api" = opengl ]; then
-    if has '^libGL\.so\.1(\.|$)|^libEGL\.so|^libGLX|^libGLESv2\.so'; then verdict=yes; else verdict=no; fi
-  else
-    if has '^libvulkan\.so\.1(\.|$)' && has '^libvulkan_lvp\.so'; then verdict=yes; else verdict=no; fi
-  fi
-elif [ "$loader_error" = yes ]; then
+# Verdict. yes: the API library is mapped, or the app printed an init error for this API
+# (it tried to use the API). needs_libraries_from_host: the loader stopped the app on a
+# missing library. no: anything else, including exit 0, a crash, or a timeout.
+if [ "$api" = opengl ]; then
+  init_pat='(glx|egl|libgl|opengl|gl context|mesa).*(error|fail|unable|could not|cannot)|(error|fail|unable|could not|cannot).*(glx|egl|libgl|opengl|gl context)'
+  if has '^libGL\.so\.1(\.|$)|^libEGL\.so|^libGLX|^libGLESv2\.so'; then verdict=yes; else verdict=no; fi
+else
+  init_pat='(vulkan|vkcreate|vk_error).*(error|fail|unable|could not|cannot|not supported)|(error|fail|unable|could not|cannot).*(vulkan|vkcreate|vk_error)'
+  if has '^libvulkan\.so\.1(\.|$)' && has '^libvulkan_lvp\.so'; then verdict=yes; else verdict=no; fi
+fi
+if grep -qiE "$init_pat" "$err"; then verdict=yes; fi
+if [ "$loader_error" = yes ]; then
   # The loader stopped the app on a library the probe image does not have.
-  # The app may need GL or Vulkan after that library loads, so no verdict.
   verdict=needs_libraries_from_host
 fi
 

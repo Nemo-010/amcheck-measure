@@ -65,5 +65,13 @@ check "run-apps: the older app is still in sizes" "yes" "$(grep -q '^old-app ' r
 bash "$agg" >/dev/null 2>&1
 check "run-apps: empty when nothing was measured" "" "$(cat results/run-apps)"
 
+# evidence: one line per app from its record, latest run wins
+cd "$work" || exit 1
+mkdir -p results/job-11/req-evapp
+printf 'evapp MAIN=shared/bin/evapp NEEDED=libz.so.1 DLOPEN=libGL.so.1 BUNDLED=libz.so.1\n' > results/job-11/req-evapp/evidence-evapp
+bash "$agg" >/dev/null 2>&1
+check "evidence: the app's line is kept" "evapp MAIN=shared/bin/evapp NEEDED=libz.so.1 DLOPEN=libGL.so.1 BUNDLED=libz.so.1" "$(grep '^evapp ' results/evidence)"
+check "evidence: kept across the reset" "yes" "$(test -f results/evidence && echo yes)"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"

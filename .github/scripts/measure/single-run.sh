@@ -94,6 +94,8 @@ else
   fi
 fi
 
+# static evidence from the same extracted tree (see requires-run.sh)
+bash "$here/evidence-run.sh" "$x" "$app" "$out/evidence-$app" || echo "single-run: evidence failed for $app" >&2
 cp "$raw" "$out/requires-raw-$app"
 if [ -s "$raw" ]; then
   while IFS= read -r s; do bash "$here/soname-name.sh" "$s"; done < "$raw" \

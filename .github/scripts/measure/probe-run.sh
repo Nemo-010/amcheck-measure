@@ -9,7 +9,7 @@
 #   no       the app launched and did not load it, in both runs
 #   needs_libraries_from_host  the loader stopped the app on a missing library
 #                              in both runs
-#   unknown  the app did not launch for another reason, or the runs disagree
+#   unknown  the two runs disagree
 #
 # Env: PROBE_GL_IMAGE  (default amcheck-req-gl:local)
 #      REQ_XVFB        (default amcheck-req-xvfb:local)

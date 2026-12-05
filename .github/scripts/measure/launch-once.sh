@@ -4,9 +4,9 @@
 # Runs <root>/AppRun, samples after <seconds>, and prints two lines on stdout:
 #   launched=<yes|no> loader_error=<yes|no> missing=<soname|->
 #   opengl=<v> vulkan=<v> opengl_missing=<soname|-> vulkan_missing=<soname|->
-# v is yes, no, needs_libraries_from_host or unknown. The rules are those of
-# probe-inside.sh: a GL verdict needs a mapped libGL/libEGL/libGLX/libGLESv2, a Vulkan
-# verdict needs libvulkan.so.1 and libvulkan_lvp (lavapipe loads at instance creation).
+# v is yes, no or needs_libraries_from_host. A verdict is yes when the API library is mapped
+# or an init error for that API was printed; otherwise no (exit 0, crash and timeout included).
+# A Vulkan library mapping needs libvulkan.so.1 and libvulkan_lvp (lavapipe loads at instance creation).
 # The launch stderr goes to stderr (first lines) as evidence.
 set -uo pipefail
 if [ "$#" -ne 2 ]; then
@@ -58,11 +58,14 @@ launched=yes
 if [ "$alive" = no ] || [ "$loader_error" = yes ]; then launched=no; fi
 
 has() { printf '%s\n' $libs | grep -qE "$1"; }
-gv=unknown vv=unknown
-if [ "$launched" = yes ]; then
-  if has '^libGL\.so\.1(\.|$)|^libEGL\.so|^libGLX|^libGLESv2\.so'; then gv=yes; else gv=no; fi
-  if has '^libvulkan\.so\.1(\.|$)' && has '^libvulkan_lvp\.so'; then vv=yes; else vv=no; fi
-elif [ "$loader_error" = yes ]; then
+# Verdicts (see the header). yes: mapped, or an init error for that API was printed.
+# needs_libraries_from_host: the loader stopped the app on a missing library. no otherwise.
+gv=no vv=no
+if has '^libGL\.so\.1(\.|$)|^libEGL\.so|^libGLX|^libGLESv2\.so'; then gv=yes; fi
+if has '^libvulkan\.so\.1(\.|$)' && has '^libvulkan_lvp\.so'; then vv=yes; fi
+if grep -qiE '(glx|egl|libgl|opengl|gl context|mesa).*(error|fail|unable|could not|cannot)|(error|fail|unable|could not|cannot).*(glx|egl|libgl|opengl|gl context)' "$err"; then gv=yes; fi
+if grep -qiE '(vulkan|vkcreate|vk_error).*(error|fail|unable|could not|cannot|not supported)|(error|fail|unable|could not|cannot).*(vulkan|vkcreate|vk_error)' "$err"; then vv=yes; fi
+if [ "$loader_error" = yes ]; then
   gv=needs_libraries_from_host vv=needs_libraries_from_host
 fi
 gm=-; vm=-
