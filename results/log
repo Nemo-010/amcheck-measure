@@ -71873,3 +71873,15 @@ GITHUB='yes'
 SITE="dddcp/db-designer"
 DURATION=11
 -----------------------------------------------------------------
+APP="conty"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="Kron4ek/Conty"
+DURATION=753
+-----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=8
+-----------------------------------------------------------------
