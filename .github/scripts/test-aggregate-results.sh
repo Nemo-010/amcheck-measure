@@ -73,5 +73,25 @@ bash "$agg" >/dev/null 2>&1
 check "evidence: the app's line is kept" "evapp MAIN=shared/bin/evapp NEEDED=libz.so.1 DLOPEN=libGL.so.1 BUNDLED=libz.so.1" "$(grep '^evapp ' results/evidence)"
 check "evidence: kept across the reset" "yes" "$(test -f results/evidence && echo yes)"
 
+# requirement time limit: an app that timed out in this run loses its older records, keeps its size
+cd "$work" || exit 1
+printf 'tmo-app dload=7 install=8 appimage=no ai_file=- ai_bytes=- fuse2=no\n' >> results/sizes
+printf 'tmo-app OldEntry\nkeep-app KeptEntry\n' > results/requires
+printf 'tmo-app libold.so.1\nkeep-app libkept.so.1\n' > results/requires-raw
+printf 'tmo-app opengl=yes vulkan=no opengl_missing=- vulkan_missing=-\n' > results/probes
+printf 'tmo-app MAIN=old NEEDED=- DLOPEN=- BUNDLED=-\n' > results/evidence
+printf 'tmo-app\n' > results/static-missing
+git add -A && git commit -qm tmo-base
+mkdir -p results/job-12/req-tmo-app && : > results/job-12/req-tmo-app/requirements-timeout-tmo-app
+bash "$agg" >/dev/null 2>&1
+check "timeout: the app's older requires record is removed" "" "$(grep '^tmo-app ' results/requires)"
+check "timeout: the app's older raw record is removed" "" "$(grep '^tmo-app ' results/requires-raw)"
+check "timeout: the app's older probe is removed" "" "$(grep '^tmo-app ' results/probes)"
+check "timeout: the app's older evidence is removed" "" "$(grep '^tmo-app ' results/evidence)"
+check "timeout: the app's static-missing line is removed" "" "$(grep -x tmo-app results/static-missing)"
+check "timeout: other apps' records are kept" "keep-app KeptEntry" "$(cat results/requires)"
+check "timeout: the app keeps its size" "yes" "$(grep -q '^tmo-app dload=7' results/sizes && echo yes)"
+check "timeout: the app is in run-apps (it was measured, so write-back sees it)" "tmo-app" "$(paste -sd' ' results/run-apps)"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"

@@ -95,6 +95,17 @@ for ReqDir in results/req-* results/job-*/req-*; do
   [ -d "$ReqDir" ] || continue
   reqapp=${ReqDir##*/req-}
   echo "$reqapp" >> "$run_apps_tmp"
+  # Requirement time limit expired in this run (requirements-timed.sh): the app has no record from
+  # this run, and an older record must not stand in for it. Its size is kept (sizes are not touched).
+  if [ -e "$ReqDir/requirements-timeout-$reqapp" ]; then
+    for f in requires requires-raw probes evidence static-missing; do
+      if [ -f "results/$f" ]; then
+        awk -v a="$reqapp" '$1 != a' "results/$f" > "results/$f.tmp" && mv "results/$f.tmp" "results/$f"
+      fi
+    done
+    rm -rf "$ReqDir"
+    continue
+  fi
   if [ -f "$ReqDir/requires-$reqapp" ]; then
     upsert_line results/requires "$reqapp" "$reqapp $(paste -sd' ' "$ReqDir/requires-$reqapp")"
   fi
