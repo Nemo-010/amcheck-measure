@@ -170,6 +170,7 @@ jobs:
           bash .github/scripts/measure/test-write-app-fields.sh
           bash .github/scripts/measure/test-extract-readable.sh
           bash .github/scripts/measure/test-skip-list.sh
+          bash .github/scripts/measure/test-requirements-timed.sh
 
       - name: "Decide 📏"
         id: decide
@@ -589,16 +590,10 @@ jobs:
                   # Requirements: gui=yes only when AM wrote a launcher with Exec=<app>
                   gui=no
                   if grep -qs "^Exec=$app\\b" /usr/local/share/applications/*AM.desktop 2>/dev/null; then gui=yes; fi
-                  mkdir -p "results/job-$CHUNK/req-$app"
-                  bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/requires-run.sh" \
-                    /opt "$LASTDIR" "$app" "$gui" "results/job-$CHUNK/req-$app" \
-                    || echo "requirement check failed for $app, no requires record" | tee -a "$GITHUB_STEP_SUMMARY"
-                  # the probe is a runtime check: skipped when ldd already found missing libraries
-                  if [ "$gui" = yes ] && [ ! -e "results/job-$CHUNK/req-$app/static-missing-$app" ]; then
-                    bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/probe-run.sh" \
-                      /opt "$LASTDIR" "$app" "results/job-$CHUNK/req-$app" \
-                      || echo "probe failed for $app, no probe record" | tee -a "$GITHUB_STEP_SUMMARY"
-                  fi
+                  # requires-run.sh and probe-run.sh under one time limit (20 min). Expiry leaves no
+                  # requirements record, and the app keeps its size. See requirements-timed.sh.
+                  bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/requirements-timed.sh" \
+                    /opt "$LASTDIR" "$app" "$gui" "results/job-$CHUNK/req-$app" "${REQ_TIME_LIMIT_S:-1200}"
                   fi
                 fi
 
