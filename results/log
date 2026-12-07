@@ -77926,3 +77926,9 @@ SITE="m59peacemaker/gerbv-appimage"
 DURATION=45
 -----------------------------------------------------------------
 -----------------------------------------------------------------
+APP="fantascene-dynamic-wallpaper"
+APPIMAGE='yes'
+GITHUB='no'
+SITE="https://sourceforge.net/p/fantascene-dynamic-wallpaper"
+DURATION=1682
+-----------------------------------------------------------------
