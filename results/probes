@@ -455,6 +455,7 @@ flow opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 flowie opengl=yes vulkan=yes opengl_missing=- vulkan_missing=-
 flowscroll opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 fluxcast opengl=no vulkan=no opengl_missing=- vulkan_missing=-
+garudust-agent opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 translatorhoi4 opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-
 transmission-gtk opengl=unknown vulkan=unknown opengl_missing=- vulkan_missing=-
 transmission-qt opengl=yes vulkan=no opengl_missing=- vulkan_missing=-

@@ -2943,6 +2943,16 @@ fluxora ICE6 SM6 atk-1.0 cairo-gobject2 cairo2 epoxy gdk-3 gdk_pixbuf-2.0 gio-2.
 fluxtty EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
 flybudget Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
 flybywire Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+focus-island EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
+freecad-launcher EGL1 GL1 drm2 gdk-3 gtk-3 wayland-client wayland-cursor wayland-egl1
+fthr-clips EGL1 GL1 Qt6PrintSupport6 Qt6Quick3DUtils6 Qt6SerialPort6 atk-1.0 cups2 drm2 gdk-3 gtk-3 wayland-client wayland-cursor wayland-egl1 wayland-server xcb-dri3
+fynodoro GL1
+gale EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
+garudust-agent 
+gdesktopsuite X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
+gdevelop Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+geforcenow-electron Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+gerbv gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 pango-1.0 pangocairo-1.0 pangoft2-1.0
 trae-workbuddy-switch EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
 trailinspector EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
 trajectory EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz

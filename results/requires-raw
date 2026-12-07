@@ -2943,6 +2943,16 @@ fluxora libICE.so.6 libSM.so.6 libatk-1.0.so.0 libcairo-gobject.so.2 libcairo.so
 fluxtty libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0 libwayland-client.so.0
 flybudget libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
 flybywire libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libdrm.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+focus-island libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0
+freecad-launcher libEGL.so.1 libGL.so.1 libdrm.so.2 libgdk-3.so.0 libgtk-3.so.0 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1
+fthr-clips libEGL.so.1 libGL.so.1 libQt6PrintSupport.so.6 libQt6Quick3DUtils.so.6 libQt6SerialPort.so.6 libatk-1.0.so.0 libcups.so.2 libdrm.so.2 libgdk-3.so.0 libgtk-3.so.0 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libwayland-server.so.0 libxcb-dri3.so.0
+fynodoro libGL.so.1
+gale libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0 libwayland-client.so.0
+garudust-agent 
+gdesktopsuite libX11-xcb.so.1 libXcomposite.so.1 libXcursor.so.1 libXdamage.so.1 libXfixes.so.3 libXi.so.6 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libpangocairo-1.0.so.0 libsmime3.so
+gdevelop libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+geforcenow-electron libXcomposite.so.1 libXdamage.so.1 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libcairo.so.2 libcups.so.2 libgbm.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libnspr4.so libnss3.so libnssutil3.so libpango-1.0.so.0 libsmime3.so
+gerbv libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0
 trae-workbuddy-switch libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0
 trailinspector libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0
 trajectory libEGL.so.1 libGL.so.1 libX11-xcb.so.1 libdrm.so.2 libfribidi.so.0 libgbm.so.1 libharfbuzz.so.0
