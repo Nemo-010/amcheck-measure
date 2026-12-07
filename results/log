@@ -77933,3 +77933,9 @@ SITE="https://sourceforge.net/p/fantascene-dynamic-wallpaper"
 DURATION=1682
 -----------------------------------------------------------------
 -----------------------------------------------------------------
+APP="fantascene-dynamic-wallpaper"
+APPIMAGE='yes'
+GITHUB='no'
+SITE="https://sourceforge.net/p/fantascene-dynamic-wallpaper"
+DURATION=1380
+-----------------------------------------------------------------
