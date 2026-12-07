@@ -93,5 +93,22 @@ check "timeout: other apps' records are kept" "keep-app KeptEntry" "$(cat result
 check "timeout: the app keeps its size" "yes" "$(grep -q '^tmo-app dload=7' results/sizes && echo yes)"
 check "timeout: the app is in run-apps (it was measured, so write-back sees it)" "tmo-app" "$(paste -sd' ' results/run-apps)"
 
+# a requirement step that failed (no record files, no marker): the older records of that app are removed too
+cd "$work" || exit 1
+printf 'fail-app dload=3 install=4 appimage=no ai_file=- ai_bytes=- fuse2=no\n' >> results/sizes
+printf 'fail-app OldEntry\nkeep-app KeptEntry\n' > results/requires
+printf 'fail-app libold.so.9\n' > results/requires-raw
+printf 'fail-app opengl=yes vulkan=no opengl_missing=- vulkan_missing=-\n' > results/probes
+printf 'fail-app MAIN=old NEEDED=- DLOPEN=- BUNDLED=-\n' > results/evidence
+git add -A && git commit -qm fail-base
+mkdir -p results/job-13/req-fail-app && : > results/job-13/req-fail-app/.empty
+bash "$agg" >/dev/null 2>&1
+check "failed step: the app's older requires record is removed" "" "$(grep '^fail-app ' results/requires)"
+check "failed step: the app's older raw record is removed" "" "$(grep '^fail-app ' results/requires-raw)"
+check "failed step: the app's older probe is removed" "" "$(grep '^fail-app ' results/probes)"
+check "failed step: the app's older evidence is removed" "" "$(grep '^fail-app ' results/evidence)"
+check "failed step: other apps' records are kept" "keep-app KeptEntry" "$(cat results/requires)"
+check "failed step: the app keeps its size" "yes" "$(grep -q '^fail-app dload=3' results/sizes && echo yes)"
+
 [ "$fail" -eq 0 ] && echo "all aggregate tests passed"
 exit "$fail"

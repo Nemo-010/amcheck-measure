@@ -171,6 +171,7 @@ jobs:
           bash .github/scripts/measure/test-extract-readable.sh
           bash .github/scripts/measure/test-skip-list.sh
           bash .github/scripts/measure/test-requirements-timed.sh
+          bash .github/scripts/measure/test-open-pr-wiring.sh
 
       - name: "Decide 📏"
         id: decide
