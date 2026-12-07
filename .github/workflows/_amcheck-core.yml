@@ -593,7 +593,7 @@ jobs:
                   # requires-run.sh and probe-run.sh under one time limit (20 min). Expiry leaves no
                   # requirements record, and the app keeps its size. See requirements-timed.sh.
                   bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/requirements-timed.sh" \
-                    /opt "$LASTDIR" "$app" "$gui" "results/job-$CHUNK/req-$app" "${REQ_TIME_LIMIT_S:-60}"
+                    /opt "$LASTDIR" "$app" "$gui" "results/job-$CHUNK/req-$app" "${REQ_TIME_LIMIT_S:-1200}"
                   fi
                 fi
 
