@@ -172,6 +172,7 @@ jobs:
           bash .github/scripts/measure/test-skip-list.sh
           bash .github/scripts/measure/test-requirements-timed.sh
           bash .github/scripts/measure/test-open-pr-wiring.sh
+          bash .github/scripts/measure/test-install-budget.sh
 
       - name: "Decide 📏"
         id: decide
@@ -382,9 +383,9 @@ jobs:
     name: "🔨"
     needs: [generate-matrix, static-checks, measure-gate]
     runs-on: ubuntu-26.04
-    # 75 = the 40-minute start budget below + one app's worst case (install timeout 23 min,
-    # then the measurement and requirement checks). A 45-minute limit cut chunks off mid-run.
-    timeout-minutes: 75
+    # 120 = the 40-minute start budget below + one app's worst case: the install (23 min, one budget
+    # for all its attempts) then the requirement check (20 min). Run 47837015774 hit 75 minutes.
+    timeout-minutes: 120
     if: ${{ needs.generate-matrix.outputs.skip != 'true' }}
     strategy:
       fail-fast: false
@@ -459,6 +460,7 @@ jobs:
           # Time budget for the chunk: no new app starts after CHUNK_BUDGET_S seconds. An app
           # skipped here gets no marker, so the aggregator leaves it unlisted and a later run tests it.
           chunk_start=$(date +%s)
+          . "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/install-budget.sh"
           for app in ${{ matrix.files }}; do
             if [ $(( $(date +%s) - chunk_start )) -gt "${CHUNK_BUDGET_S:-2400}" ]; then
               echo "chunk time budget reached: $app not started, will be retried" | tee -a "$GITHUB_STEP_SUMMARY"
@@ -511,22 +513,24 @@ jobs:
 
             # Blocklist enforced by the static-checks job; install every app that reaches here.
 
+              # one budget for all attempts of this app (install-budget.sh)
+              install_deadline_set "$TIMEOUT_S"
               if grep -qe -- " read -r response\|SITE1=" ./"$app" 2>/dev/null; then
 
-                echo 1 | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                echo 1 | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
                 ARGSNUMB=$(find /opt -maxdepth 2 -name 'remove' -print 2>/dev/null | sed 's|/remove||g' | tr ' ' '\n' | wc -l)
-                if [ "$ARGSNUMB" = 1 ]; then
+                if [ "$ARGSNUMB" = 1 ] && [ "$(install_left)" -gt 10 ]; then
                   sleep 10
-                  echo 1 | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                  echo 1 | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
                 fi
 
               else
 
-                echo y | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                echo y | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
                 ARGSNUMB=$(find /opt -maxdepth 2 -name 'remove' -print 2>/dev/null | sed 's|/remove||g' | tr ' ' '\n' | wc -l)
-                if [ "$ARGSNUMB" = 1 ]; then
+                if [ "$ARGSNUMB" = 1 ] && [ "$(install_left)" -gt 10 ]; then
                   sleep 10
-                  echo y | timeout "$TIMEOUT_S" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                  echo y | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
                 fi
 
               fi
