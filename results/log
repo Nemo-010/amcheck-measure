@@ -71897,3 +71897,15 @@ GITHUB='yes'
 SITE="zk-org/zk"
 DURATION=7
 -----------------------------------------------------------------
+APP="conty"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="Kron4ek/Conty"
+DURATION=98
+-----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=7
+-----------------------------------------------------------------
