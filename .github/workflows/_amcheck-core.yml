@@ -584,6 +584,12 @@ jobs:
 
                 printf "\n-------------------------------------------------------------\n\n"
 
+                # A timed-out am.install leaves its download running: timeout stops only am, and the
+                # download holds the pipeline open (run 47858138521: 5 more minutes). The install is
+                # over here, so any download still running belongs to this app. Stop it.
+                sudo pkill -x wget 2>/dev/null || true
+                sudo pkill -x curl 2>/dev/null || true
+
                 # Measure before removal: the install is still on disk
                 if [ "$MEASURE" = true ]; then
                   bash "$GITHUB_WORKSPACE/amcheck/.github/scripts/measure/measure-app.sh" \
