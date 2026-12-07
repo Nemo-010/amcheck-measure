@@ -18,3 +18,14 @@ install_deadline_set() {  # install_deadline_set <seconds>
 install_left() {
   echo $(( INSTALL_DEADLINE - $(date +%s) ))
 }
+
+# install_attempt <answer> <app> <log>
+#   One `am -i` attempt, its output in a file. A pipe would wait for every process holding it: when
+#   timeout stops am, a root child (started through sudo) can keep the pipe open, and the chunk then
+#   waits for it (run 47866633313: 22 minutes, cancelled by hand). Returns am's status (124: timed out).
+install_attempt() {
+  printf '%s\n' "$1" | timeout "$(install_left)" am -i "$2" --debug > "$3" 2>&1
+  local rc=$?
+  grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' "$3" || true
+  return "$rc"
+}

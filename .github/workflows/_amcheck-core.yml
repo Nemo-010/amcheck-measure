@@ -517,20 +517,20 @@ jobs:
               install_deadline_set "$TIMEOUT_S"
               if grep -qe -- " read -r response\|SITE1=" ./"$app" 2>/dev/null; then
 
-                echo 1 | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                install_attempt 1 "$app" "$RUNNER_TEMP/am-install.log" || true
                 ARGSNUMB=$(find /opt -maxdepth 2 -name 'remove' -print 2>/dev/null | sed 's|/remove||g' | tr ' ' '\n' | wc -l)
                 if [ "$ARGSNUMB" = 1 ] && [ "$(install_left)" -gt 10 ]; then
                   sleep 10
-                  echo 1 | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                  install_attempt 1 "$app" "$RUNNER_TEMP/am-install.log" || true
                 fi
 
               else
 
-                echo y | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                install_attempt y "$app" "$RUNNER_TEMP/am-install.log" || true
                 ARGSNUMB=$(find /opt -maxdepth 2 -name 'remove' -print 2>/dev/null | sed 's|/remove||g' | tr ' ' '\n' | wc -l)
                 if [ "$ARGSNUMB" = 1 ] && [ "$(install_left)" -gt 10 ]; then
                   sleep 10
-                  echo y | timeout "$(install_left)" am -i "$app" --debug 2>&1 | grep -vE --line-buffered ' ([3-9]|[1-8][0-9]|9[0-7])%( |$)' || test "${PIPESTATUS[1]}" -eq 0
+                  install_attempt y "$app" "$RUNNER_TEMP/am-install.log" || true
                 fi
 
               fi
