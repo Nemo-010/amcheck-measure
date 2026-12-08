@@ -23,7 +23,7 @@
 4nier-patrimonio dload=90139128 install=- appimage=yes ai_file=4nier-patrimonio ai_bytes=90139128 fuse2=no
 5ire dload=224333598 install=- appimage=yes ai_file=5ire.real ai_bytes=224333598 fuse2=yes
 6502-emulator dload=131546696 install=- appimage=yes ai_file=6502-emulator.real ai_bytes=131546696 fuse2=yes
-7zip dload=1575552 install=6888027 appimage=no ai_file=- ai_bytes=- fuse2=no
+7zip dload=1575552 install=6888027 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
 86box dload=93985272 install=- appimage=yes ai_file=86box ai_bytes=93985272 fuse2=no
 8b dload=16456184 install=- appimage=yes ai_file=8b ai_bytes=16456184 fuse2=no
 8voice dload=90327544 install=- appimage=yes ai_file=8voice ai_bytes=90327544 fuse2=no
@@ -2865,7 +2865,7 @@ firedocs dload=124342698 install=- appimage=yes ai_file=firedocs.real ai_bytes=1
 firedragon dload=197294584 install=- appimage=yes ai_file=firedragon ai_bytes=197294584 fuse2=no
 firefly-desktop dload=133605157 install=- appimage=yes ai_file=firefly-desktop.real ai_bytes=133605157 fuse2=yes
 fireform dload=619963091 install=- appimage=yes ai_file=fireform.real ai_bytes=619963091 fuse2=yes
-firefox dload=91149568 install=344788169 appimage=no ai_file=- ai_bytes=- fuse2=no
+firefox dload=91149568 install=344788169 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 firefox-beta dload=92533996 install=347595965 appimage=no ai_file=- ai_bytes=- fuse2=no
 firefox-devedition dload=93327536 install=350168453 appimage=no ai_file=- ai_bytes=- fuse2=no
 firefox-esr dload=86023884 install=325254490 appimage=no ai_file=- ai_bytes=- fuse2=no
@@ -2986,6 +2986,7 @@ gdevelop dload=190238358 install=- appimage=yes ai_file=gdevelop.real ai_bytes=1
 geforcenow-electron dload=130072882 install=- appimage=yes ai_file=geforcenow-electron.real ai_bytes=130072882 fuse2=yes
 gen1recomp dload=39564480 install=- appimage=yes ai_file=gen1recomp.real ai_bytes=39564480 fuse2=yes
 gerbv dload=4722728 install=- appimage=yes ai_file=gerbv.real ai_bytes=4722728 fuse2=yes
+thunderbird dload=91992584 install=352880126 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 trae-workbuddy-switch dload=100129272 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=100129272 fuse2=no
 trailinspector dload=87984632 install=- appimage=yes ai_file=trailinspector ai_bytes=87984632 fuse2=no
 trajectory dload=81213944 install=- appimage=yes ai_file=trajectory ai_bytes=81213944 fuse2=no
