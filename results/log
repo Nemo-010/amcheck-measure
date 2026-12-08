@@ -77999,3 +77999,9 @@ GITHUB='yes'
 SITE="https://www.thunderbird.net SITE2=ivan-hc/Thunderbird-appimage"
 DURATION=11
 -----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=26
+-----------------------------------------------------------------
