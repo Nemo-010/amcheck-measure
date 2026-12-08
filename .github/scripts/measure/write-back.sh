@@ -91,11 +91,12 @@ for app in $apps; do
     if [ -f "$res/static-missing" ] && grep -Fqx "$app" "$res/static-missing"; then ldd_missing=yes; fi
     req_words[$app]=$(requires_words "$work/raw-$app" "$probe" "$fuse" "$ldd_missing")
   fi
-  # KIND: written only when REQ_WRITE_KIND=1. The pinned site tool does not carry KIND into its JSON
-  # yet, so a KIND line would fail the convert check and the file would be restored. "unknown" is
-  # never written. The record stores spaces as underscores (measure-app.sh).
+  # KIND is written like SIZE: from the measurement, no run of the app needed. "unknown" is never
+  # written. The record stores spaces as underscores (measure-app.sh). The convert check below
+  # compares SIZE and REQUIRES only; the pinned site tool ignores KIND in its JSON, so the line is
+  # kept in the site file and takes effect when a site tool that reads it is pinned.
   kind_val=""
-  if [ "${REQ_WRITE_KIND:-0}" = 1 ] && [ -n "$rec" ]; then
+  if [ -n "$rec" ]; then
     kind_raw=$(_field_value kind "$rec" || true)
     if [ -n "$kind_raw" ] && [ "$kind_raw" != unknown ]; then kind_val=${kind_raw//_/ }; fi
   fi

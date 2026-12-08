@@ -52,6 +52,9 @@ echo "write-back exit $?"
 want_007="# SIZE: 130520867|# REQUIRES: FUSE2 $(cut -d' ' -f2- "$G/007/requires") Host_Libraries"
 check "007: SIZE and REQUIRES from the real run" "$want_007" "$(fields "$site/apps/007-nightfire-remastered")"
 
+# 1b. KIND from the record is written before SIZE, with its spaces restored (007 is an AppImage here)
+check "007: KIND written before SIZE" "# KIND: AppImage" "$(grep -E '^# KIND: ' "$site/apps/007-nightfire-remastered")"
+
 # 2. archive app, measured and nothing needed: SIZE with install, no REQUIRES line
 check "zk: SIZE with install, no REQUIRES line" "# SIZE: 11082007 19434125" "$(fields "$site/apps/zk")"
 

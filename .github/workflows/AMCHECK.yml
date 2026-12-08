@@ -35,14 +35,10 @@ on:
         default: ''
         type: integer
       measure:
-        description: "Size and requirement check: auto (1 run in 4), always, or never"
-        required: false
-        default: "auto"
-        type: choice
-        options:
-          - auto
-          - always
-          - never
+        description: "Size, kind and requirement check (true by default; false skips it)"
+        required: true
+        default: true
+        type: boolean
 
   # No schedule: the sweep is started by hand (workflow_dispatch). See the header.
 
@@ -65,6 +61,6 @@ jobs:
       retest_excluded: ${{ inputs.retest_excluded == true && 'true' || 'false' }}
       what_test: ${{ inputs.what_test }}
       how_many: ${{ inputs.how_many }}
-      measure: ${{ inputs.measure || 'auto' }}
+      measure: ${{ (github.event_name == 'workflow_dispatch' && inputs.measure == false) && 'never' || 'always' }}
       open_pr: ${{ inputs.open_pr == true && 'true' || 'false' }}
     secrets: inherit

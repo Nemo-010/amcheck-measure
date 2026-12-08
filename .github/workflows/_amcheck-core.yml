@@ -44,7 +44,7 @@ on:
         default: ''
         type: string
       measure:
-        description: "Size and requirement check: auto (run number multiple of 4), always, or never"
+        description: "Size, kind and requirement check: always or never (the callers pass the dispatch boolean; auto is the gate default when no value is given)"
         required: false
         default: "auto"
         type: string
