@@ -77981,3 +77981,21 @@ GITHUB='yes'
 SITE="https://www.thunderbird.net SITE2=ivan-hc/Thunderbird-appimage"
 DURATION=10
 -----------------------------------------------------------------
+APP="7zip"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="https://www.7-zip.org"
+DURATION=32
+-----------------------------------------------------------------
+APP="firefox"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="https://www.firefox.com SITE2=ivan-hc/Firefox-appimage"
+DURATION=12
+-----------------------------------------------------------------
+APP="thunderbird"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="https://www.thunderbird.net SITE2=ivan-hc/Thunderbird-appimage"
+DURATION=11
+-----------------------------------------------------------------
