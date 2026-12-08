@@ -50,6 +50,20 @@ check "SIZE inserted before an existing REQUIRES line" \
 # REQUIRES: Hand set" \
   "$(grep -E '^# (SITES|SIZE|REQUIRES):' "$work/f")"
 
+# 4c. KIND: written before SIZE, with spaces kept; an old KIND line is replaced
+printf '%s\n' "$base" > "$work/k"
+bash "$writer" "$work/k" --kind "Static Binary" --size 9 --requires "OpenGL"
+check "KIND before SIZE and REQUIRES, spaces kept" \
+  "# SITES: https://example.org
+# KIND: Static Binary
+# SIZE: 9
+# REQUIRES: OpenGL" \
+  "$(grep -E '^# (SITES|KIND|SIZE|REQUIRES):' "$work/k")"
+bash "$writer" "$work/k" --kind "AppImage"
+check "a second KIND replaces the first, no duplicate" "1 AppImage" "$(grep -c '^# KIND: ' "$work/k") $(grep '^# KIND: ' "$work/k" | sed 's/# KIND: //')"
+bash "$writer" "$work/k" --kind ""
+check "empty KIND removes the line" "0" "$(grep -c '^# KIND: ' "$work/k")"
+
 # 5. no header line: refuse with exit 3, file untouched
 printf 'plain text\n' > "$work/d"
 bash "$writer" "$work/d" --size 1 >/dev/null 2>&1

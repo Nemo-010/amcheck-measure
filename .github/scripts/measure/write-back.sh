@@ -91,8 +91,17 @@ for app in $apps; do
     if [ -f "$res/static-missing" ] && grep -Fqx "$app" "$res/static-missing"; then ldd_missing=yes; fi
     req_words[$app]=$(requires_words "$work/raw-$app" "$probe" "$fuse" "$ldd_missing")
   fi
+  # KIND: written only when REQ_WRITE_KIND=1. The pinned site tool does not carry KIND into its JSON
+  # yet, so a KIND line would fail the convert check and the file would be restored. "unknown" is
+  # never written. The record stores spaces as underscores (measure-app.sh).
+  kind_val=""
+  if [ "${REQ_WRITE_KIND:-0}" = 1 ] && [ -n "$rec" ]; then
+    kind_raw=$(_field_value kind "$rec" || true)
+    if [ -n "$kind_raw" ] && [ "$kind_raw" != unknown ]; then kind_val=${kind_raw//_/ }; fi
+  fi
   cp "$file" "$work/orig/$app"
   args=()
+  [ -n "$kind_val" ] && args+=(--kind "$kind_val")
   [ -n "${size_val[$app]:-}" ] && args+=(--size "${size_val[$app]}")
   [ -n "${req_words[$app]+x}" ] && args+=(--requires "${req_words[$app]}")
   if [ "${#args[@]}" -eq 0 ]; then

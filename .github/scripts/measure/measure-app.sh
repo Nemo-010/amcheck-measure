@@ -6,7 +6,7 @@
 #   app               the app name the sweep uses
 #   dlog              download log written by download-shim.sh
 #   out-file          where the record goes
-# Record: "<app> dload=<bytes> install=<bytes|-> appimage=<yes|no> ai_file=<name|-> ai_bytes=<bytes|-> fuse2=<yes|no>"
+# Record: "<app> dload=<bytes> install=<bytes|-> appimage=<yes|no> ai_file=<name|-> ai_bytes=<bytes|-> fuse2=<yes|no> kind=<kind>"
 #   dload    largest file any logged download wrote, 0 when none was logged
 #   install  apparent size of the whole app directory, GNU du -sb
 #   install  is "-" for AppImages (install would equal dload)
@@ -16,7 +16,11 @@
 #            while the AppImage sits beside it as <app>.real.
 #   ai_bytes byte size of ai_file
 #   fuse2    yes when the AppImage needs FUSE2 (fuse-check.sh, AM's rule); no otherwise
+#   kind     the app's kind (kind.sh), with spaces written as underscores: the record is
+#            space-separated. write-back.sh turns the underscores back into spaces.
 set -euo pipefail
+# shellcheck source=kind.sh
+. "$(cd "$(dirname "$0")" && pwd)/kind.sh"
 
 if [ "$#" -ne 5 ]; then
   echo "usage: measure-app.sh <opt-root> <install-dir-name> <app> <dlog> <out-file>" >&2
@@ -62,6 +66,7 @@ else
   install_field=$install
 fi
 
-printf '%s dload=%s install=%s appimage=%s ai_file=%s ai_bytes=%s fuse2=%s\n' \
-  "$app" "$dload" "$install_field" "$appimage" "$ai_file" "$ai_bytes" "$fuse2" > "$out"
+kind=$(app_kind "$appdir" "$app" | tr ' ' '_')
+printf '%s dload=%s install=%s appimage=%s ai_file=%s ai_bytes=%s fuse2=%s kind=%s\n' \
+  "$app" "$dload" "$install_field" "$appimage" "$ai_file" "$ai_bytes" "$fuse2" "$kind" > "$out"
 cat "$out"
