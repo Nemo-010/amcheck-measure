@@ -60,11 +60,25 @@ if command -v gcc >/dev/null 2>&1; then
   gcc -o "$t/host-app/host-app" "$work/use.c" -L"$t/bundle-app/lib" -lshipped >/dev/null 2>&1; need "host binary" $?
   # the host binary links the library, but this tree does not ship it
   check "Static Binary: no DT_NEEDED" "Static Binary" "$(app_kind "$t/static-app" static-app)"
-  check "Portable Bundle: DT_NEEDED library shipped in the tree" "Portable Bundle" "$(app_kind "$t/bundle-app" bundle-app)"
-  check "Binary: DT_NEEDED library not shipped (needs the host)" "Binary" "$(app_kind "$t/host-app" host-app)"
+  check "Portable Bundle: dynamic binary, the tree ships its library" "Portable Bundle" "$(app_kind "$t/bundle-app" bundle-app)"
+  check "Binary: dynamic, the tree ships no library (needs the host)" "Binary" "$(app_kind "$t/host-app" host-app)"
 else
   echo "FAIL fixture: gcc is not installed"; fail=1
 fi
+
+# Portable Bundle without a library named by the main file: the launcher needs only libc, and the
+# tree ships its own shared library (firefox: libxul.so is loaded at run time, not in NEEDED)
+t=$work/ffl; mkdir -p "$t/ff-app/lib"
+gcc -shared -fPIC -o "$t/ff-app/lib/libxul.so" "$work/l.c" >/dev/null 2>&1; need "libxul-like library" $?
+gcc -o "$t/ff-app/ff-app" "$work/m.c" >/dev/null 2>&1; need "launcher (libc only)" $?
+check "Portable Bundle: launcher names only libc, the tree ships a library" "Portable Bundle" "$(app_kind "$t/ff-app" ff-app)"
+
+# 7-Zip shape: AM links /usr/local/bin/<app> to the dynamic binary; the static one is a sibling
+t=$work/z; mkdir -p "$t/z-app" "$work/amlinks"
+gcc -o "$t/z-app/7zz" "$work/m.c" -static-libgcc >/dev/null 2>&1; need "7zz-like dynamic binary" $?
+gcc -static -o "$t/z-app/7zzs" "$work/m.c" >/dev/null 2>&1; need "7zzs-like static binary" $?
+ln -sf "$t/z-app/7zz" "$work/amlinks/z-app"
+check "launcher link decides the main file: the dynamic 7zz, not the static sibling" "Binary" "$(AM_BIN_DIR=$work/amlinks app_kind "$t/z-app" z-app)"
 
 # planted: the AppImage check removed from app_kind: the RunImage/AppImage/AppBundle cases must fail
 planted=$work/planted.sh
