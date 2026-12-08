@@ -7,3 +7,4 @@ mudlet|openxcom|openxcom-extended|vhc-viewer-wayland|vhc-viewer-x11
 ^(node|npm)$
 wine
 bat-extras
+^fantascene-dynamic-wallpaper$
