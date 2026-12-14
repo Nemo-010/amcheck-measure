@@ -66,6 +66,8 @@ env:
   # List files (tested/excluded/appslist) are order-sensitive: comm --check-order
   # and sort must agree on byte order on every runner and every local machine.
   LC_ALL: C
+  # test repo only: the pinned digest in write-back.sh was removed from the registry (not in the fork branch)
+  SITE_TOOL_IMAGE: registry.gitlab.com/kazam0180/pla-site-tool:0.5.12
 
 jobs:
   show-stats:
