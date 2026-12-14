@@ -23,6 +23,7 @@
 4nier-patrimonio EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
 5ire Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 drm2 gbm1 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
 6502-emulator Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+7zip 
 86box asound2
 8b 
 8voice EGL1 GL1 X11-xcb1 asound2 drm2 fribidi gbm1 harfbuzz
@@ -493,6 +494,7 @@ archimage-cli
 archimede 
 archipel X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
 archipelago GL1 atk-1.0 cairo-gobject2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 girepository-1.01 glib-2.0 gmodule-2.0 gobject-2.0 gtk-3 pango-1.0 pangocairo-1.0
+archisteamfarm 
 archiveweb.page Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
 archr-flasher EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
 archtoys 
@@ -1054,6 +1056,7 @@ brutespray
 bscanfftwebcam GL1 ICE6 SM6 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 pango-1.0 pangocairo-1.0 pangoft2-1.0 usb-1.0
 bsky Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
 bsv-desktop Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
+btop 
 bts-ce-lite X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 cairo2 cups2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 pangocairo-1.0 smime3
 bubble EGL1 GL1 GLX OpenGL X11-xcb1 wayland-client
 bucketbridge EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz wayland-client
@@ -2953,6 +2956,8 @@ gdesktopsuite X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2
 gdevelop Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
 geforcenow-electron Xcomposite1 Xdamage1 Xfixes3 Xrandr2 asound2 atk-1.0 atk-bridge-2.0 atspi cairo2 cups2 gbm1 gio-2.0 glib-2.0 gobject-2.0 gtk-3 nspr4 nss3 nssutil3 pango-1.0 smime3
 gerbv gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 pango-1.0 pangocairo-1.0 pangoft2-1.0
+pandoc 
+ripgrep 
 thunderbird X11-xcb1 Xcomposite1 Xcursor1 Xdamage1 Xfixes3 Xi6 Xrandr2 asound2 atk-1.0 cairo-gobject2 cairo2 gdk-3 gdk_pixbuf-2.0 gio-2.0 glib-2.0 gobject-2.0 gtk-3 pango-1.0 pangocairo-1.0
 trae-workbuddy-switch EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
 trailinspector EGL1 GL1 X11-xcb1 drm2 fribidi gbm1 harfbuzz
@@ -3412,4 +3417,5 @@ vk-fast pipewire-0.3
 vk-music-fs 
 vkdt 
 xenia-canary 
+xournalpp 
 zk 

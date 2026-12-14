@@ -2986,6 +2986,9 @@ gdevelop
 geforcenow-electron
 gen1recomp
 gerbv
+openarena
+pandoc
+ripgrep
 thunderbird
 trae-workbuddy-switch
 trailinspector
@@ -3466,4 +3469,5 @@ vk-fast
 vk-music-fs
 vkdt
 xenia-canary
+xournalpp
 zk

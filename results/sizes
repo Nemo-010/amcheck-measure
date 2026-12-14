@@ -23,7 +23,7 @@
 4nier-patrimonio dload=90139128 install=- appimage=yes ai_file=4nier-patrimonio ai_bytes=90139128 fuse2=no
 5ire dload=224333598 install=- appimage=yes ai_file=5ire.real ai_bytes=224333598 fuse2=yes
 6502-emulator dload=131546696 install=- appimage=yes ai_file=6502-emulator.real ai_bytes=131546696 fuse2=yes
-7zip dload=1575552 install=6888027 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+7zip dload=1575552 install=6888027 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary+Binary
 86box dload=93985272 install=- appimage=yes ai_file=86box ai_bytes=93985272 fuse2=no
 8b dload=16456184 install=- appimage=yes ai_file=8b ai_bytes=16456184 fuse2=no
 8voice dload=90327544 install=- appimage=yes ai_file=8voice ai_bytes=90327544 fuse2=no
@@ -497,7 +497,7 @@ archimage-cli dload=10786 install=19686 appimage=no ai_file=- ai_bytes=- fuse2=n
 archimede dload=3407872 install=3420861 appimage=no ai_file=- ai_bytes=- fuse2=no
 archipel dload=97255678 install=- appimage=yes ai_file=archipel.real ai_bytes=97255678 fuse2=yes
 archipelago dload=82446840 install=- appimage=yes ai_file=archipelago ai_bytes=82446840 fuse2=no
-archisteamfarm dload=18881925 install=47157848 appimage=no ai_file=- ai_bytes=- fuse2=no
+archisteamfarm dload=18907835 install=47227895 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 archiveweb.page dload=131552180 install=- appimage=yes ai_file=archiveweb.page ai_bytes=131552180 fuse2=no
 archr-flasher dload=86657528 install=- appimage=yes ai_file=archr-flasher ai_bytes=86657528 fuse2=no
 archtoys dload=13990392 install=- appimage=yes ai_file=archtoys ai_bytes=13990392 fuse2=no
@@ -1065,7 +1065,7 @@ brutespray dload=10586163 install=33757267 appimage=no ai_file=- ai_bytes=- fuse
 bscanfftwebcam dload=16522984 install=- appimage=yes ai_file=bscanfftwebcam.real ai_bytes=16522984 fuse2=yes
 bsky dload=140190432 install=- appimage=yes ai_file=bsky.real ai_bytes=140190432 fuse2=yes
 bsv-desktop dload=200734044 install=- appimage=yes ai_file=bsv-desktop.real ai_bytes=200734044 fuse2=yes
-btop dload=1068255 install=2569481 appimage=no ai_file=- ai_bytes=- fuse2=no
+btop dload=1068255 install=2569481 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
 bts-ce-lite dload=296035269 install=- appimage=yes ai_file=bts-ce-lite.real ai_bytes=296035269 fuse2=yes
 bubble dload=41138680 install=- appimage=yes ai_file=bubble ai_bytes=41138680 fuse2=no
 bucketbridge dload=97896952 install=- appimage=yes ai_file=bucketbridge ai_bytes=97896952 fuse2=no
@@ -2986,6 +2986,9 @@ gdevelop dload=190238358 install=- appimage=yes ai_file=gdevelop.real ai_bytes=1
 geforcenow-electron dload=130072882 install=- appimage=yes ai_file=geforcenow-electron.real ai_bytes=130072882 fuse2=yes
 gen1recomp dload=39564480 install=- appimage=yes ai_file=gen1recomp.real ai_bytes=39564480 fuse2=yes
 gerbv dload=4722728 install=- appimage=yes ai_file=gerbv.real ai_bytes=4722728 fuse2=yes
+openarena dload=425189255 install=447542083 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+pandoc dload=36635549 install=169948477 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+ripgrep dload=2230229 install=5632180 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 thunderbird dload=91992584 install=352880126 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
 trae-workbuddy-switch dload=100129272 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=100129272 fuse2=no
 trailinspector dload=87984632 install=- appimage=yes ai_file=trailinspector ai_bytes=87984632 fuse2=no
@@ -3466,4 +3469,5 @@ vk-fast dload=15723000 install=- appimage=yes ai_file=vk-fast ai_bytes=15723000 
 vk-music-fs dload=3544256 install=- appimage=yes ai_file=vk-music-fs.real ai_bytes=3544256 fuse2=yes
 vkdt dload=12855800 install=- appimage=yes ai_file=vkdt ai_bytes=12855800 fuse2=no
 xenia-canary dload=43006790 install=- appimage=yes ai_file=xenia-canary ai_bytes=43006790 fuse2=no
+xournalpp dload=40549828 install=- appimage=yes ai_file=xournalpp ai_bytes=40549828 fuse2=no kind=AppImage
 zk dload=11082007 install=19434125 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
