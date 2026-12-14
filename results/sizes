@@ -2986,7 +2986,7 @@ gdevelop dload=190238358 install=- appimage=yes ai_file=gdevelop.real ai_bytes=1
 geforcenow-electron dload=130072882 install=- appimage=yes ai_file=geforcenow-electron.real ai_bytes=130072882 fuse2=yes
 gen1recomp dload=39564480 install=- appimage=yes ai_file=gen1recomp.real ai_bytes=39564480 fuse2=yes
 gerbv dload=4722728 install=- appimage=yes ai_file=gerbv.real ai_bytes=4722728 fuse2=yes
-openarena dload=425189255 install=447542083 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+openarena dload=425189255 install=447542083 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 pandoc dload=36635549 install=169948477 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
 ripgrep dload=2230229 install=5632180 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 thunderbird dload=91992584 install=352880126 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
