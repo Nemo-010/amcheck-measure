@@ -2994,7 +2994,7 @@ thunderbird dload=91992584 install=352880126 appimage=no ai_file=- ai_bytes=- fu
 trae-workbuddy-switch dload=100129272 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=100129272 fuse2=no
 trailinspector dload=87984632 install=- appimage=yes ai_file=trailinspector ai_bytes=87984632 fuse2=no
 trajectory dload=81213944 install=- appimage=yes ai_file=trajectory ai_bytes=81213944 fuse2=no
-trans dload=248738 install=260860 appimage=no ai_file=- ai_bytes=- fuse2=no
+trans dload=248738 install=260860 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Script
 transcribeaiui dload=222300528 install=- appimage=yes ai_file=transcribeaiui.real ai_bytes=222300528 fuse2=yes
 transcriptionsuite dload=131604372 install=- appimage=yes ai_file=transcriptionsuite.real ai_bytes=131604372 fuse2=yes
 transcritorio dload=893568192 install=- appimage=yes ai_file=transcritorio.real ai_bytes=893568192 fuse2=yes
