@@ -86,7 +86,8 @@ jobs:
           set -euo pipefail
           ref="${{ steps.tag.outputs.ref }}"
           tag="${{ steps.tag.outputs.tag }}"
-          docker build -t "$ref:$tag" "$RUNNER_TEMP/test-apps-bin"
+          # the source label links the package to this repository, so GITHUB_TOKEN may push to it
+          docker build --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" -t "$ref:$tag" "$RUNNER_TEMP/test-apps-bin"
           docker tag "$ref:$tag" "$ref:latest"
           docker push "$ref:$tag"
           docker push "$ref:latest"

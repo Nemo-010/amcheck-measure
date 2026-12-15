@@ -49,12 +49,14 @@ jobs:
           set -euo pipefail
           owner=$(printf '%s' "$OWNER" | tr '[:upper:]' '[:lower:]')
           sha="$GITHUB_SHA"
+          # links each package to this repository: the registry then accepts pushes with GITHUB_TOKEN
+          label="--label org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY"
           # gl and evidence build FROM base: keep every image under one local tag
           # while building, then retag each for the registry.
-          docker build -t amcheck-req-base:local -f Dockerfile.base .
-          docker build -t amcheck-req-xvfb:local -f Dockerfile.xvfb .
-          docker build -t amcheck-req-gl:local -f Dockerfile.gl .
-          docker build -t amcheck-req-evidence:local -f Dockerfile.evidence .
+          docker build $label -t amcheck-req-base:local -f Dockerfile.base .
+          docker build $label -t amcheck-req-xvfb:local -f Dockerfile.xvfb .
+          docker build $label -t amcheck-req-gl:local -f Dockerfile.gl .
+          docker build $label -t amcheck-req-evidence:local -f Dockerfile.evidence .
 
           for img in base xvfb gl evidence; do
             remote="$REGISTRY/$owner/$IMAGE_PREFIX-$img"
