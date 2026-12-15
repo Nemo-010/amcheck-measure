@@ -1,6 +1,16 @@
 #!/usr/bin/env bash
 # Shared helpers for the requirement checks. Sourced, not run.
 
+# run_user_flags: the docker flags that start an app launch as an ordinary user (uid 1000) with a
+# writable HOME, as on a desktop. The measurement containers default to root, and some apps refuse
+# to run as root (Bottles: JuNest exits "You cannot access with root privileges"), which read as
+# "needs nothing". Static checks and AppImage extraction stay root (they need the tree's owner).
+# AppImage mount mode keeps root: FUSE mounting in the container needs SYS_ADMIN.
+run_user_flags() {
+  [ "${REQ_APPIMAGE_MODE:-single}" = mount ] && return 0
+  printf '%s\n' "--user 1000:1000 -e HOME=/tmp"
+}
+
 # Per-app launch arguments live in .github/<app>.args, one argument per line.
 # Blank lines and lines starting with "#" are ignored; no quoting, no word splitting.
 # They are appended to every launch of the app's main files (single launch, runtime

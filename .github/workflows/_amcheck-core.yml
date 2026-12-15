@@ -178,6 +178,7 @@ jobs:
           bash .github/scripts/measure/test-kind.sh
           bash .github/scripts/measure/test-find-mains.sh
           bash .github/scripts/measure/test-app-args.sh
+          bash .github/scripts/measure/test-run-user.sh
           bash .github/scripts/measure/test-probe-inside.sh
           bash .github/scripts/measure/test-xvfb-per-launch.sh
 
