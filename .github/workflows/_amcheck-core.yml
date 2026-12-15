@@ -70,6 +70,8 @@ env:
   # Requirement images, published by publish-req-images.yml. The tag defaults to latest;
   # pass a commit SHA tag to get the images of one specific build.
   REQ_IMAGES_TAG: ${{ inputs.req_images_tag }}
+  # test repo only: this repo cannot push to ghcr, use the images kazam0180/amcheck published
+  REQ_IMAGES: ghcr.io/kazam0180/amcheck-req
   # List files (tested/excluded/appslist) are order-sensitive: comm --check-order
   # and sort must agree on byte order on every runner and every local machine.
   LC_ALL: C
