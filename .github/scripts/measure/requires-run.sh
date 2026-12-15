@@ -111,7 +111,7 @@ else
     if [ "$gui" = yes ]; then
       # a fresh X server for every launch: a second client on a shared server behaves differently
       start_xvfb || { echo "requires-run: Xvfb did not start for run $run" >&2; exit 1; }
-      docker run --rm --network none $appimage_flags -e "REQ_MAINS_REL=$mains_rel" \
+      docker run --rm --network none $appimage_flags -e "REQ_MAINS_REL=$mains_rel" -e "REQ_APP_ARGS=$(app_args_text "$app")" \
         -e DISPLAY=:99 -e LIBGL_ALWAYS_SOFTWARE=1 -e LIBGL_DRI3_DISABLE=1 \
         $appimage_env \
         -v "$tree":/app:ro -v "$xdir":/tmp/.X11-unix -v "$here":/scripts:ro \
