@@ -78243,3 +78243,15 @@ GITHUB='yes'
 SITE="zk-org/zk"
 DURATION=24
 -----------------------------------------------------------------
+APP="btop"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="aristocratos/btop"
+DURATION=161
+-----------------------------------------------------------------
+APP="zk"
+APPIMAGE='no'
+GITHUB='yes'
+SITE="zk-org/zk"
+DURATION=31
+-----------------------------------------------------------------
