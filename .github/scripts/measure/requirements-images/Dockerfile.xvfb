@@ -1,10 +1,8 @@
 # Xvfb sidecar for the runtime check. Runs as its own container, so Mesa
 # installed here does not reach the app container.
-FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
+FROM debian:trixie-20261123@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
 ENV DEBIAN_FRONTEND=noninteractive
-COPY apt-snapshot.sh /usr/local/sbin/apt-snapshot.sh
-RUN /usr/local/sbin/apt-snapshot.sh pin
 RUN apt-get update \
  && apt-get install -y --no-install-recommends xvfb x11-utils mesa-utils-bin \
- && /usr/local/sbin/apt-snapshot.sh record \
  && rm -rf /var/lib/apt/lists/*
+RUN dpkg-query -W -f='${Package}=${Version}\n' | sort > /etc/amcheck-packages.txt

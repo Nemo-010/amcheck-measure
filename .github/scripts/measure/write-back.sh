@@ -10,7 +10,7 @@
 # Each written file must pass the site's own validate-apps, and its
 # convert-app JSON must carry the values written. Otherwise it is restored.
 #
-# Env: SITE_TOOL_IMAGE  (default registry.gitlab.com/kazam0180/pla-site-tool@sha256:68d5c14834ad12b106267109fc2c12ad9fccf4ce69444b2a4a238f6c13906f0d)
+# Env: SITE_TOOL_IMAGE  (default registry.gitlab.com/kazam0180/pla-site-tool@sha256:9023cf7721922b7640da1cbd65f9777bf98a1192c37de4e821b788e4df72ada6)
 set -uo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 # shellcheck source=fields.sh
@@ -31,7 +31,7 @@ site=$(cd "$site" && pwd) || exit 1
 res=$(cd "$res" && pwd) || exit 1
 apps_dir="$site/apps"
 [ -d "$apps_dir" ] || { echo "write-back: no $apps_dir" >&2; exit 1; }
-image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:68d5c14834ad12b106267109fc2c12ad9fccf4ce69444b2a4a238f6c13906f0d}
+image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:9023cf7721922b7640da1cbd65f9777bf98a1192c37de4e821b788e4df72ada6}
 manifest="$res/write-back.txt"
 : > "$manifest"
 
@@ -89,7 +89,9 @@ for app in $apps; do
     fuse=$(_field_value fuse2 "${rec:-}" || echo no)
     ldd_missing=no
     if [ -f "$res/static-missing" ] && grep -Fqx "$app" "$res/static-missing"; then ldd_missing=yes; fi
-    req_words[$app]=$(requires_words "$work/raw-$app" "$probe" "$fuse" "$ldd_missing")
+    # words already on the site line: a versioned OpenGL_*/Vulkan_* there is kept (fields.sh)
+    existing=$(sed -n 's/^# REQUIRES: //p' "$file" | head -n 1)
+    req_words[$app]=$(requires_words "$work/raw-$app" "$probe" "$fuse" "$ldd_missing" "$existing")
   fi
   # KIND is written like SIZE: from the measurement, no run of the app needed. "unknown" is never
   # written. The record stores in-kind spaces as underscores and multiple kinds joined by "+"

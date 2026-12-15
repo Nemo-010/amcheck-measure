@@ -5,5 +5,5 @@ FROM amcheck-req-base:local
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
  && apt-get install -y --no-install-recommends libfuse2t64 \
- && /usr/local/sbin/apt-snapshot.sh record \
  && rm -rf /var/lib/apt/lists/*
+RUN dpkg-query -W -f='${Package}=${Version}\n' | sort > /etc/amcheck-packages.txt

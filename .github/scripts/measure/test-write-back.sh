@@ -8,7 +8,7 @@ set -uo pipefail
 
 here=$(cd "$(dirname "$0")" && pwd)
 G="$here/fixtures/write-back"
-image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:68d5c14834ad12b106267109fc2c12ad9fccf4ce69444b2a4a238f6c13906f0d}
+image=${SITE_TOOL_IMAGE:-registry.gitlab.com/kazam0180/pla-site-tool@sha256:9023cf7721922b7640da1cbd65f9777bf98a1192c37de4e821b788e4df72ada6}
 site_src=${SITE_SRC:-$here/fixtures/app-files}
 work=$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/wb-test.XXXXXX") || exit 1
 cleanup() {
@@ -51,7 +51,9 @@ for f in 007-nightfire-remastered zk fx-gl bad-dload fx-skip; do cp "$site/apps/
 echo "write-back exit $?"
 
 # 1. measured OpenGL-less app, host libraries: SIZE, then the real entries and the marker
-want_007="# SIZE: 130520867|# REQUIRES: FUSE2 $(cut -d' ' -f2- "$G/007/requires") Host_Libraries"
+# missing libraries carry a leading "*" (fields.sh); FUSE2 and the marker do not
+star_libs=$(for w in $(cut -d' ' -f2- "$G/007/requires"); do printf '*%s ' "$w"; done)
+want_007="# SIZE: 130520867|# REQUIRES: FUSE2 ${star_libs}Host_Libraries"
 check "007: SIZE and REQUIRES from the real run" "$want_007" "$(fields "$site/apps/007-nightfire-remastered")"
 
 # 1b. KIND from the record is written before SIZE, with its spaces restored (007 is an AppImage here)
