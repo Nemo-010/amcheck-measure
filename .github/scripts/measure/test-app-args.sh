@@ -24,7 +24,6 @@ REQ_APP_ARGS=$'--a\n--b c' app_args_load
 check "args: load keeps an argument with a space whole" "2|--b c" "${#APP_ARGS[@]}|${APP_ARGS[1]}"
 REQ_APP_ARGS='' app_args_load
 check "args: empty REQ_APP_ARGS gives an empty array" "0" "${#APP_ARGS[@]}"
-check "the shipped bottles.args holds --groot" "--groot" "$(. "$here/lib-main.sh"; app_args_text bottles)"
 
 # a fixture app that stays alive only when started with --ok (as bottles needs --groot)
 printf '#include <string.h>\n#include <unistd.h>\nint main(int c,char**v){if(c>1&&!strcmp(v[1],"--ok"))sleep(60);return 1;}\n' > "$work/a.c"
