@@ -788,9 +788,10 @@ bbg dload=124596278 install=- appimage=yes ai_file=bbg.real ai_bytes=124596278 f
 bbport dload=286078235 install=5063 appimage=no ai_file=- ai_bytes=- fuse2=no
 bbt dload=5882482 install=5066 appimage=no ai_file=- ai_bytes=- fuse2=no
 bcashjr-wallet dload=31320568 install=5071 appimage=no ai_file=- ai_bytes=- fuse2=no
-bcd-sys dload=15718904 install=5076 appimage=no ai_file=- ai_bytes=- fuse2=no
+bcd-sys dload=15718904 install=- appimage=yes ai_file=bcd-sys ai_bytes=15718904 fuse2=no kind=AppImage
 bchat-desktop dload=186924258 install=- appimage=yes ai_file=bchat-desktop.real ai_bytes=186924258 fuse2=yes
 bcm-convertor dload=131119391 install=- appimage=yes ai_file=bcm-convertor.real ai_bytes=131119391 fuse2=yes
+bd2modmanager dload=141896184 install=- appimage=yes ai_file=bd2modmanager ai_bytes=141896184 fuse2=no kind=AppImage
 bdash dload=161776360 install=- appimage=yes ai_file=bdash.real ai_bytes=161776360 fuse2=yes
 bdl dload=95574520 install=- appimage=yes ai_file=bdl ai_bytes=95574520 fuse2=no
 beach-recomp dload=25881080 install=- appimage=yes ai_file=beach-recomp ai_bytes=25881080 fuse2=no
@@ -1017,7 +1018,7 @@ botframework-emulator dload=266465744 install=- appimage=yes ai_file=botframewor
 botloft dload=94554616 install=- appimage=yes ai_file=botloft ai_bytes=94554616 fuse2=no
 botroster dload=89135608 install=- appimage=yes ai_file=botroster ai_bytes=89135608 fuse2=no
 bottlebats dload=59282491 install=- appimage=yes ai_file=bottlebats.real ai_bytes=59282491 fuse2=yes
-bottles dload=315713664 install=- appimage=yes ai_file=bottles ai_bytes=315713664 fuse2=no
+bottles dload=315906176 install=- appimage=yes ai_file=bottles ai_bytes=315906176 fuse2=no kind=AppImage
 bottom dload=2239290 install=5564224 appimage=no ai_file=- ai_bytes=- fuse2=no
 botw-vr-recomp dload=133683704 install=- appimage=yes ai_file=botw-vr-recomp ai_bytes=133683704 fuse2=no
 bowerbird dload=118118904 install=- appimage=yes ai_file=bowerbird ai_bytes=118118904 fuse2=no
