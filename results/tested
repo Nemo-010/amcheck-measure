@@ -1399,6 +1399,7 @@ chatboxai
 chatgpt-client
 chatgpt-community
 chatgpt-conversation-pruner
+chatgpt-desktop
 chatgpt-next-web
 chatless
 chatmcp
@@ -4000,6 +4001,7 @@ husi
 husk
 huwinterpreter
 hw-probe
+hwai-ps5-recomp
 hxlinux
 hybridslicecraft
 hycreator
@@ -4024,6 +4026,7 @@ hyperswitch
 hyphenbox
 hypnotix
 hyprfm
+hyprland-camera
 hyprmark
 hyprsnipper
 hyprspace
@@ -4065,10 +4068,12 @@ ie-r
 ig-now
 igdm
 igloo-desktop
+igni-app
 ignite
 igolib-ldu
 iheartradio-webapp
 iiviewer
+ikoch
 ileapp
 illusion-agent
 iloader
@@ -4155,9 +4160,11 @@ insomnia
 insomnium
 inspector-rust
 insta360-luna-ultra-desktop
+instafast-plus
 instaloader-gui-wrapper
 instead
 insulator2
+integra-obc
 intelligentmixvideo
 interactive-travel-planner
 interbrain
@@ -4217,6 +4224,7 @@ issd-native
 istara
 itch.io
 iterm
+itervox
 itgmania
 itr2025
 itr2026
@@ -4225,6 +4233,7 @@ iudex
 iv-studio
 iva-prime
 ivacam
+ivory-tower
 ivy-tendril
 ixd
 izanagi
@@ -4238,6 +4247,7 @@ jag
 jagfx
 jam
 james
+jamfoundry
 jammer
 jan
 janice
@@ -4245,6 +4255,7 @@ janlauncher
 janus
 jarvis
 jason-ai
+jasperengine
 jasterix
 javdex
 javinizer-go
@@ -4264,6 +4275,7 @@ jeikcode
 jellyamp
 jellyboxplayer
 jellyfin
+jellykit-desktop
 jellypilot
 jellytoast
 jellytune
@@ -4277,8 +4289,8 @@ jexiftoolgui
 jfcord
 jgenesis
 jgenesis-cli
-jgrasp
 jhentai
+jidr
 jieqibox
 jimbdhub
 jimud
@@ -4291,6 +4303,7 @@ jklubtv
 jless
 jlivertool
 jlucourse
+jmnext
 jnv
 joaldesktop
 jobcontextmcp
@@ -4353,6 +4366,7 @@ kade
 kadium
 kaeri
 kaffeine
+kagan
 kage
 kage-cli
 kage-desktop
@@ -4361,6 +4375,7 @@ kai
 kaidan
 kaimen
 kaint
+kaizerhud-studio
 kakera
 kalba
 kalc
@@ -4389,6 +4404,7 @@ kaon
 kappastream
 kaprotun
 kaptn
+kapture
 karasu
 karbonized
 karispark
@@ -4411,6 +4427,7 @@ kbwrite
 kcalc
 kcap-cli
 kcc
+kchess
 kcode
 kcov
 kdashboard
@@ -4438,6 +4455,7 @@ kelados
 kelivo
 kelpie
 kement
+kennel
 kenote
 kensaku
 kensidian
@@ -4446,10 +4464,13 @@ keqdroid
 kerf
 kerminal
 kerosene
+kertomus
+kestrel
 kettleclient
 kettu
 kevatapp
 kevedit
+kevrai-omni
 key-b0x
 keyboard-lock
 keyboardclient
@@ -4486,6 +4507,7 @@ kickstartfx
 kid3
 kiibohd-configurator
 kika
+kikakuka
 kiki
 kikoe
 kiku
@@ -4494,20 +4516,25 @@ kimaitray
 kimi-code-rs
 kimi-work-linux
 kimitzu-client
+kimivibe
 kimix
 kimo
 kin
+kindle-thing
 kindling
 kindling-cli
+kinefin
 kinema
 kinetube
 king-kong-recompiled
 king-pong
+kingscode
 kino-ssh-manager
 kinodisc
 kinoklip
 kinopio
 kinopub-gui
+kinora
 kirby-epic-yarn-recomp
 kirby-forgotten-land-recompiled
 kirbysuperstarpc
@@ -4521,6 +4548,7 @@ kirocrew
 kirodex
 kit
 kitab
+kitab-reader
 kitawatch
 kite
 kite-pack
@@ -4530,6 +4558,7 @@ kitowall
 kitsas
 kitshn
 kitty
+kitty-app
 kitty-ng
 kitty-pro
 kittytunedesktop
@@ -4545,6 +4574,7 @@ kkeditqt
 kl4a
 klaudio-panels
 klaussy-desktop
+klausvibe
 kleiner-brauhelfer-2
 klikdesign
 klikpaper
@@ -4560,6 +4590,7 @@ kmcg
 kmines
 kmon
 kmonad
+kmrp-kotor-modern-restoration
 kmux
 kmymoney
 knack-ii-pc-port
@@ -4589,16 +4620,19 @@ koma-studio
 komai
 komet
 komi-store
+kompacter
 kondi
 kondo
 konjugate
 koodo-reader
 kooix-cut
 kookapictura
+koona-pin
 kopia-ui
 kopuz
 kora-framework
 korda
+kore
 koreader
 koreader-nightly
 kosmos
@@ -4621,7 +4655,6 @@ kroneditor
 kronos
 kruboffice
 kruftle
-krunker
 krunker-civilian-client
 kruthi
 kryoto-desktop
@@ -4632,6 +4665,7 @@ kstars
 ktorrent
 ktouch
 kturtle
+kuai
 kuai-ping
 kubeguard-lite
 kubeli
@@ -4642,6 +4676,7 @@ kubepit
 kubermeister
 kubescope
 kubetable
+kubetower
 kubeverse
 kubik
 kubiki
@@ -4652,11 +4687,13 @@ kugoumusic-net
 kuhlers-gelumpe
 kuickshare
 kuiqr
+kuku-remote
 kukuri
 kuml
 kun
 kunger
 kunkun
+kunyin
 kure
 kurlo
 kuro
@@ -4687,6 +4724,7 @@ lagrange
 laidout
 laigter
 lala
+lamavibe
 lambda-lantern
 lampa-desktop
 lampaua-desktop
@@ -4709,6 +4747,7 @@ lap
 lapce
 lapower
 laqta
+laralinux
 lararadio
 laravel-kit
 lasrecomp
@@ -4718,14 +4757,17 @@ lastwave
 latch
 latent-library
 latent-model-organizer
+lattes-manager
 lattice
 lattice-term
 launcher
 launchme
+laurel
 lawvault
 laya
 layerive
 layerzero
+layoutcraft
 lazap
 lazer
 lazpaint
@@ -4748,12 +4790,16 @@ ldtk
 le-salon
 leadstinger
 leafdesk
+leafflasher-pc
 leaflet
 leagent
+leanmark
+leanrows
 leanstudio
 leapmux
 leapp
 learnharness
+learnx
 leathercad
 lectic
 lecture-subtitle-translator
@@ -4772,6 +4818,7 @@ legendary-kingdoms
 legio
 legion2
 legit
+lekis-music
 lemon
 lemonade
 lemonsees
@@ -4782,6 +4829,7 @@ lensborder-pro
 lenslaber
 lenslink
 lenspect
+lenstica
 leocad
 leolink
 leominigames
@@ -4793,6 +4841,7 @@ lepton
 lerxu
 lescovex
 leshade
+less3
 lessai
 lets-bend
 letsflutssh
@@ -4818,6 +4867,7 @@ librecalculator
 librecorsa
 librefastbootfirmwareflasher
 libreflash
+libregate
 librelane
 libremines
 libreoffice
@@ -4826,7 +4876,9 @@ librepcb
 librepdf
 libreremoteplay
 librescore
+libresplit
 libresprite
+libretoon
 libretto
 libretune
 librewolf
@@ -4835,6 +4887,7 @@ lichii
 lichtblick
 lienetwork
 life-parental-control
+lifeglance
 lifeline
 liftgate
 light-git-client
@@ -4857,7 +4910,9 @@ liko-12
 lil-buddy
 lila-player
 lilygo-spark
+lilytub
 limboo
+limn
 limo-cad
 limoniter
 limpet
@@ -4866,7 +4921,9 @@ limux
 linc
 lincom
 lindbergh-loader
+lindo
 lindvb
+lineae
 linedancer
 linefeed
 linetta
@@ -4879,6 +4936,7 @@ linjun
 link-helm
 linkcode
 linked
+linker
 linkgauge
 linkjobclient
 linkora
@@ -4896,6 +4954,7 @@ linuxqq
 linuxtoys
 linuxwallpaper
 linwood-butterfly
+linxira-zeta
 linxiv
 lionssh
 lipwise
@@ -4923,6 +4982,7 @@ little-apartment-big-city
 little-launcher
 littleplanet
 live-plus-plus
+live-translation
 live-video-magnification
 liveagent
 liveclaw
