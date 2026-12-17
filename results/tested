@@ -7005,6 +7005,7 @@ pandrator
 pane
 paneflow
 paneldeck
+paneless
 panes
 panescale
 panini
@@ -7034,6 +7035,7 @@ paperman
 paperotter
 paperpilot
 paperread
+paperreader
 paperweight
 papilot
 pappustravelplanner
@@ -7047,10 +7049,12 @@ paradev
 paradigm-memory
 paradox-translation-toolkit
 parakeet-cpp
+parallax
 parallel-code
 parallelcoin
 parameter-manager
 paranoia
+paraviz
 parcad
 parchment
 pardus-boot-analyzer
@@ -7082,11 +7086,13 @@ pathephone
 pathsafe
 patina-iptv
 patronus
+patternsoft
 pattypan
 pavo
 pavucontrol-qt
 pawn-appetit
 pawse
+pawse-music
 pawstash
 pawzy
 pay-respects
@@ -7096,6 +7102,7 @@ pc-recap
 pc6001vx
 pcap-surgery
 pcb-tracer
+pcbcraft
 pcbu-desktop
 pcexhumed
 pcloud
@@ -7105,6 +7112,7 @@ pcs
 pcsx-redux
 pcsx2
 pcsx2-nightly
+pcsx2-performance
 pd200x-control
 pdefe
 pdf-arranger
@@ -7126,12 +7134,14 @@ pdfcraft
 pdfcube
 pdfoxjs
 pdfquirk
+pdfsee
 pdmaner
 pds-migration-backend
 pe-bear
 peakcode
 peaknavapp
 pealerbeads
+peanutsbuilder
 pear-configurator
 pear-desktop
 pearcal-native
@@ -7148,6 +7158,7 @@ peer-agent
 peerpayload
 peersky-browser
 pelagica
+pelican-down
 peligames
 pelusica
 pencil
@@ -7170,9 +7181,11 @@ perastage
 percho
 perfboard-studio
 perfect-dark
+perfect-offline-translator
 perfectmd
 performous
 pergament
+peridot
 perihub
 periskopos
 perl-executing-browser
@@ -7180,6 +7193,7 @@ permastead
 perms-desktop
 perpetua
 perplexity-ai-app
+perry
 persian-typo-desktop
 persona-4-dancing-all-night
 personal-agent-watermelon
@@ -7190,6 +7204,7 @@ petallink
 petpack
 petpet
 pext
+pezmax-go
 pezzhub
 pfetch-rs
 pg-tracker
@@ -7197,14 +7212,17 @@ pget
 pgnimbus
 phantom
 phantom-satellite
+phantom-tracks
 phantomchat
 phase
+phasor
 pheron
 phi2ray
 phinch
 pho
 phoenix-desktop
 phoenix-project
+phoenix-upscaler
 phoenix-x-server
 phosphor
 photoboggan
@@ -7224,9 +7242,11 @@ photoquick
 photos-backup-desktop
 photosplice
 photovault
+photrez
 php-gtk3
 phpblitz
 phreshplayer
+phy-sim
 physics-optical-assistant
 phytograph
 pi-agent-dashboard
@@ -7244,6 +7264,7 @@ pi-web
 pi-web-ui
 pi-webapp
 pia
+pianogame
 pic
 picacg-qt
 picard-daily
@@ -7284,6 +7305,7 @@ pinball-asset-decryptor
 pinboard
 pince
 pinepods
+piney-apples
 pingendo
 pingnet
 pingnoo
@@ -7306,6 +7328,7 @@ pipeline-tracker
 pipes-rs
 pipette-desktop
 pipilot
+pipixiv
 piplus
 pireal
 pisper
@@ -7328,6 +7351,7 @@ pixelorama
 pixelpulse2
 pixelsky
 pixelworld
+pixesh
 pixfetch
 pixiv-bulk-downloader
 pixivbiu-desktop
@@ -7369,11 +7393,14 @@ player
 player432hz
 playerctl
 playhead
+playhound
 playit
 playme
+playontv
 playwright-test-studio
 playyourdamnturn
 plazmic-legends
+plc-logger
 plebchan
 plethora
 plex
@@ -7383,6 +7410,7 @@ plexamp
 plexo
 plezy
 pliable
+plinth
 ploq
 plotjuggler
 plotly-orca
@@ -7393,6 +7421,7 @@ plume
 plumesql
 plural-star-desktop
 plus42
+plyfold
 plynk
 plza-recomp
 pm3code
@@ -7412,12 +7441,16 @@ pocketsense
 pocox
 podcaster
 poddr
+podhours-podsstats
 podium
 podium-app
+podlocal
 podlogs
 podman
 podscape
+podstage
 podsteer
+podtekst
 poe-campaign-copilot
 poe-ladder
 poe2-upgrade-checker
@@ -7449,6 +7482,7 @@ poly-ui
 polybar
 polyfin
 polygon-txt
+polygot
 polygpt
 polymc
 polymerium
@@ -7487,6 +7521,7 @@ portal
 portarium
 portbridge
 portcove
+portemon
 porthole
 portkeeper
 portkeydrop
@@ -7507,6 +7542,7 @@ postcat
 postgly
 postman
 postman-gpui
+postnova
 postured
 postybirb
 postybirb-plus
@@ -7521,6 +7557,7 @@ powerpicoclient-rs
 powerplatformtoolbox
 powershell
 powerwhittle
+pp-clash
 ppet3
 pprzgcs
 ppsspp
@@ -7536,6 +7573,7 @@ preen
 preflight
 pretty-handy-privacy
 pretty-policy-analyzer
+prev
 prevu
 prey2006
 primate
@@ -7558,6 +7596,7 @@ prismlauncher
 prismlauncher-qt5
 prismlca
 prismos-ai
+prismux
 privacy.sexy
 privacynotes
 private-prompts-prototype
@@ -7568,6 +7607,7 @@ prixumlauncher
 pro-wave
 probe-desktop
 procdepmonitor
+processflow-architect
 procraft
 procs
 procspin
@@ -7642,17 +7682,20 @@ psi+
 psiche
 psstpsst
 pstube
+psvr2-driverkit
 psydoom
 psymp3
 psysonic
 psytags
 pt2vhf-aprs-client
 ptyxis
+pubcraft
 publii
 pubman
 puddletag
 puffin
 pullp
+pullwave
 pulsar
 pulsar-desktop
 pulsar-mouse-linux
@@ -7671,7 +7714,10 @@ purepan
 puretavern
 purevox
 purffle-grab
+purinbox
 purlis
+purpleflow
+purr
 pushfps
 pushnav
 putiacnc
@@ -7698,6 +7744,7 @@ pyrowave-streaming
 pythia
 python
 pyuploadtool
+pz-mod-launcher
 pz-mod-manager
 qaddapp
 qantrip
@@ -7727,6 +7774,7 @@ qgroundcontrol
 qikqr
 qimgv
 qingagent
+qingjian
 qingzhu-buddy
 qiniu-browser
 qirtas
@@ -7765,6 +7813,7 @@ qtads
 qtalarm
 qtchan
 qtcreator
+qtdmm
 qteletextmaker
 qterm
 qterminal
@@ -7791,6 +7840,8 @@ quarry
 quarto-cli
 quartz
 quaternion
+quatrelle
+quattro-vpn
 quaver-astra
 quaver-music
 quba
@@ -7815,10 +7866,13 @@ quickgui
 quicknote
 quickoutline
 quickredis
+quickrs-player
 quickshell
 quicktwitch
 quickviewer
 quiet
+quiet-md
+quietframe
 quilldb
 quillite-markdown
 quillmesh
@@ -7840,6 +7894,7 @@ quriodb
 qurioso
 qv2ray
 qview
+qwarks-awakening
 qwen-studio
 qxgedit
 qyra
@@ -7847,6 +7902,7 @@ qywork-qingyan-harness
 qzmusic-pc
 qzonephoto
 r-passmanager
+r-racing-evolution
 r-shell
 r0
 r2
@@ -7866,6 +7922,7 @@ racktop
 raclassic
 radar
 radarrss
+radeonvi
 radiodock-app
 radioit
 radioss
@@ -7875,6 +7932,7 @@ raea
 raffi
 ragnarokoffline-app
 ragtime
+ragudesk
 rai-pal
 railbench
 railreader2
@@ -7893,6 +7951,7 @@ random-ai-prompt
 randomcard
 randomized-eve-ii
 randpass
+ransack
 rapidcmi5
 rapidculling
 rapidhls
@@ -7929,6 +7988,7 @@ raytex
 rbdl-toolkit
 rbdoom-3
 rbw
+rbx-native
 rclip
 rclone
 rclone-browser
@@ -7941,6 +8001,7 @@ rd
 rdx
 re-psn
 re-sputnik
+re3-psp-dx
 rea-colin-mcrae
 rea-colin-mcrae-3
 rea-colin-mcrae-4
