@@ -5072,6 +5072,7 @@ loongport
 looofix
 loop
 loopauditioneer
+loopcraft
 looper
 loot-table
 loqa-apps
@@ -5079,6 +5080,7 @@ lorastudio
 lore
 lore-forge
 lorenz
+loricad
 lorien
 lossless-cut
 lost-paradise
@@ -5124,7 +5126,9 @@ luducard
 ludusavi
 luffy-create
 lug-helper
+lugforth
 lukan
+luluconnect
 lumabrowser
 lume
 lumela
@@ -5136,6 +5140,7 @@ lumina
 lumina-note
 luminakraftlauncher
 luminary
+luminastock
 luminous
 lumisync
 lumitype
@@ -5157,11 +5162,14 @@ lutris-gamepad-ui
 luxclient
 luxe
 luxmc
+luxtunes
+lv-studio
 lvgl-editor
 lvji-travel
 lwa-fm
 lwe
 lwfg
+lx-music-am
 lx-music-desktop
 lxtask
 lyceum
@@ -5199,6 +5207,7 @@ maestro
 magekit-app
 magento2-upgrade-gui
 mages
+maggba
 magic
 magicfountain
 magicterm
@@ -5254,6 +5263,7 @@ mangajanaigui
 mangal
 mangayomi
 mangbandclient
+mango
 mangodisk
 mangojuice
 mangoverlay
@@ -5334,11 +5344,14 @@ materializr
 materialxplayground
 mathcasv2
 mathcha-notebook
+mathilda
 matjari
 matlivre
 matm
 matrix-duo
 mattermost-desktop
+matty
+maud
 maui-sherpa
 mawejs
 maximafictionbookeditor
@@ -5379,6 +5392,7 @@ measurelab
 mechbox
 mechtype
 mechvibes
+medaltv
 media-downloader
 media-dupes
 media-hoarder
@@ -5398,6 +5412,7 @@ medusa-clip
 medusa-pos
 meduza-music
 meeting-transcriber
+meetmind
 megacubo
 megaglest
 megaman64recomp
@@ -5418,6 +5433,7 @@ melocoton
 melodex-music
 melodia
 melodie
+melomaniac
 melonds
 melonmix
 mem
@@ -5470,6 +5486,7 @@ meshshift
 meshsync
 meshtalk
 meshtastic
+meshtastic-plus
 meshtastic-visualizer
 messenger
 messenger-desktop-client-unofficial
@@ -5522,6 +5539,7 @@ midnight-club-3-redub
 midori
 midori-vpn-desktop
 miesimulatorgui
+miga
 mightymike
 mignon-ui
 migu
@@ -5542,6 +5560,7 @@ mindflow
 mindgraph-notes
 mindmapp
 mindmapvault-foss
+mindnotes-pro
 mindroom-chat
 mine-craft.io
 mine-mail
@@ -5564,6 +5583,7 @@ minigalaxy
 minimal-podcasts-player
 minimax-agent-gui
 minimax-music3-studio
+minincm
 minion-mind
 minions
 minipro-rs
@@ -5571,6 +5591,7 @@ miniscope-daq-qt
 miniserve-gui
 miniter
 minitor
+minivibe
 minizinc-ide
 minke
 minnow
@@ -5585,8 +5606,10 @@ mirage
 miraihub
 mirlo
 mirroid
+mirror
 mirushin
 mise-browser
+mise-ui
 mission-center
 mission-control
 mister-companion
@@ -5643,6 +5666,7 @@ modbus-workbench
 modbuslens
 modbux
 modelcraft
+modelprobe
 modelrelay
 modemu2k
 moderndeck
@@ -5722,12 +5746,16 @@ morphly
 morphto
 morrow
 morse
+morseskimmer
 mortar
 mosaic
 mosaic-companion
 most
 mostik
 mothball
+mothref
+motivy-studio
+motlyscl
 motobudsdesktoputility
 motrix
 mousai
@@ -5775,6 +5803,7 @@ mtgatool-desktop
 mts-fogplay-client
 mtsync
 mttl-w01-app
+mudengine
 mudita-center
 muffon
 mukyu-launcher
@@ -5808,6 +5837,7 @@ muonline-bmd-viewer
 mupdf
 muplayer
 muppet-racemania-recompiled
+murekkep
 murmur
 murmure
 musacad
@@ -5827,6 +5857,7 @@ music-kitten
 music-player
 music-quiz
 musica
+musical-clock
 musicalypse
 musicat
 musichammer
@@ -5839,6 +5870,7 @@ muster-code
 mut-reader
 muttontext
 muwire
+mux
 muxel
 muxics
 muxin
@@ -5865,7 +5897,6 @@ mygo-clash
 myhondaplus-desktop
 mykvm
 mymcpp
-mymusik
 mynetwork
 mypaint
 myrifetch
@@ -5879,6 +5910,7 @@ myth-ii
 mytonwallet
 n3h
 n8n-desktop
+nadare
 naev
 nagametv
 naiweaver
@@ -5917,10 +5949,12 @@ navi
 navibeat-linux
 navide
 navifind
+navigo-3d-controller
 navkit
 navo
 navop
 nazuna
+nazzel
 nblood
 nbpojia-codex
 ncalayer-linux
@@ -5954,6 +5988,7 @@ neochat
 neocord
 neodisk
 neodlp
+neogeo-launcher
 neohtop
 neomacs
 neomind
