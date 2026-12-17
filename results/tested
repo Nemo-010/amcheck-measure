@@ -54,8 +54,11 @@ accshift
 ace-gui
 ace-music
 ace-step-studio
+acelearn
 acestep-cpp-ui
+acestes-agent
 acestream
+achu
 acm-tracker
 acp-inspector
 acp-ui
@@ -139,6 +142,7 @@ agent-smith-reloaded
 agent-speed
 agent-switchboard
 agent-teams-ai
+agent-terminal
 agent-toolkit
 agentbox
 agentbrainsystem
@@ -165,6 +169,7 @@ agentshot
 agentworks
 aggregate-mail
 aghub
+agisovirtualterminal
 aglaia
 agregore
 agro
@@ -627,6 +632,7 @@ astrsk
 astudio
 asunder
 asura
+asusdisplay
 asyar
 atacut-free-video-editor
 atari800
@@ -796,6 +802,7 @@ bar-lobby
 bar-none-ultrawide-fixer
 baram
 baras
+barda
 barklarm
 barkos
 barnacal
@@ -812,6 +819,7 @@ basilisk
 basilisk2
 basiliskii
 bastyon
+basyx-studio
 bat
 bat-desktop
 batch-explorer
@@ -857,6 +865,7 @@ bearings
 bearly
 bearpaw
 beat-data-generator
+beatboss
 beatbyte
 beatconnect-client
 beatmap-backup
@@ -892,6 +901,7 @@ better-agent-terminal
 better-code
 better-iptv
 better-key-overlay
+better-matrix
 better-osu-skills
 betterbird
 bettercast
@@ -919,6 +929,7 @@ bible-song-pro-studio
 biblemultithelife
 biblemultithesonofman
 bibletime
+biblia-sagrada
 biblioteca-traducciones
 bidirectional
 bidsheet
@@ -949,6 +960,7 @@ bin
 binclock
 bindcontrol
 bindsight
+bine
 binfinder
 bing-wallpaper-lib
 bingada
@@ -980,6 +992,7 @@ bk
 bk-study-desk
 black-chocobo
 blacknut
+bladevault
 blanc
 blank
 blankclean
@@ -1009,6 +1022,7 @@ blobdrop
 block
 block-dx
 blockbench
+blockheads
 blocksbeyondthestars
 blockstream-green
 blog2epub
@@ -1019,6 +1033,7 @@ bloodborne-android-rebuild-tool
 bloomee
 bloomrpc
 bloret-launcher
+bloume-studio
 blowfish
 blue
 blue-baton
@@ -1178,6 +1193,7 @@ bytebox
 bytepad
 bytespeichertrayicon
 bytetable
+bytune
 c-dogs-sdl
 c-evo
 c-ssh
@@ -1287,6 +1303,7 @@ cartucho
 carvera-controller
 casazima-cli
 cascada
+cascade
 cashdera
 cashonize
 cask
@@ -1429,6 +1446,7 @@ chemthistry
 cherry-studio
 cherrytree
 chess-auto-prep
+chess-desktop
 chess-in-qt
 chess-tui
 chessmd
@@ -1641,6 +1659,7 @@ cloudini
 cloudmus
 cloudterm
 cloudvoyager
+clove
 clownmaped
 clownmdemu
 clutch
@@ -1725,9 +1744,11 @@ cogpit
 coiman-ide
 coinmenu
 coinstac
+cojudge
 colamd
 coldmill
 coldplate
+colima-desk
 colima-ui
 collaboraoffice
 collapseloader
@@ -1932,6 +1953,7 @@ crescent
 cresoedit
 crew44
 crewcode
+crews
 crg-data-tool
 cric
 criprox
@@ -1993,6 +2015,7 @@ cuberite
 cubeshelf-launcher
 cubic-heroes
 cubiclauncher
+cubicle
 cubicle-crew
 cubyz
 cue
@@ -2034,6 +2057,7 @@ cxshell
 cy-kaf-client
 cyberdog
 cyberether
+cyberslots
 cyberworld-endless
 cycletron
 cycloidgen
@@ -2145,6 +2169,7 @@ debriddownloader
 debrify
 deckboard
 deckcraft
+deckd
 deckle
 deckwerk
 decky-sunshine-res-helper
@@ -2238,6 +2263,7 @@ devhub
 deviload
 devilutionx
 devinstaller
+devixar
 devnexus
 devo
 devo-cli
@@ -2298,6 +2324,7 @@ dioptas
 dipper
 director-desk
 directorprompt
+diri
 disass
 disc-xplorer
 disccompressor-pro
@@ -2782,6 +2809,7 @@ espanso
 espanso-gui
 esphome-desktop
 espi
+estisketch
 etch341
 etcher
 eternal-lands
@@ -2905,6 +2933,7 @@ fastctx
 fastdownloader
 fastemu
 fastfetch
+fastfusion-recomp
 fastmemo-app
 fastpack
 fastssh
@@ -2988,6 +3017,7 @@ ficus
 fiddler-everywhere
 fidget
 fidias-database-migration-app
+field-notes
 fieldcraft
 fifo
 figcraft
@@ -3198,6 +3228,7 @@ forkgram
 formal-ai
 format-lab
 formatusb
+formdam
 formicand
 formportal
 forsion
@@ -3249,6 +3280,7 @@ freedom-guard
 freedom-loader
 freedpi
 freedv-gui
+freefall
 freefilesync
 freehand
 freelasercut
@@ -3298,6 +3330,7 @@ frontend
 frontimer
 frostbyte
 froststrap
+frozen-bubble
 frpc
 fs-uae
 fsm
@@ -3372,6 +3405,7 @@ garlic-gui
 garudust-agent
 gather-linux
 gaucho
+gauzzadocs
 gazboard
 gba-emulator
 gba-studio
@@ -3466,6 +3500,7 @@ ghosxy
 ghrel
 giada
 gianoreader
+giantsrecomp
 gibs
 gickup
 gifbar
@@ -3489,6 +3524,7 @@ git-credential-oauth
 git-good
 git-light
 git-side
+git-updater
 gitanimals-on-desk
 gitbackup
 gitbench
@@ -3507,6 +3543,7 @@ githoard
 github-desktop-plus
 github-mobile-maxxing
 github-stars-manager
+githuttbr
 gitify
 gitjournal
 gitkraft
@@ -3660,6 +3697,7 @@ gpu-screen-recorder
 gpu-t
 gpui-memory-game
 gpupad
+gputube
 gqrx
 gquick
 grabscr
@@ -3861,6 +3899,7 @@ helixnotes
 helixsr
 helixsr-decky
 hello-halo
+hello-mark
 hellocontest
 helm
 henkan
@@ -3987,6 +4026,7 @@ htop
 httpie-desktop
 httptoolkit
 httui
+hubbub
 hugin
 hugor
 huma
@@ -4043,6 +4083,7 @@ ia-interact
 iac-code
 iagoncloudapp
 ibc-shell
+ibestoffice
 ibis
 ibis-office
 ibox
@@ -4051,6 +4092,7 @@ icalingua++
 icecat
 icestudio
 ico-pc
+icode-dive
 icode-workbench
 icq
 icy-tools
@@ -4751,6 +4793,7 @@ laralinux
 lararadio
 laravel-kit
 lasrecomp
+lasso
 lastglance
 laststats
 lastwave
@@ -4809,6 +4852,7 @@ ledger
 ledger-live-desktop
 ledgera
 lee-label
+leeef-reader
 leepanel
 legacy-scrobbler
 legacylauncher
@@ -4852,6 +4896,7 @@ lexiglance
 lexopen
 lf
 lf-botonera-de-efectos
+lf2-port
 lgl-papercutter
 liang-desktop-pet
 libassist
@@ -5020,6 +5065,7 @@ locademy
 local-ai-route
 local-browser
 local-lake-notes
+local-mcp
 local-media-server
 local-notebook-lm-app
 local-operator-ui
@@ -5066,6 +5112,7 @@ logsquirl
 loka
 loki
 lokus
+lolping
 lookatstudy
 loom
 loongport
@@ -5187,6 +5234,7 @@ lyra-music
 lyric-display-app
 lyricade
 lyricistant
+lz-multicam-planner
 m
 m3u8quicker
 m5uploader
@@ -5222,6 +5270,7 @@ magnolie-organizer
 magpie
 mah
 mahjong-utils-app
+mahodown
 maia
 maicord
 mail
@@ -5239,6 +5288,7 @@ makagiga
 make-my-figure
 maker-studio
 makhber
+makoclient
 makokaragenerator-app
 makoureactor
 makroplus
@@ -5604,6 +5654,7 @@ mira-backup
 mirada
 mirage
 miraihub
+mirall
 mirlo
 mirroid
 mirror
@@ -5625,6 +5676,7 @@ mixdog
 mixi
 mixmusic
 mixxx
+miyako
 miyo
 miyolist-public
 miyou.tv
@@ -5750,8 +5802,10 @@ morseskimmer
 mortar
 mosaic
 mosaic-companion
+mosaic-it
 most
 mostik
+mote
 mothball
 mothref
 motivy-studio
@@ -5989,6 +6043,7 @@ neocord
 neodisk
 neodlp
 neogeo-launcher
+neogeo-rom-extractor
 neohtop
 neomacs
 neomind
@@ -6028,7 +6083,9 @@ netcopilot
 netdia
 neteasemusicdownloader
 netflix-linux
+netflix-tv-linux
 nethack-3d
+nethack-tiles-client
 netkeeper
 netmask
 netodia
@@ -6051,6 +6108,7 @@ newpipe
 newsflash
 newton-adventure
 nexen
+nexhub
 nexira
 nexis
 nexo
@@ -6080,13 +6138,18 @@ ngterm
 ngxsmk-wallet
 nheko
 nhl-21-ps4-port
+nhlhitzpro-recomp
 nicebucket
 nicedb
 niceness
 nicevault
 nicotind
 nida-adhan-app
+nidooffice
+nidoran
 niffler
+nightcap
+nightcap-mac
 nightdrop
 nightfall
 nightfire-recomp
@@ -6101,11 +6164,14 @@ nimbo
 nimbus
 nimbus-weather
 nine
+ninebrains
 ninfer-studio
 nintendo-music-rpc
 nirs4all-studio
+nirvana-desktop
 nitch
 nitro
+nitroai
 nitrogen
 nitrokey
 nitrosense
@@ -6126,6 +6192,7 @@ noactually
 noah-for-tinkerers
 noble-archimedes
 nobuf
+nochebeat
 nocsif-firmware
 noctis
 noctodeus
@@ -6137,6 +6204,7 @@ nodecloak
 nodeflow
 nodes
 nodeterm
+nodh
 nodl
 nodus
 noema-atlas
@@ -6145,6 +6213,7 @@ noi
 noise-canvas
 nomacs
 nomadys-pdf
+nomi
 nomi-ai
 nomifun-desktop
 nomm
@@ -6199,6 +6268,8 @@ noutube
 nova
 nova-browser
 nova-prism
+novacode-studio
+novai
 novapersonalagent
 novel
 novel-studio
@@ -6212,8 +6283,10 @@ noxed
 npmax
 nrf-connect
 ns2bench
+nsd3recomp
 nsgo-game-editor
 nsgo-pet
+nsmbu-recomp
 nsz
 ntfydesktop
 ntilde
@@ -6230,13 +6303,16 @@ nugget-doom
 nui-sftp
 nukera
 null-e
+null-jsfx
 nullchat
 nullvpn
 numara
 numdeck
+numeric-methods
 numo9
 nunchuk
 nuphus
+nurb
 nutmeg
 nutstaller
 nuvio
@@ -6248,8 +6324,10 @@ nvim-nightly
 nvim-unity
 nvtop
 nw-wrld
+nwc-lab
 nx-optimizer
 nx-software-center
+nx2android
 nxengine-evo
 nxformat
 nxshell
@@ -6283,6 +6361,7 @@ obsidian-cli
 obsidianirc
 obsy-launcher
 ocarina-atlas
+ocarina-journal
 ocat
 ocenaudio
 ochre
@@ -6293,6 +6372,7 @@ octa
 octave
 octet-draw
 octi-desktop
+octo
 octo-agent
 octodo
 octopal
@@ -6304,11 +6384,13 @@ odamex
 odicto
 odin-sphere-leifthrasir-pc
 odinote
+odk
 odoo-manager
 odysseus-desktop
 odytty
 offblast
 offdesk
+offerrouter
 offline-translator
 offlinesearchengine
 ofintech-dask
@@ -6347,6 +6429,7 @@ olive-legacy
 oliviacode
 ollama
 ollie
+olympus-coder
 omacal
 omafil
 omapdf
@@ -6375,6 +6458,7 @@ omnidesk
 omnidict
 omniget
 omnihive
+omnimail
 omnimath-pro
 omnio
 omnipacker
@@ -6386,6 +6470,7 @@ omnirift
 omniroute
 omnirush-gui
 omnispeak
+omnixa
 omnyssh
 omp
 omp-app
@@ -6396,6 +6481,7 @@ omp-ui
 omperator
 omt-community-tools
 onair
+onair-sdr
 one-click-coding-agent
 one-click-research-agent
 one-gpt
@@ -6442,14 +6528,18 @@ open-cowork
 open-diff
 open-doctrines
 open-dronelog
+open-frame-studio
 open-generative-ai
 open-geotechniek-studio
 open-git-control
+open-hf-2800
 open-historia
+open-lords2
 open-markdown-lane
 open-markup-editor
 open-media-converter
 open-merchant
+open-model-viewer
 open-nectar
 open-note
 open-office-studio
@@ -6463,8 +6553,12 @@ open-quest-hub
 open-recruiter
 open-revelare
 open-science
+open-secret-manager
 open-slap
+open-source-store
 open-sstv
+open-stomp-manager
+open-suite
 open-switch
 open-thymos
 open-toon
@@ -6472,6 +6566,8 @@ open-typer
 open-typora
 open-video-downloader
 open-webui
+open-work-work
+open2c23t-oscilloscope
 open3dcalc
 openabyss
 openade
@@ -6504,6 +6600,7 @@ opencami
 opencard
 openchamber
 openchatcut
+openchord
 opencircle
 openclaw
 openclaw-ai
@@ -6569,6 +6666,7 @@ opengrok
 openhanako
 openhands
 openharness
+openhud
 openhuman
 openhv
 openidea
@@ -6576,6 +6674,7 @@ openjarvis
 openjazz
 openkara
 openkey
+openkrush
 openlamt
 openlara
 openlens
@@ -6589,8 +6688,10 @@ openmango
 openmap-studio
 openmarkdown
 openmarker
+openmathpix
 openmausbot
 openmcm2
+openmind-harness
 openmohaa
 openmouse-bridge
 openmsx
@@ -6616,6 +6717,7 @@ openplancia
 openplanter
 openplayer
 openplot-ai
+openpr06
 openprogram
 openq4
 openquota
@@ -6624,6 +6726,7 @@ openra-dune
 openra-red-alert
 openra-tiberian-dawn
 openrage
+openramble
 openramodsdk
 openrb-338
 openrct2
@@ -6640,9 +6743,11 @@ openscad
 openscan
 openscenariodrive
 openscissors
+openscl4
 openscp
 openscreen
 openscreenplus
+opensees-studio
 opensgolf
 opensharkx11
 openship
@@ -6650,6 +6755,7 @@ openshores-launcher
 openshorts
 openshot
 openshots
+opensky
 openslides
 opensnap
 opensnitch
@@ -6665,10 +6771,12 @@ openswe1r
 opensynapse
 opentable
 opentainer
+opentakeoff
 opentang
 openterface-qt
 openterminal
 opentesarena
+opentick
 opentimetracker
 opentodolist
 opentoonz
@@ -6691,6 +6799,7 @@ openwhispr
 openwren
 openxjv
 openxray
+openxtalk-beyond
 opera
 opera-beta
 opera-dev
@@ -6717,6 +6826,8 @@ oras
 orbis-reframe
 orbiscreen
 orbit
+orbital-x
+orbitals-ps5-port
 orbitalspcrecomp
 orbitdeck
 orbitps2-manager
@@ -6738,9 +6849,11 @@ orden
 order1886-pc
 ordewell
 orfeo
+org-mode-zero
 org2
 orgamnesia
 ori-studio
+origamirecomp
 origread
 orionlauncher
 orisonspace
@@ -6775,12 +6888,14 @@ osu-radio
 osu-tracker
 osuautodeafen
 osw
+otake
 otaku
 otelview
 otherm-recomp
 otis
 otklik
 otoclaw
+otools
 otpal
 ots
 ots-creator
@@ -6788,6 +6903,7 @@ otterly
 otto
 ottomatic
 ottplay-foss
+ounce2nx
 ourcode
 ournotes
 ouroboros
@@ -6796,15 +6912,18 @@ out-loud
 outl
 outline-client
 outline-manager
+outlo
 outlook-for-linux
 outpost-kaloki-x-recompiled
 overbind
+overedv
 overlayed
 overleaf-app
 overseer
 oversteer
 overtchat
 overte
+overtimenhl19
 ovideo
 ow-bridge
 ow-mod-man
@@ -6815,9 +6934,13 @@ owncord
 ownfolio
 ownserver-client-gui
 owte
+oxbow
 oxen-gui-wallet
+oxen-harness
 oxicord
 oxide-dock
+oxidegroundcontrol
+oxidemerge
 oxideterm
 oxidom
 oxigram
@@ -6871,6 +6994,7 @@ panconvert
 panda-reader
 pandacode
 pandagamingdesktop
+pandatv
 pandia
 pandoc
 pandoc-gui-mk2
