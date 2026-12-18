@@ -10454,6 +10454,11 @@ waifudownloaderqt dload=7965176 install=- appimage=yes ai_file=waifudownloaderqt
 wajha dload=82561528 install=- appimage=yes ai_file=wajha ai_bytes=82561528 fuse2=no kind=AppImage
 wake dload=82033144 install=- appimage=yes ai_file=wake ai_bytes=82033144 fuse2=no kind=AppImage
 walc dload=107838322 install=- appimage=yes ai_file=walc.real ai_bytes=107838322 fuse2=yes kind=AppImage
+waliapi dload=112978424 install=- appimage=yes ai_file=waliapi ai_bytes=112978424 fuse2=no kind=AppImage
+walk dload=13499744 install=13508701 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+walker dload=2772997 install=7208340 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+wallettech dload=81911091 install=- appimage=yes ai_file=wallettech.real ai_bytes=81911091 fuse2=yes kind=AppImage
+wallpaperem dload=95332856 install=- appimage=yes ai_file=wallpaperem ai_bytes=95332856 fuse2=no kind=AppImage
 wallrus dload=1926716 install=5925956 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 walph dload=299952005 install=- appimage=yes ai_file=walph.real ai_bytes=299952005 fuse2=yes kind=AppImage
 wanlaicode dload=159345865 install=- appimage=yes ai_file=wanlaicode.real ai_bytes=159345865 fuse2=yes kind=AppImage
