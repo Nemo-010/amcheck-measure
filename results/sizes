@@ -7992,6 +7992,7 @@ reader dload=89872888 install=- appimage=yes ai_file=reader ai_bytes=89872888 fu
 readest dload=212385975 install=- appimage=yes ai_file=readest ai_bytes=212385975 fuse2=no kind=AppImage
 readest-unlocked dload=215263980 install=- appimage=yes ai_file=readest-unlocked ai_bytes=215263980 fuse2=no kind=AppImage
 readm3 dload=126454468 install=- appimage=yes ai_file=readm3.real ai_bytes=126454468 fuse2=yes kind=AppImage
+readmd dload=170682872 install=- appimage=yes ai_file=readmd ai_bytes=170682872 fuse2=no kind=AppImage
 readme-templates dload=85223928 install=- appimage=yes ai_file=readme-templates ai_bytes=85223928 fuse2=no kind=AppImage
 reado dload=96508408 install=- appimage=yes ai_file=reado ai_bytes=96508408 fuse2=no kind=AppImage
 ready2rip dload=105675256 install=- appimage=yes ai_file=ready2rip ai_bytes=105675256 fuse2=no kind=AppImage
@@ -8972,7 +8973,856 @@ soundvisualizer dload=160628642 install=- appimage=yes ai_file=soundvisualizer.r
 source2viewer-d2pfx dload=81218040 install=- appimage=yes ai_file=source2viewer-d2pfx ai_bytes=81218040 fuse2=no kind=AppImage
 sourcefour dload=15542776 install=- appimage=yes ai_file=sourcefour ai_bytes=15542776 fuse2=no kind=AppImage
 sourcegit dload=24582648 install=- appimage=yes ai_file=sourcegit ai_bytes=24582648 fuse2=no kind=AppImage
+sourcerer dload=130204529 install=- appimage=yes ai_file=sourcerer.real ai_bytes=130204529 fuse2=yes kind=AppImage
+sourcetrail dload=138383048 install=- appimage=yes ai_file=sourcetrail.real ai_bytes=138383048 fuse2=yes kind=AppImage
+sous-chef dload=271092634 install=- appimage=yes ai_file=sous-chef.real ai_bytes=271092634 fuse2=yes kind=AppImage
+sozi dload=115148303 install=- appimage=yes ai_file=sozi.real ai_bytes=115148303 fuse2=yes kind=AppImage
+space-data-network dload=267030357 install=- appimage=yes ai_file=space-data-network.real ai_bytes=267030357 fuse2=yes kind=AppImage
+spaceanimalsrecomp dload=155638264 install=- appimage=yes ai_file=spaceanimalsrecomp ai_bytes=155638264 fuse2=no kind=AppImage
+spacebar dload=90866880 install=- appimage=yes ai_file=spacebar.real ai_bytes=90866880 fuse2=yes kind=AppImage
+spacebar-debug dload=150033600 install=- appimage=yes ai_file=spacebar-debug.real ai_bytes=150033600 fuse2=yes kind=AppImage
+spacecadet dload=61803000 install=- appimage=yes ai_file=spacecadet ai_bytes=61803000 fuse2=no kind=AppImage
+spacecake dload=177506808 install=- appimage=yes ai_file=spacecake ai_bytes=177506808 fuse2=no kind=AppImage
+spacewars dload=49676264 install=- appimage=yes ai_file=spacewars.real ai_bytes=49676264 fuse2=yes kind=AppImage
+spaghettikart dload=29322685 install=- appimage=yes ai_file=spaghettikart ai_bytes=29322685 fuse2=no kind=AppImage
+spambuster dload=276453055 install=- appimage=yes ai_file=spambuster.real ai_bytes=276453055 fuse2=yes kind=AppImage
+spark-wallet dload=78799669 install=- appimage=yes ai_file=spark-wallet.real ai_bytes=78799669 fuse2=yes kind=AppImage
+sparkymk2 dload=83225080 install=- appimage=yes ai_file=sparkymk2 ai_bytes=83225080 fuse2=no kind=AppImage
+sparrowhawk dload=174356869 install=- appimage=yes ai_file=sparrowhawk.real ai_bytes=174356869 fuse2=yes kind=AppImage
+speakoflow dload=144992760 install=- appimage=yes ai_file=speakoflow ai_bytes=144992760 fuse2=no kind=AppImage
+speakslow dload=1315353727 install=- appimage=yes ai_file=speakslow.real ai_bytes=1315353727 fuse2=yes kind=AppImage
+speaktype dload=88975864 install=- appimage=yes ai_file=speaktype ai_bytes=88975864 fuse2=no kind=AppImage
+speaky-miniplayer dload=79468399 install=- appimage=yes ai_file=speaky-miniplayer.real ai_bytes=79468399 fuse2=yes kind=AppImage
+spec2doc dload=88517112 install=- appimage=yes ai_file=spec2doc ai_bytes=88517112 fuse2=no kind=AppImage
+speclink dload=100547064 install=- appimage=yes ai_file=speclink ai_bytes=100547064 fuse2=no kind=AppImage
+specter-ai dload=181257980 install=- appimage=yes ai_file=specter-ai.real ai_bytes=181257980 fuse2=yes kind=AppImage
+spectra dload=54135288 install=- appimage=yes ai_file=spectra ai_bytes=54135288 fuse2=no kind=AppImage
+spectra-pdf dload=753113592 install=- appimage=yes ai_file=spectra-pdf ai_bytes=753113592 fuse2=no kind=AppImage
+spectral-film-lut dload=278387192 install=- appimage=yes ai_file=spectral-film-lut ai_bytes=278387192 fuse2=no kind=AppImage
+specwithcode dload=197123853 install=- appimage=yes ai_file=specwithcode ai_bytes=197123853 fuse2=no kind=AppImage
+speech-studio dload=91400696 install=- appimage=yes ai_file=speech-studio ai_bytes=91400696 fuse2=no kind=AppImage
+speechfony dload=105503224 install=- appimage=yes ai_file=speechfony ai_bytes=105503224 fuse2=no kind=AppImage
+speed-dreams dload=247866560 install=- appimage=yes ai_file=speed-dreams.real ai_bytes=247866560 fuse2=yes kind=AppImage
+speedcrunch dload=30564761 install=- appimage=yes ai_file=speedcrunch ai_bytes=30564761 fuse2=no kind=AppImage
+speedforce dload=513956344 install=- appimage=yes ai_file=speedforce ai_bytes=513956344 fuse2=no kind=AppImage
+speedgtk dload=59476472 install=- appimage=yes ai_file=speedgtk ai_bytes=59476472 fuse2=no kind=AppImage
+speedofsound dload=210504184 install=- appimage=yes ai_file=speedofsound ai_bytes=210504184 fuse2=no kind=AppImage
+speedyloader dload=156356573 install=- appimage=yes ai_file=speedyloader.real ai_bytes=156356573 fuse2=yes kind=AppImage
+speek dload=152241344 install=- appimage=yes ai_file=speek.real ai_bytes=152241344 fuse2=yes kind=AppImage
+spek dload=56019257 install=- appimage=yes ai_file=spek ai_bytes=56019257 fuse2=no kind=AppImage
+spelaiondb dload=224782840 install=- appimage=yes ai_file=spelaiondb ai_bytes=224782840 fuse2=no kind=AppImage
+spelunkyclassichd dload=17340920 install=- appimage=yes ai_file=spelunkyclassichd ai_bytes=17340920 fuse2=no kind=AppImage
+spent dload=186281 install=195228 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+spherse dload=126749513 install=- appimage=yes ai_file=spherse.real ai_bytes=126749513 fuse2=yes kind=AppImage
+sphia dload=26162368 install=- appimage=yes ai_file=sphia.real ai_bytes=26162368 fuse2=yes kind=AppImage
+spicetify-mirage dload=126995191 install=- appimage=yes ai_file=spicetify-mirage.real ai_bytes=126995191 fuse2=yes kind=AppImage
+spicy-launcher dload=81704128 install=- appimage=yes ai_file=spicy-launcher.real ai_bytes=81704128 fuse2=yes kind=AppImage
+spin-fv-1-emulator dload=43612664 install=- appimage=yes ai_file=spin-fv-1-emulator ai_bytes=43612664 fuse2=no kind=AppImage
+spindle dload=150125048 install=- appimage=yes ai_file=spindle ai_bytes=150125048 fuse2=no kind=AppImage
+spinny-the-runner dload=93168832 install=- appimage=yes ai_file=spinny-the-runner.real ai_bytes=93168832 fuse2=yes kind=AppImage
+spiresofazeroth dload=86202872 install=- appimage=yes ai_file=spiresofazeroth ai_bytes=86202872 fuse2=no kind=AppImage
+spirited-drive dload=8829432 install=- appimage=yes ai_file=spirited-drive ai_bytes=8829432 fuse2=no kind=AppImage
+spiritstream dload=99785208 install=- appimage=yes ai_file=spiritstream ai_bytes=99785208 fuse2=no kind=AppImage
+spivak dload=33085112 install=- appimage=yes ai_file=spivak.real ai_bytes=33085112 fuse2=yes kind=AppImage
+splashy dload=88021496 install=- appimage=yes ai_file=splashy ai_bytes=88021496 fuse2=no kind=AppImage
+splatcraft dload=163832527 install=- appimage=yes ai_file=splatcraft.real ai_bytes=163832527 fuse2=yes kind=AppImage
+splatpc-splatoon dload=13085176 install=- appimage=yes ai_file=splatpc-splatoon ai_bytes=13085176 fuse2=no kind=AppImage
+splayer dload=158304142 install=- appimage=yes ai_file=splayer.real ai_bytes=158304142 fuse2=yes kind=AppImage
+splayer-next dload=109633719 install=- appimage=yes ai_file=splayer-next.real ai_bytes=109633719 fuse2=yes kind=AppImage
+splitcord-turkey dload=183033969 install=- appimage=yes ai_file=splitcord-turkey.real ai_bytes=183033969 fuse2=yes kind=AppImage
+splitlane dload=33503736 install=- appimage=yes ai_file=splitlane ai_bytes=33503736 fuse2=no kind=AppImage
+splitshot dload=334864998 install=- appimage=yes ai_file=splitshot.real ai_bytes=334864998 fuse2=yes kind=AppImage
+splitwave dload=112495096 install=- appimage=yes ai_file=splitwave ai_bytes=112495096 fuse2=no kind=AppImage
+splosionmanrecomp dload=57661944 install=- appimage=yes ai_file=splosionmanrecomp ai_bytes=57661944 fuse2=no kind=AppImage
+spm dload=546744 install=- appimage=yes ai_file=spm.real ai_bytes=546744 fuse2=yes kind=AppImage
+sponge-hash-aes256 dload=3004920 install=- appimage=yes ai_file=sponge-hash-aes256 ai_bytes=3004920 fuse2=no kind=AppImage
+spoon-save-editor dload=36472000 install=- appimage=yes ai_file=spoon-save-editor.real ai_bytes=36472000 fuse2=yes kind=AppImage
+spopi dload=160782840 install=- appimage=yes ai_file=spopi ai_bytes=160782840 fuse2=no kind=AppImage
+spotatui dload=91044344 install=- appimage=yes ai_file=spotatui ai_bytes=91044344 fuse2=no kind=AppImage
+spotifast dload=24009208 install=- appimage=yes ai_file=spotifast ai_bytes=24009208 fuse2=no kind=AppImage
+spotifetch dload=1995600 install=6307732 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+spotifry dload=95455736 install=- appimage=yes ai_file=spotifry ai_bytes=95455736 fuse2=no kind=AppImage
+spotify dload=138565356 install=- appimage=yes ai_file=spotify ai_bytes=138565356 fuse2=no kind=AppImage
+spotify-candidate dload=150714405 install=- appimage=yes ai_file=spotify-candidate ai_bytes=150714405 fuse2=no kind=AppImage
+spotify-dl dload=12508632 install=12526862 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+spotify-edge dload=150714405 install=- appimage=yes ai_file=spotify-edge ai_bytes=150714405 fuse2=no kind=AppImage
+spotify-player dload=48100399 install=211660999 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+spotify-qt dload=33409528 install=- appimage=yes ai_file=spotify-qt ai_bytes=33409528 fuse2=no kind=AppImage
+spotify-tui dload=3639800 install=9572850 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+spotify-tv-linux dload=115743224 install=- appimage=yes ai_file=spotify-tv-linux ai_bytes=115743224 fuse2=no kind=AppImage
+spotless dload=193014264 install=- appimage=yes ai_file=spotless ai_bytes=193014264 fuse2=no kind=AppImage
+spotless-publik dload=193100280 install=- appimage=yes ai_file=spotless-publik ai_bytes=193100280 fuse2=no kind=AppImage
+spotube dload=140426056 install=- appimage=yes ai_file=spotube ai_bytes=140426056 fuse2=no kind=AppImage
+spr-recomp dload=218765816 install=- appimage=yes ai_file=spr-recomp ai_bytes=218765816 fuse2=no kind=AppImage
+sprite-maker dload=152869368 install=- appimage=yes ai_file=sprite-maker ai_bytes=152869368 fuse2=no kind=AppImage
+sprite-sheet-helper dload=85326328 install=- appimage=yes ai_file=sprite-sheet-helper ai_bytes=85326328 fuse2=no kind=AppImage
+spritemate4electron dload=139903103 install=377288994 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
+sprocket dload=153311736 install=- appimage=yes ai_file=sprocket ai_bytes=153311736 fuse2=no kind=AppImage
+sptlrx dload=3783519 install=9209925 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+spu-iso-tool dload=29723128 install=- appimage=yes ai_file=spu-iso-tool ai_bytes=29723128 fuse2=no kind=AppImage
+spyde dload=160394408 install=- appimage=yes ai_file=spyde.real ai_bytes=160394408 fuse2=yes kind=AppImage
+spyglass dload=115430592 install=- appimage=yes ai_file=spyglass.real ai_bytes=115430592 fuse2=yes kind=AppImage
+sqlitebrowser dload=36705472 install=- appimage=yes ai_file=sqlitebrowser.real ai_bytes=36705472 fuse2=yes kind=AppImage
+sqljoiner dload=129380385 install=- appimage=yes ai_file=sqljoiner.real ai_bytes=129380385 fuse2=yes kind=AppImage
+sqlkit dload=108743160 install=- appimage=yes ai_file=sqlkit ai_bytes=108743160 fuse2=no kind=AppImage
+sqlshelf dload=87512256 install=- appimage=yes ai_file=sqlshelf.real ai_bytes=87512256 fuse2=yes kind=AppImage
+sqrc dload=58057920 install=- appimage=yes ai_file=sqrc.real ai_bytes=58057920 fuse2=yes kind=AppImage
+sqt dload=40421880 install=- appimage=yes ai_file=sqt ai_bytes=40421880 fuse2=no kind=AppImage
+squad dload=334060024 install=- appimage=yes ai_file=squad ai_bytes=334060024 fuse2=no kind=AppImage
+squadcenter dload=134700614 install=- appimage=yes ai_file=squadcenter.real ai_bytes=134700614 fuse2=yes kind=AppImage
+squadron dload=104962552 install=- appimage=yes ai_file=squadron ai_bytes=104962552 fuse2=no kind=AppImage
+squirrel-disk dload=7252472 install=- appimage=yes ai_file=squirrel-disk ai_bytes=7252472 fuse2=no kind=AppImage
+srb2 dload=193467363 install=- appimage=yes ai_file=srb2 ai_bytes=193467363 fuse2=no kind=AppImage
+srb2k dload=14214336 install=- appimage=yes ai_file=srb2k.real ai_bytes=14214336 fuse2=yes kind=AppImage
+srb2kart dload=222751602 install=- appimage=yes ai_file=srb2kart ai_bytes=222751602 fuse2=no kind=AppImage
+srelens dload=98175480 install=- appimage=yes ai_file=srelens ai_bytes=98175480 fuse2=no kind=AppImage
+srs-sysinfo dload=59718136 install=- appimage=yes ai_file=srs-sysinfo ai_bytes=59718136 fuse2=no kind=AppImage
+srt-router dload=86055416 install=- appimage=yes ai_file=srt-router ai_bytes=86055416 fuse2=no kind=AppImage
+srt-subtitle-translator-validator dload=127293944 install=- appimage=yes ai_file=srt-subtitle-translator-validator ai_bytes=127293944 fuse2=no kind=AppImage
+srt4u-subtitle-processor dload=155294200 install=- appimage=yes ai_file=srt4u-subtitle-processor ai_bytes=155294200 fuse2=no kind=AppImage
+ss14editor dload=142058045 install=- appimage=yes ai_file=ss14editor.real ai_bytes=142058045 fuse2=yes kind=AppImage
+ssb-runner dload=18180600 install=- appimage=yes ai_file=ssb-runner ai_bytes=18180600 fuse2=no kind=AppImage
+ssf2t-hd-remix-recompiled dload=31279424 install=- appimage=yes ai_file=ssf2t-hd-remix-recompiled ai_bytes=31279424 fuse2=no kind=AppImage
+ssh-at dload=80394744 install=- appimage=yes ai_file=ssh-at ai_bytes=80394744 fuse2=no kind=AppImage
+ssh-key-manager dload=88603128 install=- appimage=yes ai_file=ssh-key-manager ai_bytes=88603128 fuse2=no kind=AppImage
+ssh-mitm dload=57768440 install=- appimage=yes ai_file=ssh-mitm ai_bytes=57768440 fuse2=no kind=AppImage
+sshairy dload=25623032 install=- appimage=yes ai_file=sshairy ai_bytes=25623032 fuse2=no kind=AppImage
+sshclient dload=143670364 install=- appimage=yes ai_file=sshclient.real ai_bytes=143670364 fuse2=yes kind=AppImage
+sshfire dload=84625912 install=- appimage=yes ai_file=sshfire ai_bytes=84625912 fuse2=no kind=AppImage
+sshpilot dload=122083832 install=- appimage=yes ai_file=sshpilot ai_bytes=122083832 fuse2=no kind=AppImage
+sshspan dload=102484472 install=- appimage=yes ai_file=sshspan ai_bytes=102484472 fuse2=no kind=AppImage
+sslax-nms dload=114964984 install=- appimage=yes ai_file=sslax-nms ai_bytes=114964984 fuse2=no kind=AppImage
+ssplot dload=34204152 install=- appimage=yes ai_file=ssplot ai_bytes=34204152 fuse2=no kind=AppImage
+sstvae dload=81029624 install=- appimage=yes ai_file=sstvae ai_bytes=81029624 fuse2=no kind=AppImage
+st dload=7839477 install=- appimage=yes ai_file=st ai_bytes=7839477 fuse2=no kind=AppImage
+st+ dload=1593316 install=- appimage=yes ai_file=st+ ai_bytes=1593316 fuse2=no kind=AppImage
+staaash dload=118941879 install=- appimage=yes ai_file=staaash ai_bytes=118941879 fuse2=no kind=AppImage
+stabilitymatrix dload=113791663 install=- appimage=yes ai_file=stabilitymatrix ai_bytes=114686456 fuse2=no kind=AppImage
+stable-channels dload=22493688 install=- appimage=yes ai_file=stable-channels ai_bytes=22493688 fuse2=no kind=AppImage
+stacer dload=38080824 install=- appimage=yes ai_file=stacer ai_bytes=38080824 fuse2=no kind=AppImage
+stack dload=97703104 install=- appimage=yes ai_file=stack.real ai_bytes=97703104 fuse2=yes kind=AppImage
+stack-wallet dload=109013496 install=- appimage=yes ai_file=stack-wallet ai_bytes=109013496 fuse2=no kind=AppImage
+stackandconquer dload=29862392 install=- appimage=yes ai_file=stackandconquer ai_bytes=29862392 fuse2=no kind=AppImage
+stackferry dload=118191718 install=- appimage=yes ai_file=stackferry.real ai_bytes=118191718 fuse2=yes kind=AppImage
+stackpilot dload=92793336 install=- appimage=yes ai_file=stackpilot ai_bytes=92793336 fuse2=no kind=AppImage
+stackvo dload=94120440 install=- appimage=yes ai_file=stackvo ai_bytes=94120440 fuse2=no kind=AppImage
+stadesk dload=86530552 install=- appimage=yes ai_file=stadesk ai_bytes=86530552 fuse2=no kind=AppImage
+stadion dload=11332088 install=- appimage=yes ai_file=stadion ai_bytes=11332088 fuse2=no kind=AppImage
+stagekit dload=45099512 install=- appimage=yes ai_file=stagekit ai_bytes=45099512 fuse2=no kind=AppImage
+stalker-commander dload=120052216 install=- appimage=yes ai_file=stalker-commander ai_bytes=120052216 fuse2=no kind=AppImage
+stalker-gamma-commander dload=111822669 install=111854416 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+standard-notes dload=167162293 install=- appimage=yes ai_file=standard-notes.real ai_bytes=167162293 fuse2=yes kind=AppImage
+standard-of-iron dload=198158840 install=- appimage=yes ai_file=standard-of-iron ai_bytes=198158840 fuse2=no kind=AppImage
+standbye dload=149148621 install=- appimage=yes ai_file=standbye.real ai_bytes=149148621 fuse2=yes kind=AppImage
+star-m3u8 dload=167868797 install=- appimage=yes ai_file=star-m3u8.real ai_bytes=167868797 fuse2=yes kind=AppImage
+staragent dload=119437816 install=- appimage=yes ai_file=staragent ai_bytes=119437816 fuse2=no kind=AppImage
+starbase dload=117090759 install=- appimage=yes ai_file=starbase.real ai_bytes=117090759 fuse2=yes kind=AppImage
+starc dload=62384632 install=- appimage=yes ai_file=starc ai_bytes=62384632 fuse2=no kind=AppImage
+starclx dload=98552312 install=- appimage=yes ai_file=starclx ai_bytes=98552312 fuse2=no kind=AppImage
+starfox64recomp dload=44441452 install=- appimage=yes ai_file=starfox64recomp ai_bytes=44441452 fuse2=no kind=AppImage
+stargate-command dload=116030383 install=- appimage=yes ai_file=stargate-command.real ai_bytes=116030383 fuse2=yes kind=AppImage
+starmeter dload=98208248 install=- appimage=yes ai_file=starmeter ai_bytes=98208248 fuse2=no kind=AppImage
+starship dload=4966172 install=12194563 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+startpack dload=35887608 install=- appimage=yes ai_file=startpack ai_bytes=35887608 fuse2=no kind=AppImage
+stash dload=84605432 install=- appimage=yes ai_file=stash ai_bytes=84605432 fuse2=no kind=AppImage
+stash-electron dload=98789395 install=- appimage=yes ai_file=stash-electron.real ai_bytes=98789395 fuse2=yes kind=AppImage
+stashbase dload=212419923 install=- appimage=yes ai_file=stashbase.real ai_bytes=212419923 fuse2=yes kind=AppImage
+stashddl dload=99813880 install=- appimage=yes ai_file=stashddl ai_bytes=99813880 fuse2=no kind=AppImage
+stashi-wallet dload=131082744 install=- appimage=yes ai_file=stashi-wallet ai_bytes=131082744 fuse2=no kind=AppImage
+statewave-admin dload=118958584 install=- appimage=yes ai_file=statewave-admin ai_bytes=118958584 fuse2=no kind=AppImage
+station dload=194436901 install=- appimage=yes ai_file=station.real ai_bytes=194436901 fuse2=yes kind=AppImage
+statsbook-tool dload=91149404 install=- appimage=yes ai_file=statsbook-tool.real ai_bytes=91149404 fuse2=yes kind=AppImage
+statusify dload=86889664 install=- appimage=yes ai_file=statusify.real ai_bytes=86889664 fuse2=yes kind=AppImage
+statuspilatus dload=79412244 install=- appimage=yes ai_file=statuspilatus.real ai_bytes=79412244 fuse2=yes kind=AppImage
+stayfree-app dload=154347468 install=- appimage=yes ai_file=stayfree-app.real ai_bytes=154347468 fuse2=yes kind=AppImage
+stealth-mission-89 dload=104389112 install=- appimage=yes ai_file=stealth-mission-89 ai_bytes=104389112 fuse2=no kind=AppImage
+steam dload=266703095 install=- appimage=yes ai_file=steam ai_bytes=266703095 fuse2=no kind=AppImage
+steam-account-switcher dload=85547512 install=- appimage=yes ai_file=steam-account-switcher ai_bytes=85547512 fuse2=no kind=AppImage
+steam-art-manager dload=95914488 install=- appimage=yes ai_file=steam-art-manager ai_bytes=95914488 fuse2=no kind=AppImage
+steam-manifest-downloader dload=20281848 install=- appimage=yes ai_file=steam-manifest-downloader ai_bytes=20281848 fuse2=no kind=AppImage
+steam-rom-manager dload=174171319 install=- appimage=yes ai_file=steam-rom-manager.real ai_bytes=174171319 fuse2=yes kind=AppImage
+steam-stat dload=174856696 install=- appimage=yes ai_file=steam-stat ai_bytes=174856696 fuse2=no kind=AppImage
+steam-tui dload=8896544 install=8908551 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+steamachievementnotifier dload=157093686 install=- appimage=yes ai_file=steamachievementnotifier.real ai_bytes=157093686 fuse2=yes kind=AppImage
+steamcad dload=4845608 install=- appimage=yes ai_file=steamcad.real ai_bytes=4845608 fuse2=yes kind=AppImage
+steamcloudfilemanager dload=32762360 install=- appimage=yes ai_file=steamcloudfilemanager ai_bytes=32762360 fuse2=no kind=AppImage
+steamdeck-youtube-tv dload=121759829 install=- appimage=yes ai_file=steamdeck-youtube-tv.real ai_bytes=121759829 fuse2=yes kind=AppImage
+steamdepotdownloadergui dload=83638776 install=- appimage=yes ai_file=steamdepotdownloadergui ai_bytes=83638776 fuse2=no kind=AppImage
+steamlibrarymanager dload=109844984 install=- appimage=yes ai_file=steamlibrarymanager ai_bytes=109844984 fuse2=no kind=AppImage
+steamos-game-mode-display-selector dload=69690560 install=- appimage=yes ai_file=steamos-game-mode-display-selector.real ai_bytes=69690560 fuse2=yes kind=AppImage
+steamos-session-manager dload=63924728 install=- appimage=yes ai_file=steamos-session-manager ai_bytes=63924728 fuse2=no kind=AppImage
+stedding-browser dload=185489912 install=- appimage=yes ai_file=stedding-browser ai_bytes=185489912 fuse2=no kind=AppImage
+steelseries-gg dload=132884984 install=- appimage=yes ai_file=steelseries-gg ai_bytes=132884984 fuse2=no kind=AppImage
+steem-messenger dload=58147492 install=- appimage=yes ai_file=steem-messenger.real ai_bytes=58147492 fuse2=yes kind=AppImage
+steerglass dload=85600760 install=- appimage=yes ai_file=steerglass ai_bytes=85600760 fuse2=no kind=AppImage
+stegcore dload=81033720 install=- appimage=yes ai_file=stegcore ai_bytes=81033720 fuse2=no kind=AppImage
+stele dload=75019627 install=- appimage=yes ai_file=stele.real ai_bytes=75019627 fuse2=yes kind=AppImage
+stelekit dload=242160832 install=- appimage=yes ai_file=stelekit.real ai_bytes=242160832 fuse2=yes kind=AppImage
+stella dload=20330171 install=- appimage=yes ai_file=stella ai_bytes=20330171 fuse2=no kind=AppImage
+stellarc dload=130331604 install=- appimage=yes ai_file=stellarc.real ai_bytes=130331604 fuse2=yes kind=AppImage
+stellarhub dload=220695032 install=- appimage=yes ai_file=stellarhub ai_bytes=220695032 fuse2=no kind=AppImage
+stellaris-galaxy-forge dload=88672760 install=- appimage=yes ai_file=stellaris-galaxy-forge ai_bytes=88672760 fuse2=no kind=AppImage
+stellarium dload=577864896 install=- appimage=yes ai_file=stellarium.real ai_bytes=577864896 fuse2=yes kind=AppImage
+stellarmaps dload=90367168 install=- appimage=yes ai_file=stellarmaps.real ai_bytes=90367168 fuse2=yes kind=AppImage
+stellarvisor dload=88340984 install=- appimage=yes ai_file=stellarvisor ai_bytes=88340984 fuse2=no kind=AppImage
+stelliberty dload=57846264 install=- appimage=yes ai_file=stelliberty ai_bytes=57846264 fuse2=no kind=AppImage
+stellio dload=303581688 install=- appimage=yes ai_file=stellio ai_bytes=303581688 fuse2=no kind=AppImage
+stem dload=205979027 install=- appimage=yes ai_file=stem.real ai_bytes=205979027 fuse2=yes kind=AppImage
+stemd dload=1067104760 install=- appimage=yes ai_file=stemd ai_bytes=1067104760 fuse2=no kind=AppImage
+stemify-audio-splitter dload=687749550 install=- appimage=yes ai_file=stemify-audio-splitter.real ai_bytes=687749550 fuse2=yes kind=AppImage
+stemkit dload=138652582 install=- appimage=yes ai_file=stemkit.real ai_bytes=138652582 fuse2=yes kind=AppImage
+stemmaker dload=112097784 install=- appimage=yes ai_file=stemmaker ai_bytes=112097784 fuse2=no kind=AppImage
+stemwerk-reaper dload=1934528 install=- appimage=yes ai_file=stemwerk-reaper.real ai_bytes=1934528 fuse2=yes kind=AppImage
+stencilcraft dload=142113272 install=- appimage=yes ai_file=stencilcraft ai_bytes=142113272 fuse2=no kind=AppImage
+stenoai dload=1956555949 install=- appimage=yes ai_file=stenoai.real ai_bytes=1956555949 fuse2=yes kind=AppImage
+stepbroterminal dload=125392486 install=- appimage=yes ai_file=stepbroterminal.real ai_bytes=125392486 fuse2=yes kind=AppImage
+stew dload=3824642 install=9301052 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+sticker-convert dload=104794616 install=- appimage=yes ai_file=sticker-convert ai_bytes=104794616 fuse2=no kind=AppImage
+stickynotescanvas dload=111987330 install=- appimage=yes ai_file=stickynotescanvas.real ai_bytes=111987330 fuse2=yes kind=AppImage
+still dload=17488376 install=- appimage=yes ai_file=still ai_bytes=17488376 fuse2=no kind=AppImage
+stillsound-studio dload=88115704 install=- appimage=yes ai_file=stillsound-studio ai_bytes=88115704 fuse2=no kind=AppImage
+stimulator dload=42538176 install=- appimage=yes ai_file=stimulator.real ai_bytes=42538176 fuse2=yes kind=AppImage
+stirling-pdf dload=315862986 install=- appimage=yes ai_file=stirling-pdf ai_bytes=315862986 fuse2=no kind=AppImage
+stitchfoundry dload=149010936 install=- appimage=yes ai_file=stitchfoundry ai_bytes=149010936 fuse2=no kind=AppImage
+stl-sherpa dload=125468877 install=- appimage=yes ai_file=stl-sherpa.real ai_bytes=125468877 fuse2=yes kind=AppImage
+stmng dload=181881291 install=- appimage=yes ai_file=stmng.real ai_bytes=181881291 fuse2=yes kind=AppImage
+stoat dload=134604149 install=- appimage=yes ai_file=stoat ai_bytes=134604149 fuse2=no kind=AppImage
+stock-portfolio-manager dload=89111032 install=- appimage=yes ai_file=stock-portfolio-manager ai_bytes=89111032 fuse2=no kind=AppImage
+stockmonitor dload=140569571 install=- appimage=yes ai_file=stockmonitor ai_bytes=140569571 fuse2=no kind=AppImage
+stockstalk dload=63860114 install=- appimage=yes ai_file=stockstalk.real ai_bytes=63860114 fuse2=yes kind=AppImage
+stonebase dload=104723648 install=- appimage=yes ai_file=stonebase.real ai_bytes=104723648 fuse2=yes kind=AppImage
+stonekeep-recomp dload=46405952 install=- appimage=yes ai_file=stonekeep-recomp ai_bytes=46405952 fuse2=no kind=AppImage
+stoplight dload=71900219 install=- appimage=yes ai_file=stoplight.real ai_bytes=71900219 fuse2=yes kind=AppImage
+storadit dload=101929883 install=- appimage=yes ai_file=storadit.real ai_bytes=101929883 fuse2=yes kind=AppImage
+storagesifter dload=8292856 install=- appimage=yes ai_file=storagesifter ai_bytes=8292856 fuse2=no kind=AppImage
+storaji dload=88014753 install=- appimage=yes ai_file=storaji.real ai_bytes=88014753 fuse2=yes kind=AppImage
+stormdesk dload=90843640 install=- appimage=yes ai_file=stormdesk ai_bytes=90843640 fuse2=no kind=AppImage
+story-studio dload=195926520 install=- appimage=yes ai_file=story-studio ai_bytes=195926520 fuse2=no kind=AppImage
+storyboarder dload=139767296 install=- appimage=yes ai_file=storyboarder.real ai_bytes=139767296 fuse2=yes kind=AppImage
+storybook dload=141568504 install=- appimage=yes ai_file=storybook ai_bytes=141568504 fuse2=no kind=AppImage
+storymoss dload=196651512 install=- appimage=yes ai_file=storymoss ai_bytes=196651512 fuse2=no kind=AppImage
+storytel-player dload=128835846 install=- appimage=yes ai_file=storytel-player.real ai_bytes=128835846 fuse2=yes kind=AppImage
+stow dload=99101176 install=- appimage=yes ai_file=stow ai_bytes=99101176 fuse2=no kind=AppImage
+strahlender-xnu dload=73742840 install=- appimage=yes ai_file=strahlender-xnu ai_bytes=73742840 fuse2=no kind=AppImage
+strans dload=32632552 install=- appimage=yes ai_file=strans.real ai_bytes=32632552 fuse2=yes kind=AppImage
+strata dload=33742888 install=- appimage=yes ai_file=strata.real ai_bytes=33742888 fuse2=yes kind=AppImage
+strata-localai dload=294509048 install=- appimage=yes ai_file=strata-localai ai_bytes=294509048 fuse2=no kind=AppImage
+strata-manager dload=101652984 install=- appimage=yes ai_file=strata-manager ai_bytes=101652984 fuse2=no kind=AppImage
+stratas dload=126199848 install=- appimage=yes ai_file=stratas.real ai_bytes=126199848 fuse2=yes kind=AppImage
+stratosortstack dload=610978254 install=- appimage=yes ai_file=stratosortstack.real ai_bytes=610978254 fuse2=yes kind=AppImage
+straviaplatform dload=123529720 install=- appimage=yes ai_file=straviaplatform ai_bytes=123529720 fuse2=no kind=AppImage
+strawberry dload=99988003 install=- appimage=yes ai_file=strawberry ai_bytes=99988003 fuse2=no kind=AppImage
+strawverse dload=215491710 install=- appimage=yes ai_file=strawverse.real ai_bytes=215491710 fuse2=yes kind=AppImage
+streak dload=55052792 install=- appimage=yes ai_file=streak ai_bytes=55052792 fuse2=no kind=AppImage
+stream-gui-rs dload=84101624 install=- appimage=yes ai_file=stream-gui-rs ai_bytes=84101624 fuse2=no kind=AppImage
+stream-overlay dload=115923374 install=- appimage=yes ai_file=stream-overlay.real ai_bytes=115923374 fuse2=yes kind=AppImage
+stream-server dload=19421688 install=- appimage=yes ai_file=stream-server ai_bytes=19421688 fuse2=no kind=AppImage
+stream-tube dload=40516088 install=- appimage=yes ai_file=stream-tube ai_bytes=40516088 fuse2=no kind=AppImage
+streambert dload=126256693 install=- appimage=yes ai_file=streambert.real ai_bytes=126256693 fuse2=yes kind=AppImage
+streamdeck-emulator dload=100334072 install=- appimage=yes ai_file=streamdeck-emulator ai_bytes=100334072 fuse2=no kind=AppImage
+streamdock dload=111265635 install=- appimage=yes ai_file=streamdock.real ai_bytes=111265635 fuse2=yes kind=AppImage
+streamfetch dload=179628695 install=- appimage=yes ai_file=streamfetch.real ai_bytes=179628695 fuse2=yes kind=AppImage
+streamgrab dload=89389560 install=- appimage=yes ai_file=streamgrab ai_bytes=89389560 fuse2=no kind=AppImage
+streamgrid dload=138135798 install=- appimage=yes ai_file=streamgrid.real ai_bytes=138135798 fuse2=yes kind=AppImage
+streamhub dload=120581734 install=- appimage=yes ai_file=streamhub ai_bytes=120581734 fuse2=no kind=AppImage
+streaming dload=104282616 install=- appimage=yes ai_file=streaming ai_bytes=104282616 fuse2=no kind=AppImage
+streamingservicelauncher dload=125662965 install=- appimage=yes ai_file=streamingservicelauncher.real ai_bytes=125662965 fuse2=yes kind=AppImage
+streamlah dload=178915832 install=- appimage=yes ai_file=streamlah ai_bytes=178915832 fuse2=no kind=AppImage
+streamline-workshop-downloader dload=258882040 install=- appimage=yes ai_file=streamline-workshop-downloader ai_bytes=258882040 fuse2=no kind=AppImage
+streamlink dload=92473848 install=- appimage=yes ai_file=streamlink ai_bytes=92473848 fuse2=no kind=AppImage
+streamlink-twitch-gui dload=155047104 install=- appimage=yes ai_file=streamlink-twitch-gui.real ai_bytes=155047104 fuse2=yes kind=AppImage
+streamon dload=115729960 install=- appimage=yes ai_file=streamon.real ai_bytes=115729960 fuse2=yes kind=AppImage
+streetsofrageproject dload=83614200 install=- appimage=yes ai_file=streetsofrageproject ai_bytes=83614200 fuse2=no kind=AppImage
+stremio-enhanced dload=317689948 install=- appimage=yes ai_file=stremio-enhanced.real ai_bytes=317689948 fuse2=yes kind=AppImage
+stremio-offline dload=161478164 install=- appimage=yes ai_file=stremio-offline.real ai_bytes=161478164 fuse2=yes kind=AppImage
+stretchly dload=193751725 install=- appimage=yes ai_file=stretchly.real ai_bytes=193751725 fuse2=yes kind=AppImage
+strideterm dload=183406873 install=- appimage=yes ai_file=strideterm.real ai_bytes=183406873 fuse2=yes kind=AppImage
+strikehub dload=151509496 install=- appimage=yes ai_file=strikehub ai_bytes=151509496 fuse2=no kind=AppImage
+strikers dload=45574648 install=- appimage=yes ai_file=strikers ai_bytes=45574648 fuse2=no kind=AppImage
+stroke dload=113691128 install=- appimage=yes ai_file=stroke ai_bytes=113691128 fuse2=no kind=AppImage
+strongbox dload=48941560 install=- appimage=yes ai_file=strongbox ai_bytes=48941560 fuse2=no kind=AppImage
+structure dload=116451832 install=- appimage=yes ai_file=structure ai_bytes=116451832 fuse2=no kind=AppImage
+strypt dload=7956984 install=- appimage=yes ai_file=strypt ai_bytes=7956984 fuse2=no kind=AppImage
+sts2-mod-manager dload=99136704 install=- appimage=yes ai_file=sts2-mod-manager.real ai_bytes=99136704 fuse2=yes kind=AppImage
+stud dload=152584512 install=- appimage=yes ai_file=stud ai_bytes=152584512 fuse2=no kind=AppImage
+student-activities-app dload=12601848 install=- appimage=yes ai_file=student-activities-app ai_bytes=12601848 fuse2=no kind=AppImage
+studio-linux dload=561648832 install=- appimage=yes ai_file=studio-linux.real ai_bytes=561648832 fuse2=yes kind=AppImage
+studio-one-project-hub dload=110463066 install=- appimage=yes ai_file=studio-one-project-hub.real ai_bytes=110463066 fuse2=yes kind=AppImage
+studiobridge dload=53053944 install=- appimage=yes ai_file=studiobridge ai_bytes=53053944 fuse2=no kind=AppImage
+studiocast dload=29301240 install=- appimage=yes ai_file=studiocast ai_bytes=29301240 fuse2=no kind=AppImage
+studiomio dload=126237047 install=- appimage=yes ai_file=studiomio.real ai_bytes=126237047 fuse2=yes kind=AppImage
+study-buddy dload=360144630 install=- appimage=yes ai_file=study-buddy.real ai_bytes=360144630 fuse2=yes kind=AppImage
+studymd dload=80176167 install=- appimage=yes ai_file=studymd.real ai_bytes=80176167 fuse2=yes kind=AppImage
+stunt-car-remake dload=3371048 install=- appimage=yes ai_file=stunt-car-remake.real ai_bytes=3371048 fuse2=yes kind=AppImage
+stunts-hd dload=108564048 install=- appimage=yes ai_file=stunts-hd.real ai_bytes=108564048 fuse2=yes kind=AppImage
+stviewer dload=118655480 install=- appimage=yes ai_file=stviewer ai_bytes=118655480 fuse2=no kind=AppImage
+stynps-playselect- dload=11758072 install=- appimage=yes ai_file=stynps-playselect- ai_bytes=11758072 fuse2=no kind=AppImage
+styx-app dload=152613266 install=- appimage=yes ai_file=styx-app.real ai_bytes=152613266 fuse2=yes kind=AppImage
+sub8 dload=138840901 install=- appimage=yes ai_file=sub8.real ai_bytes=138840901 fuse2=yes kind=AppImage
+subcast dload=169597432 install=- appimage=yes ai_file=subcast ai_bytes=169597432 fuse2=no kind=AppImage
+subcat dload=127454432 install=- appimage=yes ai_file=subcat.real ai_bytes=127454432 fuse2=yes kind=AppImage
+subillmanager dload=9135296 install=- appimage=yes ai_file=subillmanager.real ai_bytes=9135296 fuse2=yes kind=AppImage
+submarine dload=99736056 install=- appimage=yes ai_file=submarine ai_bytes=99736056 fuse2=no kind=AppImage
+subminer dload=209704656 install=- appimage=yes ai_file=subminer.real ai_bytes=209704656 fuse2=yes kind=AppImage
+subscription-tracker dload=82045432 install=- appimage=yes ai_file=subscription-tracker ai_bytes=82045432 fuse2=no kind=AppImage
+subsink dload=105874066 install=- appimage=yes ai_file=subsink.real ai_bytes=105874066 fuse2=yes kind=AppImage
+substitcher dload=463505912 install=- appimage=yes ai_file=substitcher ai_bytes=463505912 fuse2=no kind=AppImage
+substrate-ide dload=120191466 install=- appimage=yes ai_file=substrate-ide.real ai_bytes=120191466 fuse2=yes kind=AppImage
+subsurface dload=39407592 install=- appimage=yes ai_file=subsurface.real ai_bytes=39407592 fuse2=yes kind=AppImage
+subtitld dload=407689720 install=- appimage=yes ai_file=subtitld ai_bytes=407689720 fuse2=no kind=AppImage
+subtitle-composer dload=84401544 install=- appimage=yes ai_file=subtitle-composer.real ai_bytes=84401544 fuse2=yes kind=AppImage
+subtitle-generator-ai dload=38251000 install=- appimage=yes ai_file=subtitle-generator-ai ai_bytes=38251000 fuse2=no kind=AppImage
+subtitler dload=74712084 install=- appimage=yes ai_file=subtitler.real ai_bytes=74712084 fuse2=yes kind=AppImage
+subvost-vpn dload=87120376 install=- appimage=yes ai_file=subvost-vpn ai_bytes=87120376 fuse2=no kind=AppImage
+subway-surfers dload=156338680 install=- appimage=yes ai_file=subway-surfers ai_bytes=156338680 fuse2=no kind=AppImage
+sultanpos dload=30315712 install=- appimage=yes ai_file=sultanpos.real ai_bytes=30315712 fuse2=yes kind=AppImage
+summa-wiki dload=154496956 install=- appimage=yes ai_file=summa-wiki.real ai_bytes=154496956 fuse2=yes kind=AppImage
+summoners.war.exporter dload=132681699 install=- appimage=yes ai_file=summoners.war.exporter.real ai_bytes=132681699 fuse2=yes kind=AppImage
+sumoco dload=116756687 install=- appimage=yes ai_file=sumoco.real ai_bytes=116756687 fuse2=yes kind=AppImage
+sunce dload=138451297 install=- appimage=yes ai_file=sunce.real ai_bytes=138451297 fuse2=yes kind=AppImage
+sunder dload=84191736 install=- appimage=yes ai_file=sunder ai_bytes=84191736 fuse2=no kind=AppImage
+sunny dload=43541696 install=- appimage=yes ai_file=sunny.real ai_bytes=43541696 fuse2=yes kind=AppImage
+suno-song-remaster dload=118436058 install=- appimage=yes ai_file=suno-song-remaster.real ai_bytes=118436058 fuse2=yes kind=AppImage
+sunrise dload=29764088 install=- appimage=yes ai_file=sunrise ai_bytes=29764088 fuse2=no kind=AppImage
+sunsama dload=130926807 install=- appimage=yes ai_file=sunsama.real ai_bytes=130926807 fuse2=yes kind=AppImage
+sunshine dload=47651320 install=- appimage=yes ai_file=sunshine ai_bytes=47651320 fuse2=no kind=AppImage
+sunvox dload=69712376 install=- appimage=yes ai_file=sunvox ai_bytes=69712376 fuse2=no kind=AppImage
+sup dload=64838923 install=- appimage=yes ai_file=sup.real ai_bytes=64838923 fuse2=yes kind=AppImage
+sup3rtv dload=234638664 install=234671536 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+super-agent-party dload=712979049 install=- appimage=yes ai_file=super-agent-party.real ai_bytes=712979049 fuse2=yes kind=AppImage
+super-md dload=46328312 install=- appimage=yes ai_file=super-md ai_bytes=46328312 fuse2=no kind=AppImage
+super-nonogram dload=113207800 install=- appimage=yes ai_file=super-nonogram ai_bytes=113207800 fuse2=no kind=AppImage
+super-odyssey-pc-recomp dload=86477304 install=- appimage=yes ai_file=super-odyssey-pc-recomp ai_bytes=86477304 fuse2=no kind=AppImage
+super-one dload=286252882 install=- appimage=yes ai_file=super-one.real ai_bytes=286252882 fuse2=yes kind=AppImage
+super-pads dload=145087911 install=- appimage=yes ai_file=super-pads.real ai_bytes=145087911 fuse2=yes kind=AppImage
+super-productivity dload=143329399 install=- appimage=yes ai_file=super-productivity.real ai_bytes=143329399 fuse2=yes kind=AppImage
+super-zsnes dload=113799023 install=- appimage=yes ai_file=super-zsnes ai_bytes=113799023 fuse2=no kind=AppImage
+superagent dload=303286776 install=- appimage=yes ai_file=superagent ai_bytes=303286776 fuse2=no kind=AppImage
+superbacked dload=180921537 install=- appimage=yes ai_file=superbacked.real ai_bytes=180921537 fuse2=yes kind=AppImage
+superblock dload=81787384 install=- appimage=yes ai_file=superblock ai_bytes=81787384 fuse2=no kind=AppImage
+superbomberman5snesrecomp dload=18491896 install=- appimage=yes ai_file=superbomberman5snesrecomp ai_bytes=18491896 fuse2=no kind=AppImage
+supercargo dload=364164438 install=- appimage=yes ai_file=supercargo.real ai_bytes=364164438 fuse2=yes kind=AppImage
+supercelik dload=41060856 install=- appimage=yes ai_file=supercelik ai_bytes=41060856 fuse2=no kind=AppImage
+supercell-wx dload=67127800 install=- appimage=yes ai_file=supercell-wx ai_bytes=67127800 fuse2=no kind=AppImage
+superfile dload=14463280 install=29428575 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+superfumbbl-client dload=273943032 install=- appimage=yes ai_file=superfumbbl-client ai_bytes=273943032 fuse2=no kind=AppImage
+superharness dload=119229552 install=- appimage=yes ai_file=superharness.real ai_bytes=119229552 fuse2=yes kind=AppImage
+supermarioland2recomp dload=23529952 install=38335 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+supermariowar dload=62208323 install=- appimage=yes ai_file=supermariowar ai_bytes=62208323 fuse2=no kind=AppImage
+supermarioworldrecomp dload=26221048 install=- appimage=yes ai_file=supermarioworldrecomp ai_bytes=26221048 fuse2=no kind=AppImage
+supermetroidrecomp dload=6003192 install=- appimage=yes ai_file=supermetroidrecomp ai_bytes=6003192 fuse2=no kind=AppImage
+supermodel dload=19827636 install=- appimage=yes ai_file=supermodel ai_bytes=19827636 fuse2=no kind=AppImage
+supernotes dload=365883858 install=- appimage=yes ai_file=supernotes.real ai_bytes=365883858 fuse2=yes kind=AppImage
+supernovaeditor dload=65228157 install=- appimage=yes ai_file=supernovaeditor.real ai_bytes=65228157 fuse2=yes kind=AppImage
+superpaper dload=122621928 install=- appimage=yes ai_file=superpaper.real ai_bytes=122621928 fuse2=yes kind=AppImage
+superpunto dload=6015480 install=- appimage=yes ai_file=superpunto ai_bytes=6015480 fuse2=no kind=AppImage
+superslicer-bin dload=77255872 install=- appimage=yes ai_file=superslicer-bin.real ai_bytes=77255872 fuse2=yes kind=AppImage
+superslicer-prerelease-bin dload=87771640 install=- appimage=yes ai_file=superslicer-prerelease-bin ai_bytes=87771640 fuse2=no kind=AppImage
+supersmashbros3dsrecomp dload=36874744 install=- appimage=yes ai_file=supersmashbros3dsrecomp ai_bytes=36874744 fuse2=no kind=AppImage
+supersonic dload=84236792 install=- appimage=yes ai_file=supersonic ai_bytes=84236792 fuse2=no kind=AppImage
+superstarsrecomp dload=213252600 install=- appimage=yes ai_file=superstarsrecomp ai_bytes=213252600 fuse2=no kind=AppImage
+supertag dload=4247528 install=- appimage=yes ai_file=supertag.real ai_bytes=4247528 fuse2=yes kind=AppImage
+supertux dload=304126456 install=- appimage=yes ai_file=supertux ai_bytes=304126456 fuse2=no kind=AppImage
+supertuxkart dload=693705208 install=- appimage=yes ai_file=supertuxkart ai_bytes=693705208 fuse2=no kind=AppImage
+supertuxkart-dev dload=685304312 install=- appimage=yes ai_file=supertuxkart-dev ai_bytes=685304312 fuse2=no kind=AppImage
+superwonders dload=201689592 install=- appimage=yes ai_file=superwonders ai_bytes=201689592 fuse2=no kind=AppImage
+superxterminal dload=89926136 install=- appimage=yes ai_file=superxterminal ai_bytes=89926136 fuse2=no kind=AppImage
+suprafit dload=49940984 install=- appimage=yes ai_file=suprafit ai_bytes=49940984 fuse2=no kind=AppImage
+surf dload=242155275 install=- appimage=yes ai_file=surf.real ai_bytes=242155275 fuse2=yes kind=AppImage
+surface3d dload=78850552 install=- appimage=yes ai_file=surface3d ai_bytes=78850552 fuse2=no kind=AppImage
+surfsense dload=1230341005 install=- appimage=yes ai_file=surfsense ai_bytes=1230341005 fuse2=no kind=AppImage
+surge dload=7436792 install=- appimage=yes ai_file=surge ai_bytes=7436792 fuse2=no kind=AppImage
+suri dload=76544504 install=- appimage=yes ai_file=suri ai_bytes=76544504 fuse2=no kind=AppImage
+surrealist dload=120773112 install=- appimage=yes ai_file=surrealist ai_bytes=120773112 fuse2=no kind=AppImage
+surveillance-station-client dload=122894840 install=- appimage=yes ai_file=surveillance-station-client ai_bytes=122894840 fuse2=no kind=AppImage
+sutura dload=204265976 install=- appimage=yes ai_file=sutura ai_bytes=204265976 fuse2=no kind=AppImage
+suwayomi dload=222915064 install=- appimage=yes ai_file=suwayomi ai_bytes=222915064 fuse2=no kind=AppImage
+suwayomi-tsumiru dload=33614328 install=- appimage=yes ai_file=suwayomi-tsumiru ai_bytes=33614328 fuse2=no kind=AppImage
+svelte-electron dload=102885428 install=- appimage=yes ai_file=svelte-electron.real ai_bytes=102885428 fuse2=yes kind=AppImage
+svg-to-drawio dload=81009144 install=- appimage=yes ai_file=svg-to-drawio ai_bytes=81009144 fuse2=no kind=AppImage
+svgwall dload=66361848 install=- appimage=yes ai_file=svgwall ai_bytes=66361848 fuse2=no kind=AppImage
+sview dload=46697335 install=- appimage=yes ai_file=sview ai_bytes=46697335 fuse2=no kind=AppImage
+swaglyrics dload=23863336 install=- appimage=yes ai_file=swaglyrics.real ai_bytes=23863336 fuse2=yes kind=AppImage
+swampswap dload=106662392 install=- appimage=yes ai_file=swampswap ai_bytes=106662392 fuse2=no kind=AppImage
+swarmai dload=346515960 install=- appimage=yes ai_file=swarmai ai_bytes=346515960 fuse2=no kind=AppImage
+swarmclaw dload=780005167 install=- appimage=yes ai_file=swarmclaw.real ai_bytes=780005167 fuse2=yes kind=AppImage
+swarmdrop dload=100690424 install=- appimage=yes ai_file=swarmdrop ai_bytes=100690424 fuse2=no kind=AppImage
+swarmllm dload=748313080 install=- appimage=yes ai_file=swarmllm ai_bytes=748313080 fuse2=no kind=AppImage
+swarmnote dload=97106424 install=- appimage=yes ai_file=swarmnote ai_bytes=97106424 fuse2=no kind=AppImage
+swc-minecraft-launcher dload=85298931 install=- appimage=yes ai_file=swc-minecraft-launcher.real ai_bytes=85298931 fuse2=yes kind=AppImage
+sweethome3d dload=71733932 install=153802867 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Script
+swell dload=278601241 install=- appimage=yes ai_file=swell.real ai_bytes=278601241 fuse2=yes kind=AppImage
+swiftdl dload=89197048 install=- appimage=yes ai_file=swiftdl ai_bytes=89197048 fuse2=no kind=AppImage
+swiftnessx dload=81385034 install=- appimage=yes ai_file=swiftnessx.real ai_bytes=81385034 fuse2=yes kind=AppImage
+swifty-notes-gtk dload=83335672 install=- appimage=yes ai_file=swifty-notes-gtk ai_bytes=83335672 fuse2=no kind=AppImage
+swiftynotes dload=63627627 install=- appimage=yes ai_file=swiftynotes ai_bytes=63627627 fuse2=no kind=AppImage
+swimmer dload=94954688 install=- appimage=yes ai_file=swimmer.real ai_bytes=94954688 fuse2=yes kind=AppImage
+swissfer dload=3936013 install=10924784 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+swissknife-for-ms-graph dload=83474936 install=- appimage=yes ai_file=swissknife-for-ms-graph ai_bytes=83474936 fuse2=no kind=AppImage
+switch dload=411087353 install=- appimage=yes ai_file=switch.real ai_bytes=411087353 fuse2=yes kind=AppImage
+switch-frame-tap dload=2963960 install=- appimage=yes ai_file=switch-frame-tap ai_bytes=2963960 fuse2=no kind=AppImage
+switch-plus-plus dload=88549880 install=- appimage=yes ai_file=switch-plus-plus ai_bytes=88549880 fuse2=no kind=AppImage
+switch-rom-converter dload=58874360 install=- appimage=yes ai_file=switch-rom-converter ai_bytes=58874360 fuse2=no kind=AppImage
+switchboard dload=143501948 install=- appimage=yes ai_file=switchboard.real ai_bytes=143501948 fuse2=yes kind=AppImage
+switchcraft dload=31991902 install=- appimage=yes ai_file=switchcraft ai_bytes=31991902 fuse2=no kind=AppImage
+switchhosts dload=83823096 install=- appimage=yes ai_file=switchhosts ai_bytes=83823096 fuse2=no kind=AppImage
+switchshuttle dload=84892152 install=- appimage=yes ai_file=switchshuttle ai_bytes=84892152 fuse2=no kind=AppImage
+switchyard dload=51886584 install=- appimage=yes ai_file=switchyard ai_bytes=51886584 fuse2=no kind=AppImage
+swlor-nwn dload=79526392 install=- appimage=yes ai_file=swlor-nwn ai_bytes=79526392 fuse2=no kind=AppImage
+swradio dload=44500160 install=- appimage=yes ai_file=swradio.real ai_bytes=44500160 fuse2=yes kind=AppImage
+swyh-rs dload=2546168 install=- appimage=yes ai_file=swyh-rs ai_bytes=2546168 fuse2=no kind=AppImage
+syft-space dload=130034168 install=- appimage=yes ai_file=syft-space ai_bytes=130034168 fuse2=no kind=AppImage
+syftnotes dload=126650872 install=- appimage=yes ai_file=syftnotes ai_bytes=126650872 fuse2=no kind=AppImage
+syftui dload=115874296 install=- appimage=yes ai_file=syftui ai_bytes=115874296 fuse2=no kind=AppImage
+symbio-basic dload=593009144 install=- appimage=yes ai_file=symbio-basic ai_bytes=593009144 fuse2=no kind=AppImage
+symphonium dload=20488232 install=- appimage=yes ai_file=symphonium.real ai_bytes=20488232 fuse2=yes kind=AppImage
+symphytum dload=42496040 install=- appimage=yes ai_file=symphytum.real ai_bytes=42496040 fuse2=yes kind=AppImage
+synaptipy dload=208321016 install=- appimage=yes ai_file=synaptipy ai_bytes=208321016 fuse2=no kind=AppImage
+synara-beta dload=382363140 install=- appimage=yes ai_file=synara-beta.real ai_bytes=382363140 fuse2=yes kind=AppImage
+sync-gui-public dload=252951032 install=- appimage=yes ai_file=sync-gui-public ai_bytes=252951032 fuse2=no kind=AppImage
+syncative dload=26679800 install=- appimage=yes ai_file=syncative ai_bytes=26679800 fuse2=no kind=AppImage
+syncclipboard dload=118950392 install=- appimage=yes ai_file=syncclipboard ai_bytes=118950392 fuse2=no kind=AppImage
+synccrate dload=95910392 install=- appimage=yes ai_file=synccrate ai_bytes=95910392 fuse2=no kind=AppImage
+synchotic dload=17633776 install=- appimage=yes ai_file=synchotic ai_bytes=17633776 fuse2=no kind=AppImage
+syncify dload=475601400 install=- appimage=yes ai_file=syncify ai_bytes=475601400 fuse2=no kind=AppImage
+synclyrics dload=74361336 install=- appimage=yes ai_file=synclyrics ai_bytes=74361336 fuse2=no kind=AppImage
+syncmyl2p dload=61657128 install=- appimage=yes ai_file=syncmyl2p.real ai_bytes=61657128 fuse2=yes kind=AppImage
+syncplay dload=196162752 install=- appimage=yes ai_file=syncplay.real ai_bytes=196162752 fuse2=yes kind=AppImage
+syncthing dload=14369964 install=- appimage=yes ai_file=syncthing ai_bytes=14215672 fuse2=no kind=AppImage
+syncthingctl dload=13493996 install=- appimage=yes ai_file=syncthingctl ai_bytes=17320440 fuse2=no kind=AppImage
+syncthingtray dload=36535308 install=- appimage=yes ai_file=syncthingtray ai_bytes=45763064 fuse2=no kind=AppImage
+synfig dload=78313976 install=- appimage=yes ai_file=synfig ai_bytes=78313976 fuse2=no kind=AppImage
+synkopa dload=288315896 install=- appimage=yes ai_file=synkopa ai_bytes=288315896 fuse2=no kind=AppImage
+syntaxtutor dload=34400760 install=- appimage=yes ai_file=syntaxtutor ai_bytes=34400760 fuse2=no kind=AppImage
+synthein dload=3890760 install=- appimage=yes ai_file=synthein.real ai_bytes=3890760 fuse2=yes kind=AppImage
+synthmultiviewer dload=16247288 install=- appimage=yes ai_file=synthmultiviewer ai_bytes=16247288 fuse2=no kind=AppImage
+synthv1 dload=13567944 install=- appimage=yes ai_file=synthv1 ai_bytes=13567944 fuse2=no kind=AppImage
+syronius-frame dload=125026843 install=- appimage=yes ai_file=syronius-frame.real ai_bytes=125026843 fuse2=yes kind=AppImage
+sysd-manager dload=47954424 install=- appimage=yes ai_file=sysd-manager ai_bytes=47954424 fuse2=no kind=AppImage
+syspeek dload=36825592 install=- appimage=yes ai_file=syspeek ai_bytes=36825592 fuse2=no kind=AppImage
+system-monitoring-center dload=49016554 install=- appimage=yes ai_file=system-monitoring-center ai_bytes=49016554 fuse2=no kind=AppImage
+system-sl dload=262281720 install=- appimage=yes ai_file=system-sl ai_bytes=262281720 fuse2=no kind=AppImage
+system-view dload=47684088 install=- appimage=yes ai_file=system-view ai_bytes=47684088 fuse2=no kind=AppImage
+systemd-pilot dload=55249400 install=- appimage=yes ai_file=systemd-pilot ai_bytes=55249400 fuse2=no kind=AppImage
+systo dload=58493432 install=- appimage=yes ai_file=systo ai_bytes=58493432 fuse2=no kind=AppImage
+sysz dload=12734 install=20832 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Script
+szyszka dload=1717440 install=- appimage=yes ai_file=szyszka.real ai_bytes=1717440 fuse2=yes kind=AppImage
+t-code dload=43530744 install=- appimage=yes ai_file=t-code ai_bytes=43530744 fuse2=no kind=AppImage
+t-money dload=84617720 install=- appimage=yes ai_file=t-money ai_bytes=84617720 fuse2=no kind=AppImage
+t.viewer dload=82644810 install=- appimage=yes ai_file=t.viewer.real ai_bytes=82644810 fuse2=yes kind=AppImage
+t2decode dload=24458432 install=- appimage=yes ai_file=t2decode.real ai_bytes=24458432 fuse2=yes kind=AppImage
+t3-remix dload=290158734 install=- appimage=yes ai_file=t3-remix ai_bytes=290158734 fuse2=no kind=AppImage
+t3code dload=269911650 install=- appimage=yes ai_file=t3code ai_bytes=269911650 fuse2=no kind=AppImage
+t3code-bar dload=92424696 install=- appimage=yes ai_file=t3code-bar ai_bytes=92424696 fuse2=no kind=AppImage
+t3code-hermes dload=269641630 install=- appimage=yes ai_file=t3code-hermes ai_bytes=269641630 fuse2=no kind=AppImage
+tab-hive dload=159635671 install=- appimage=yes ai_file=tab-hive.real ai_bytes=159635671 fuse2=yes kind=AppImage
+tabby dload=168153321 install=- appimage=yes ai_file=tabby.real ai_bytes=168153321 fuse2=yes kind=AppImage
+tabchat dload=126356402 install=- appimage=yes ai_file=tabchat.real ai_bytes=126356402 fuse2=yes kind=AppImage
+tabengine dload=90802680 install=- appimage=yes ai_file=tabengine ai_bytes=90802680 fuse2=no kind=AppImage
+tabforge dload=264722936 install=- appimage=yes ai_file=tabforge ai_bytes=264722936 fuse2=no kind=AppImage
+table-craft dload=133250630 install=- appimage=yes ai_file=table-craft.real ai_bytes=133250630 fuse2=yes kind=AppImage
+table-x dload=84331000 install=- appimage=yes ai_file=table-x ai_bytes=84331000 fuse2=no kind=AppImage
+tables dload=20863480 install=- appimage=yes ai_file=tables ai_bytes=20863480 fuse2=no kind=AppImage
+tabless dload=56498680 install=- appimage=yes ai_file=tabless ai_bytes=56498680 fuse2=no kind=AppImage
+tabletist dload=41769464 install=- appimage=yes ai_file=tabletist ai_bytes=41769464 fuse2=no kind=AppImage
+tablex dload=40983032 install=- appimage=yes ai_file=tablex ai_bytes=40983032 fuse2=no kind=AppImage
+tablexplore dload=232137920 install=- appimage=yes ai_file=tablexplore.real ai_bytes=232137920 fuse2=yes kind=AppImage
+tablio dload=101538296 install=- appimage=yes ai_file=tablio ai_bytes=101538296 fuse2=no kind=AppImage
+tablo-tools dload=132345056 install=- appimage=yes ai_file=tablo-tools.real ai_bytes=132345056 fuse2=yes kind=AppImage
+tabularis dload=202770812 install=- appimage=yes ai_file=tabularis ai_bytes=202770812 fuse2=no kind=AppImage
+tacho-bridge-app dload=89160184 install=- appimage=yes ai_file=tacho-bridge-app ai_bytes=89160184 fuse2=no kind=AppImage
+tachoparser dload=14322420 install=- appimage=yes ai_file=tachoparser ai_bytes=14322420 fuse2=no kind=AppImage
+tada dload=2664952 install=- appimage=yes ai_file=tada ai_bytes=2664952 fuse2=no kind=AppImage
+tadoku dload=91666936 install=- appimage=yes ai_file=tadoku ai_bytes=91666936 fuse2=no kind=AppImage
+tadpole dload=25852408 install=- appimage=yes ai_file=tadpole ai_bytes=25852408 fuse2=no kind=AppImage
+tag-check dload=216742392 install=- appimage=yes ai_file=tag-check ai_bytes=216742392 fuse2=no kind=AppImage
+tag-editor dload=21190672 install=- appimage=yes ai_file=tag-editor ai_bytes=21190672 fuse2=no kind=AppImage
+tageditor dload=21190672 install=- appimage=yes ai_file=tageditor ai_bytes=21190672 fuse2=no kind=AppImage
+tagger dload=61510203 install=- appimage=yes ai_file=tagger ai_bytes=61510203 fuse2=no kind=AppImage
+tagrex dload=102468088 install=- appimage=yes ai_file=tagrex ai_bytes=102468088 fuse2=no kind=AppImage
+tagspaces dload=167948806 install=- appimage=yes ai_file=tagspaces.real ai_bytes=167948806 fuse2=yes kind=AppImage
+tagtime-desktop dload=57245621 install=- appimage=yes ai_file=tagtime-desktop.real ai_bytes=57245621 fuse2=yes kind=AppImage
+tahweel-tauri dload=86149624 install=- appimage=yes ai_file=tahweel-tauri ai_bytes=86149624 fuse2=no kind=AppImage
+tailmux dload=95369720 install=- appimage=yes ai_file=tailmux ai_bytes=95369720 fuse2=no kind=AppImage
+tailscreen dload=93178360 install=- appimage=yes ai_file=tailscreen ai_bytes=93178360 fuse2=no kind=AppImage
+tailtalk dload=20601336 install=- appimage=yes ai_file=tailtalk ai_bytes=20601336 fuse2=no kind=AppImage
+taisei-project dload=230191361 install=- appimage=yes ai_file=taisei-project ai_bytes=230191361 fuse2=no kind=AppImage
+take-web dload=5417464 install=- appimage=yes ai_file=take-web ai_bytes=5417464 fuse2=no kind=AppImage
+takedawn dload=81750520 install=- appimage=yes ai_file=takedawn ai_bytes=81750520 fuse2=no kind=AppImage
+takeoffcraft dload=88594936 install=- appimage=yes ai_file=takeoffcraft ai_bytes=88594936 fuse2=no kind=AppImage
+taksim dload=177356112 install=- appimage=yes ai_file=taksim.real ai_bytes=177356112 fuse2=yes kind=AppImage
+talearchitect dload=82192888 install=- appimage=yes ai_file=talearchitect ai_bytes=82192888 fuse2=no kind=AppImage
+talk-buddy dload=124850587 install=- appimage=yes ai_file=talk-buddy.real ai_bytes=124850587 fuse2=yes kind=AppImage
+talk-electron dload=115192731 install=- appimage=yes ai_file=talk-electron.real ai_bytes=115192731 fuse2=yes kind=AppImage
+talkis dload=123525624 install=- appimage=yes ai_file=talkis ai_bytes=123525624 fuse2=no kind=AppImage
+talktoai-code dload=224360952 install=- appimage=yes ai_file=talktoai-code ai_bytes=224360952 fuse2=no kind=AppImage
+talon dload=272401600 install=- appimage=yes ai_file=talon.real ai_bytes=272401600 fuse2=yes kind=AppImage
+talvio dload=145963512 install=- appimage=yes ai_file=talvio ai_bytes=145963512 fuse2=no kind=AppImage
+tama-desktop dload=101652984 install=- appimage=yes ai_file=tama-desktop ai_bytes=101652984 fuse2=no kind=AppImage
+tama96 dload=83794424 install=- appimage=yes ai_file=tama96 ai_bytes=83794424 fuse2=no kind=AppImage
+tamga dload=94337528 install=- appimage=yes ai_file=tamga ai_bytes=94337528 fuse2=no kind=AppImage
+tandem dload=150227448 install=- appimage=yes ai_file=tandem ai_bytes=150227448 fuse2=no kind=AppImage
+tang-fpga-studio dload=86551032 install=- appimage=yes ai_file=tang-fpga-studio ai_bytes=86551032 fuse2=no kind=AppImage
+tangent dload=135884296 install=- appimage=yes ai_file=tangent.real ai_bytes=135884296 fuse2=yes kind=AppImage
+tanoshi dload=102918648 install=- appimage=yes ai_file=tanoshi ai_bytes=102918648 fuse2=no kind=AppImage
+tanzo dload=165127742 install=- appimage=yes ai_file=tanzo.real ai_bytes=165127742 fuse2=yes kind=AppImage
+tapes-deck dload=13785592 install=- appimage=yes ai_file=tapes-deck ai_bytes=13785592 fuse2=no kind=AppImage
+taradino dload=18033778 install=- appimage=yes ai_file=taradino ai_bytes=18033778 fuse2=no kind=AppImage
+tarahi dload=176318968 install=- appimage=yes ai_file=tarahi ai_bytes=176318968 fuse2=no kind=AppImage
+taratormusic dload=270679465 install=- appimage=yes ai_file=taratormusic.real ai_bytes=270679465 fuse2=yes kind=AppImage
+tartan dload=118181555 install=- appimage=yes ai_file=tartan ai_bytes=118181555 fuse2=no kind=AppImage
+taskai dload=152295928 install=- appimage=yes ai_file=taskai ai_bytes=152295928 fuse2=no kind=AppImage
+taskcoach dload=178873536 install=- appimage=yes ai_file=taskcoach.real ai_bytes=178873536 fuse2=yes kind=AppImage
+taskdesk dload=224242168 install=- appimage=yes ai_file=taskdesk ai_bytes=224242168 fuse2=no kind=AppImage
+taskell dload=7415585 install=33472138 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+taskizer dload=107091946 install=- appimage=yes ai_file=taskizer.real ai_bytes=107091946 fuse2=yes kind=AppImage
+taskmaster dload=101808632 install=- appimage=yes ai_file=taskmaster ai_bytes=101808632 fuse2=no kind=AppImage
+tasks-nvim dload=82229600 install=- appimage=yes ai_file=tasks-nvim ai_bytes=82229600 fuse2=no kind=AppImage
+tasks-org dload=130243064 install=- appimage=yes ai_file=tasks-org ai_bytes=130243064 fuse2=no kind=AppImage
+tasktrooper dload=238772673 install=- appimage=yes ai_file=tasktrooper ai_bytes=238772673 fuse2=no kind=AppImage
+taskweave dload=147717763 install=- appimage=yes ai_file=taskweave.real ai_bytes=147717763 fuse2=yes kind=AppImage
+taskwire dload=34085368 install=- appimage=yes ai_file=taskwire ai_bytes=34085368 fuse2=no kind=AppImage
+tastee-ui dload=108361668 install=- appimage=yes ai_file=tastee-ui.real ai_bytes=108361668 fuse2=yes kind=AppImage
+tauon dload=84551929 install=- appimage=yes ai_file=tauon ai_bytes=84551929 fuse2=no kind=AppImage
+tauri-motrix dload=101700800 install=- appimage=yes ai_file=tauri-motrix.real ai_bytes=101700800 fuse2=yes kind=AppImage
+tauri-tanstarter dload=81705464 install=- appimage=yes ai_file=tauri-tanstarter ai_bytes=81705464 fuse2=no kind=AppImage
+tauridium dload=84896248 install=- appimage=yes ai_file=tauridium ai_bytes=84896248 fuse2=no kind=AppImage
+taurilanzi dload=153856504 install=- appimage=yes ai_file=taurilanzi ai_bytes=153856504 fuse2=no kind=AppImage
+taurvia dload=88508920 install=- appimage=yes ai_file=taurvia ai_bytes=88508920 fuse2=no kind=AppImage
+taut dload=127454781 install=- appimage=yes ai_file=taut.real ai_bytes=127454781 fuse2=yes kind=AppImage
+tauthy dload=90511864 install=- appimage=yes ai_file=tauthy ai_bytes=90511864 fuse2=no kind=AppImage
+tavern dload=23316984 install=- appimage=yes ai_file=tavern ai_bytes=23316984 fuse2=no kind=AppImage
+taxonero dload=48658936 install=- appimage=yes ai_file=taxonero ai_bytes=48658936 fuse2=no kind=AppImage
+tayang-studio dload=91130360 install=- appimage=yes ai_file=tayang-studio ai_bytes=91130360 fuse2=no kind=AppImage
+tayf dload=10917056 install=- appimage=yes ai_file=tayf.real ai_bytes=10917056 fuse2=yes kind=AppImage
+tbc-video-export dload=22728680 install=- appimage=yes ai_file=tbc-video-export.real ai_bytes=22728680 fuse2=yes kind=AppImage
+tc dload=49728697 install=- appimage=yes ai_file=tc.real ai_bytes=49728697 fuse2=yes kind=AppImage
+tc-launcher dload=89229816 install=- appimage=yes ai_file=tc-launcher ai_bytes=89229816 fuse2=no kind=AppImage
+tchap-desktop dload=131926520 install=- appimage=yes ai_file=tchap-desktop ai_bytes=131926520 fuse2=no kind=AppImage
+tdashcamstudio dload=114301432 install=- appimage=yes ai_file=tdashcamstudio ai_bytes=114301432 fuse2=no kind=AppImage
+tday dload=119520704 install=- appimage=yes ai_file=tday.real ai_bytes=119520704 fuse2=yes kind=AppImage
+tdlib-rs dload=52218290 install=222968748 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+tdrive dload=181877240 install=- appimage=yes ai_file=tdrive ai_bytes=181877240 fuse2=no kind=AppImage
+teacoder dload=89025016 install=- appimage=yes ai_file=teacoder ai_bytes=89025016 fuse2=no kind=AppImage
+teahouse dload=129475230 install=- appimage=yes ai_file=teahouse.real ai_bytes=129475230 fuse2=yes kind=AppImage
+team-x dload=261513112 install=- appimage=yes ai_file=team-x ai_bytes=261513112 fuse2=no kind=AppImage
+teamcraft dload=157325816 install=- appimage=yes ai_file=teamcraft ai_bytes=157325816 fuse2=no kind=AppImage
+teampilot dload=87730680 install=- appimage=yes ai_file=teampilot ai_bytes=87730680 fuse2=no kind=AppImage
+teams dload=134838833 install=- appimage=yes ai_file=teams ai_bytes=134838833 fuse2=no kind=AppImage
+teamviewer dload=139755764 install=542480262 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Script+Static_Binary
+teamviewer-host dload=136697080 install=525846728 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Script
+teamviewer-qs dload=38586781 install=38686387 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Script+Static_Binary
+tectonic dload=20130296 install=- appimage=yes ai_file=tectonic ai_bytes=20130296 fuse2=no kind=AppImage
+tedi dload=101276152 install=- appimage=yes ai_file=tedi ai_bytes=101276152 fuse2=no kind=AppImage
+tek-steamclient dload=11119096 install=- appimage=yes ai_file=tek-steamclient ai_bytes=11119096 fuse2=no kind=AppImage
+tekken-3-for-linux dload=81394168 install=- appimage=yes ai_file=tekken-3-for-linux ai_bytes=81394168 fuse2=no kind=AppImage
+tekken-tag-2-ultimate-edition dload=8468984 install=- appimage=yes ai_file=tekken-tag-2-ultimate-edition ai_bytes=8468984 fuse2=no kind=AppImage
+telaread-desktop dload=30386680 install=- appimage=yes ai_file=telaread-desktop ai_bytes=30386680 fuse2=no kind=AppImage
+teledrive dload=88013510 install=- appimage=yes ai_file=teledrive.real ai_bytes=88013510 fuse2=yes kind=AppImage
+telegram dload=110073984 install=- appimage=yes ai_file=telegram ai_bytes=110073984 fuse2=no kind=AppImage
+telegram-drive dload=102853112 install=- appimage=yes ai_file=telegram-drive ai_bytes=102853112 fuse2=no kind=AppImage
+telegram-rs dload=6081016 install=- appimage=yes ai_file=telegram-rs ai_bytes=6081016 fuse2=no kind=AppImage
+telegramfreerich dload=117346711 install=- appimage=yes ai_file=telegramfreerich.real ai_bytes=117346711 fuse2=yes kind=AppImage
+telemetry-studio dload=269914052 install=- appimage=yes ai_file=telemetry-studio.real ai_bytes=269914052 fuse2=yes kind=AppImage
+telescope dload=112171512 install=- appimage=yes ai_file=telescope ai_bytes=112171512 fuse2=no kind=AppImage
+temporis dload=13564408 install=- appimage=yes ai_file=temporis ai_bytes=13564408 fuse2=no kind=AppImage
+tenacity dload=53041656 install=- appimage=yes ai_file=tenacity ai_bytes=53041656 fuse2=no kind=AppImage
+tenchu-sa-recomp dload=43178488 install=- appimage=yes ai_file=tenchu-sa-recomp ai_bytes=43178488 fuse2=no kind=AppImage
+tennoscope dload=93051384 install=- appimage=yes ai_file=tennoscope ai_bytes=93051384 fuse2=no kind=AppImage
+tennoworth dload=104016376 install=- appimage=yes ai_file=tennoworth ai_bytes=104016376 fuse2=no kind=AppImage
+teno dload=163154424 install=- appimage=yes ai_file=teno ai_bytes=163154424 fuse2=no kind=AppImage
+tensela dload=270658040 install=- appimage=yes ai_file=tensela ai_bytes=270658040 fuse2=no kind=AppImage
+tentacles dload=148906430 install=- appimage=yes ai_file=tentacles.real ai_bytes=148906430 fuse2=yes kind=AppImage
+tepub-editor dload=107411960 install=- appimage=yes ai_file=tepub-editor ai_bytes=107411960 fuse2=no kind=AppImage
+ter-music dload=64080376 install=- appimage=yes ai_file=ter-music ai_bytes=64080376 fuse2=no kind=AppImage
+tera-recomp dload=228755960 install=- appimage=yes ai_file=tera-recomp ai_bytes=228755960 fuse2=no kind=AppImage
+terabox dload=260682254 install=- appimage=yes ai_file=terabox ai_bytes=255797752 fuse2=no kind=AppImage
+terax-ai dload=96279032 install=- appimage=yes ai_file=terax-ai ai_bytes=96279032 fuse2=no kind=AppImage
+terax-ai-cn dload=95562232 install=- appimage=yes ai_file=terax-ai-cn ai_bytes=95562232 fuse2=no kind=AppImage
+tere dload=1231697 install=3189197 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+tereditor dload=66750968 install=- appimage=yes ai_file=tereditor ai_bytes=66750968 fuse2=no kind=AppImage
+terma dload=154568138 install=- appimage=yes ai_file=terma.real ai_bytes=154568138 fuse2=yes kind=AppImage
+termalime dload=86473208 install=- appimage=yes ai_file=termalime ai_bytes=86473208 fuse2=no kind=AppImage
+termalin dload=49924600 install=- appimage=yes ai_file=termalin ai_bytes=49924600 fuse2=no kind=AppImage
+termalith dload=95418872 install=- appimage=yes ai_file=termalith ai_bytes=95418872 fuse2=no kind=AppImage
+termex dload=31929536 install=- appimage=yes ai_file=termex.real ai_bytes=31929536 fuse2=yes kind=AppImage
+termi dload=144154782 install=- appimage=yes ai_file=termi.real ai_bytes=144154782 fuse2=yes kind=AppImage
+termic dload=107358712 install=- appimage=yes ai_file=termic ai_bytes=107358712 fuse2=no kind=AppImage
+termigo dload=102541816 install=- appimage=yes ai_file=termigo ai_bytes=102541816 fuse2=no kind=AppImage
+termimus-ssh dload=90438136 install=- appimage=yes ai_file=termimus-ssh ai_bytes=90438136 fuse2=no kind=AppImage
+terminal-delight dload=45140472 install=- appimage=yes ai_file=terminal-delight ai_bytes=45140472 fuse2=no kind=AppImage
+terminalos-sim dload=86770917 install=- appimage=yes ai_file=terminalos-sim.real ai_bytes=86770917 fuse2=yes kind=AppImage
+terminalpolyominos dload=1083896 install=- appimage=yes ai_file=terminalpolyominos ai_bytes=1083896 fuse2=no kind=AppImage
+terminalvibe dload=193028393 install=- appimage=yes ai_file=terminalvibe.real ai_bytes=193028393 fuse2=yes kind=AppImage
+terminay dload=251672369 install=- appimage=yes ai_file=terminay.real ai_bytes=251672369 fuse2=yes kind=AppImage
+termindo dload=87771640 install=- appimage=yes ai_file=termindo ai_bytes=87771640 fuse2=no kind=AppImage
+termio dload=89360888 install=- appimage=yes ai_file=termio ai_bytes=89360888 fuse2=no kind=AppImage
+termipod dload=181339367 install=- appimage=yes ai_file=termipod.real ai_bytes=181339367 fuse2=yes kind=AppImage
+termix dload=270893811 install=- appimage=yes ai_file=termix.real ai_bytes=270893811 fuse2=yes kind=AppImage
+termlet dload=36338168 install=- appimage=yes ai_file=termlet ai_bytes=36338168 fuse2=no kind=AppImage
+termlnk dload=132949555 install=- appimage=yes ai_file=termlnk.real ai_bytes=132949555 fuse2=yes kind=AppImage
+termloop dload=186621761 install=- appimage=yes ai_file=termloop.real ai_bytes=186621761 fuse2=yes kind=AppImage
+termora dload=77593080 install=- appimage=yes ai_file=termora ai_bytes=77593080 fuse2=no kind=AppImage
+termory dload=92584440 install=- appimage=yes ai_file=termory ai_bytes=92584440 fuse2=no kind=AppImage
+termos dload=129070069 install=- appimage=yes ai_file=termos.real ai_bytes=129070069 fuse2=yes kind=AppImage
+termoso dload=99637752 install=- appimage=yes ai_file=termoso ai_bytes=99637752 fuse2=no kind=AppImage
+termote dload=128424440 install=- appimage=yes ai_file=termote ai_bytes=128424440 fuse2=no kind=AppImage
+termpilot dload=104270974 install=- appimage=yes ai_file=termpilot.real ai_bytes=104270974 fuse2=yes kind=AppImage
+termpolis dload=260344271 install=- appimage=yes ai_file=termpolis.real ai_bytes=260344271 fuse2=yes kind=AppImage
+termpulse dload=88025592 install=- appimage=yes ai_file=termpulse ai_bytes=88025592 fuse2=no kind=AppImage
+termshot dload=2146631 install=4814601 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+termspace dload=132235561 install=- appimage=yes ai_file=termspace.real ai_bytes=132235561 fuse2=yes kind=AppImage
+termul dload=190900728 install=- appimage=yes ai_file=termul ai_bytes=190900728 fuse2=no kind=AppImage
+termurion dload=52374008 install=- appimage=yes ai_file=termurion ai_bytes=52374008 fuse2=no kind=AppImage
+termy dload=28613112 install=- appimage=yes ai_file=termy ai_bytes=28613112 fuse2=no kind=AppImage
+ternarycode dload=19339768 install=- appimage=yes ai_file=ternarycode ai_bytes=19339768 fuse2=no kind=AppImage
+ternest dload=118580177 install=- appimage=yes ai_file=ternest.real ai_bytes=118580177 fuse2=yes kind=AppImage
+ternima dload=86280696 install=- appimage=yes ai_file=ternima ai_bytes=86280696 fuse2=no kind=AppImage
+ternix dload=127987148 install=- appimage=yes ai_file=ternix.real ai_bytes=127987148 fuse2=yes kind=AppImage
+terovpn dload=21903864 install=- appimage=yes ai_file=terovpn ai_bytes=21903864 fuse2=no kind=AppImage
+terramap dload=97724920 install=- appimage=yes ai_file=terramap ai_bytes=97724920 fuse2=no kind=AppImage
+teslacam-browser dload=130408947 install=- appimage=yes ai_file=teslacam-browser.real ai_bytes=130408947 fuse2=yes kind=AppImage
+teslacamviewer dload=299262554 install=- appimage=yes ai_file=teslacamviewer.real ai_bytes=299262554 fuse2=yes kind=AppImage
+tesler dload=133590799 install=- appimage=yes ai_file=tesler.real ai_bytes=133590799 fuse2=yes kind=AppImage
+tess dload=4540024 install=4547001 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+tessera-mfa-app dload=81328632 install=- appimage=yes ai_file=tessera-mfa-app ai_bytes=81328632 fuse2=no kind=AppImage
+tesseract dload=24074744 install=- appimage=yes ai_file=tesseract ai_bytes=24074744 fuse2=no kind=AppImage
+tesserin-pro dload=215809054 install=- appimage=yes ai_file=tesserin-pro.real ai_bytes=215809054 fuse2=yes kind=AppImage
+testaccino dload=134530176 install=- appimage=yes ai_file=testaccino.real ai_bytes=134530176 fuse2=yes kind=AppImage
+testdisk dload=7511285 install=19502676 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+testnizer dload=188970683 install=- appimage=yes ai_file=testnizer.real ai_bytes=188970683 fuse2=yes kind=AppImage
+tetanes dload=13056504 install=- appimage=yes ai_file=tetanes ai_bytes=13056504 fuse2=no kind=AppImage
+tether dload=40405496 install=- appimage=yes ai_file=tether ai_bytes=40405496 fuse2=no kind=AppImage
+tetherdesk dload=84146680 install=- appimage=yes ai_file=tetherdesk ai_bytes=84146680 fuse2=no kind=AppImage
+tetheron dload=35981816 install=- appimage=yes ai_file=tetheron ai_bytes=35981816 fuse2=no kind=AppImage
+tev dload=14875128 install=- appimage=yes ai_file=tev ai_bytes=14875128 fuse2=no kind=AppImage
+texada dload=250878456 install=- appimage=yes ai_file=texada ai_bytes=250878456 fuse2=no kind=AppImage
+texcraft dload=88214008 install=- appimage=yes ai_file=texcraft ai_bytes=88214008 fuse2=no kind=AppImage
+texodus dload=90831352 install=- appimage=yes ai_file=texodus ai_bytes=90831352 fuse2=no kind=AppImage
+texstudio dload=124166456 install=- appimage=yes ai_file=texstudio ai_bytes=124166456 fuse2=no kind=AppImage
+text-diff-view dload=157152367 install=- appimage=yes ai_file=text-diff-view.real ai_bytes=157152367 fuse2=yes kind=AppImage
+textmerger dload=93035000 install=- appimage=yes ai_file=textmerger ai_bytes=93035000 fuse2=no kind=AppImage
+textnote dload=4878336 install=4883609 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+textosaurus dload=29917224 install=- appimage=yes ai_file=textosaurus.real ai_bytes=29917224 fuse2=yes kind=AppImage
+texttovoicestudio dload=88500728 install=- appimage=yes ai_file=texttovoicestudio ai_bytes=88500728 fuse2=no kind=AppImage
+texturecraft dload=53869048 install=- appimage=yes ai_file=texturecraft ai_bytes=53869048 fuse2=no kind=AppImage
+texturelab dload=73902584 install=- appimage=yes ai_file=texturelab ai_bytes=73902584 fuse2=no kind=AppImage
+textus dload=92899832 install=- appimage=yes ai_file=textus ai_bytes=92899832 fuse2=no kind=AppImage
+tf2-hud-studio dload=84597240 install=- appimage=yes ai_file=tf2-hud-studio ai_bytes=84597240 fuse2=no kind=AppImage
+tfcbm dload=55683576 install=- appimage=yes ai_file=tfcbm ai_bytes=55683576 fuse2=no kind=AppImage
+tflix dload=117299408 install=- appimage=yes ai_file=tflix ai_bytes=117299408 fuse2=no kind=AppImage
+tfstudio dload=179739128 install=- appimage=yes ai_file=tfstudio ai_bytes=179739128 fuse2=no kind=AppImage
+tglock dload=83798520 install=- appimage=yes ai_file=tglock ai_bytes=83798520 fuse2=no kind=AppImage
+tgpt dload=17936544 install=17942290 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+tgwrdsktp dload=146183514 install=- appimage=yes ai_file=tgwrdsktp.real ai_bytes=146183514 fuse2=yes kind=AppImage
+th08-rs dload=10828280 install=- appimage=yes ai_file=th08-rs ai_bytes=10828280 fuse2=no kind=AppImage
+th2xr-portable dload=63449592 install=- appimage=yes ai_file=th2xr-portable ai_bytes=63449592 fuse2=no kind=AppImage
+thai-font-kit dload=81369592 install=- appimage=yes ai_file=thai-font-kit ai_bytes=81369592 fuse2=no kind=AppImage
+the-agent-office dload=770408592 install=- appimage=yes ai_file=the-agent-office ai_bytes=770408592 fuse2=no kind=AppImage
+the-darkness-recomp dload=40880632 install=- appimage=yes ai_file=the-darkness-recomp ai_bytes=40880632 fuse2=no kind=AppImage
+the-fretboard-game dload=124497918 install=- appimage=yes ai_file=the-fretboard-game.real ai_bytes=124497918 fuse2=yes kind=AppImage
+the-lab dload=140454392 install=- appimage=yes ai_file=the-lab ai_bytes=140454392 fuse2=no kind=AppImage
+the-melody-of-oblivion-remake dload=130488447 install=- appimage=yes ai_file=the-melody-of-oblivion-remake.real ai_bytes=130488447 fuse2=yes kind=AppImage
+the-office dload=177040717 install=- appimage=yes ai_file=the-office.real ai_bytes=177040717 fuse2=yes kind=AppImage
+the-oracles-project dload=4934136 install=- appimage=yes ai_file=the-oracles-project ai_bytes=4934136 fuse2=no kind=AppImage
+the-pair dload=84167160 install=- appimage=yes ai_file=the-pair ai_bytes=84167160 fuse2=no kind=AppImage
+the-sieve dload=80321016 install=- appimage=yes ai_file=the-sieve ai_bytes=80321016 fuse2=no kind=AppImage
+the-way dload=4422066 install=10399768 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+theatrhythm-fbl dload=8571384 install=- appimage=yes ai_file=theatrhythm-fbl ai_bytes=8571384 fuse2=no kind=AppImage
+thebigs2 dload=13101560 install=- appimage=yes ai_file=thebigs2 ai_bytes=13101560 fuse2=no kind=AppImage
+thedesk dload=130437602 install=- appimage=yes ai_file=thedesk.real ai_bytes=130437602 fuse2=yes kind=AppImage
+theframe dload=29151272 install=- appimage=yes ai_file=theframe.real ai_bytes=29151272 fuse2=yes kind=AppImage
+thegodbbslauncher dload=86436344 install=- appimage=yes ai_file=thegodbbslauncher ai_bytes=86436344 fuse2=no kind=AppImage
+thehumanbox dload=149456232 install=- appimage=yes ai_file=thehumanbox.real ai_bytes=149456232 fuse2=yes kind=AppImage
+theia-blueprint dload=237287531 install=- appimage=yes ai_file=theia-blueprint.real ai_bytes=237287531 fuse2=yes kind=AppImage
+theia-ide dload=391305797 install=- appimage=yes ai_file=theia-ide.real ai_bytes=391305797 fuse2=yes kind=AppImage
+themagi dload=167826879 install=- appimage=yes ai_file=themagi.real ai_bytes=167826879 fuse2=yes kind=AppImage
+themix-gui dload=65831204 install=- appimage=yes ai_file=themix-gui ai_bytes=65831204 fuse2=no kind=AppImage
+theorem dload=98392568 install=- appimage=yes ai_file=theorem ai_bytes=98392568 fuse2=no kind=AppImage
+theprivator dload=120261112 install=- appimage=yes ai_file=theprivator ai_bytes=120261112 fuse2=no kind=AppImage
+therion-studio dload=46664184 install=- appimage=yes ai_file=therion-studio ai_bytes=46664184 fuse2=no kind=AppImage
+thermal-tools dload=23753048 install=- appimage=yes ai_file=thermal-tools ai_bytes=23753048 fuse2=no kind=AppImage
+thermusqt dload=30599096 install=- appimage=yes ai_file=thermusqt.real ai_bytes=30599096 fuse2=yes kind=AppImage
+theseus dload=122427896 install=- appimage=yes ai_file=theseus ai_bytes=122427896 fuse2=no kind=AppImage
+theweb dload=102076456 install=- appimage=yes ai_file=theweb.real ai_bytes=102076456 fuse2=yes kind=AppImage
+thewired dload=94267896 install=- appimage=yes ai_file=thewired ai_bytes=94267896 fuse2=no kind=AppImage
+thief dload=81760612 install=- appimage=yes ai_file=thief.real ai_bytes=81760612 fuse2=yes kind=AppImage
+thinkutils dload=87697912 install=- appimage=yes ai_file=thinkutils ai_bytes=87697912 fuse2=no kind=AppImage
+thinkwatch-lite dload=108329464 install=- appimage=yes ai_file=thinkwatch-lite ai_bytes=108329464 fuse2=no kind=AppImage
+thinreports-section-editor dload=115387211 install=- appimage=yes ai_file=thinreports-section-editor.real ai_bytes=115387211 fuse2=yes kind=AppImage
+thirdeye dload=46111224 install=- appimage=yes ai_file=thirdeye ai_bytes=46111224 fuse2=no kind=AppImage
+thlink dload=37668032 install=- appimage=yes ai_file=thlink.real ai_bytes=37668032 fuse2=yes kind=AppImage
+thoptv dload=74160804 install=- appimage=yes ai_file=thoptv.real ai_bytes=74160804 fuse2=yes kind=AppImage
+thorium-client dload=78981010 install=- appimage=yes ai_file=thorium-client.real ai_bytes=78981010 fuse2=yes kind=AppImage
+thorium-reader dload=152556038 install=- appimage=yes ai_file=thorium-reader.real ai_bytes=152556038 fuse2=yes kind=AppImage
+thought-desk dload=84879864 install=- appimage=yes ai_file=thought-desk ai_bytes=84879864 fuse2=no kind=AppImage
+thoughtsplus dload=169271615 install=- appimage=yes ai_file=thoughtsplus.real ai_bytes=169271615 fuse2=yes kind=AppImage
+threadfleet dload=106666488 install=- appimage=yes ai_file=threadfleet ai_bytes=106666488 fuse2=no kind=AppImage
+threadknot dload=97896952 install=- appimage=yes ai_file=threadknot ai_bytes=97896952 fuse2=no kind=AppImage
+threadlens dload=120822730 install=- appimage=yes ai_file=threadlens.real ai_bytes=120822730 fuse2=yes kind=AppImage
+threadlines dload=193170168 install=- appimage=yes ai_file=threadlines.real ai_bytes=193170168 fuse2=yes kind=AppImage
+threat-forge dload=80058872 install=- appimage=yes ai_file=threat-forge ai_bytes=80058872 fuse2=no kind=AppImage
+thronium dload=120900088 install=- appimage=yes ai_file=thronium ai_bytes=120900088 fuse2=no kind=AppImage
+throwbacklauncher dload=44370424 install=- appimage=yes ai_file=throwbacklauncher ai_bytes=44370424 fuse2=no kind=AppImage
+thughunter dload=163105272 install=- appimage=yes ai_file=thughunter ai_bytes=163105272 fuse2=no kind=AppImage
 thunderbird dload=91992584 install=352880126 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
+thunderbird-beta dload=91998560 install=348976521 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
+thunderbird-nightly dload=102113300 install=425315076 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
+tiangong dload=98331128 install=- appimage=yes ai_file=tiangong ai_bytes=98331128 fuse2=no kind=AppImage
+tianshu-harness dload=644921848 install=- appimage=yes ai_file=tianshu-harness ai_bytes=644921848 fuse2=no kind=AppImage
+tibis dload=152986363 install=- appimage=yes ai_file=tibis.real ai_bytes=152986363 fuse2=yes kind=AppImage
+tibotattle dload=133097250 install=- appimage=yes ai_file=tibotattle.real ai_bytes=133097250 fuse2=yes kind=AppImage
+ticker dload=3524786 install=3655224 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+ticktick dload=180931811 install=- appimage=yes ai_file=ticktick.real ai_bytes=180931811 fuse2=yes kind=AppImage
+tidal-hifi dload=154277240 install=- appimage=yes ai_file=tidal-hifi.real ai_bytes=154277240 fuse2=yes kind=AppImage
+tidaluna-installer dload=10253504 install=- appimage=yes ai_file=tidaluna-installer.real ai_bytes=10253504 fuse2=yes kind=AppImage
+tiddlui dload=129464824 install=- appimage=yes ai_file=tiddlui ai_bytes=129464824 fuse2=no kind=AppImage
+tiddlydesktop dload=201574904 install=- appimage=yes ai_file=tiddlydesktop ai_bytes=201574904 fuse2=no kind=AppImage
+tidebreak dload=181361144 install=- appimage=yes ai_file=tidebreak ai_bytes=181361144 fuse2=no kind=AppImage
+tideflow-md-to-pdf dload=113568248 install=- appimage=yes ai_file=tideflow-md-to-pdf ai_bytes=113568248 fuse2=no kind=AppImage
+tidewater dload=6216184 install=- appimage=yes ai_file=tidewater ai_bytes=6216184 fuse2=no kind=AppImage
+tidybit dload=66382328 install=- appimage=yes ai_file=tidybit ai_bytes=66382328 fuse2=no kind=AppImage
+tiespace dload=4274680 install=- appimage=yes ai_file=tiespace ai_bytes=4274680 fuse2=no kind=AppImage
+tiger dload=166153599 install=- appimage=yes ai_file=tiger.real ai_bytes=166153599 fuse2=yes kind=AppImage
+tigertag-studio-manager dload=351309435 install=- appimage=yes ai_file=tigertag-studio-manager.real ai_bytes=351309435 fuse2=yes kind=AppImage
+tiiny-studio dload=157194744 install=- appimage=yes ai_file=tiiny-studio ai_bytes=157194744 fuse2=no kind=AppImage
+tikkocampus dload=502934325 install=- appimage=yes ai_file=tikkocampus.real ai_bytes=502934325 fuse2=yes kind=AppImage
+tikman dload=50361536 install=- appimage=yes ai_file=tikman.real ai_bytes=50361536 fuse2=yes kind=AppImage
+tiktok-lyte dload=125994563 install=- appimage=yes ai_file=tiktok-lyte.real ai_bytes=125994563 fuse2=yes kind=AppImage
+tiktools dload=156137976 install=- appimage=yes ai_file=tiktools ai_bytes=156137976 fuse2=no kind=AppImage
+tildaz dload=5827064 install=- appimage=yes ai_file=tildaz ai_bytes=5827064 fuse2=no kind=AppImage
+tilde-podcast dload=83138602 install=- appimage=yes ai_file=tilde-podcast.real ai_bytes=83138602 fuse2=yes kind=AppImage
+tilecast dload=214364821 install=- appimage=yes ai_file=tilecast ai_bytes=214364821 fuse2=no kind=AppImage
+tiled dload=47286776 install=- appimage=yes ai_file=tiled ai_bytes=47286776 fuse2=no kind=AppImage
+tilegrabber dload=87190008 install=- appimage=yes ai_file=tilegrabber ai_bytes=87190008 fuse2=no kind=AppImage
+tilesmith dload=147889639 install=- appimage=yes ai_file=tilesmith.real ai_bytes=147889639 fuse2=yes kind=AppImage
+tilinggenerator dload=22675432 install=- appimage=yes ai_file=tilinggenerator.real ai_bytes=22675432 fuse2=yes kind=AppImage
+time-warp-studio dload=44308984 install=- appimage=yes ai_file=time-warp-studio ai_bytes=44308984 fuse2=no kind=AppImage
+time-warp-universe dload=44308984 install=- appimage=yes ai_file=time-warp-universe ai_bytes=44308984 fuse2=no kind=AppImage
+timelapse-creator dload=90585592 install=- appimage=yes ai_file=timelapse-creator ai_bytes=90585592 fuse2=no kind=AppImage
+timeline dload=111917560 install=- appimage=yes ai_file=timeline ai_bytes=111917560 fuse2=no kind=AppImage
+timenaut dload=75442088 install=- appimage=yes ai_file=timenaut.real ai_bytes=75442088 fuse2=yes kind=AppImage
+timeseries-explorer dload=243829743 install=- appimage=yes ai_file=timeseries-explorer.real ai_bytes=243829743 fuse2=yes kind=AppImage
+timestep dload=138134796 install=- appimage=yes ai_file=timestep.real ai_bytes=138134796 fuse2=yes kind=AppImage
+timg dload=4908224 install=- appimage=yes ai_file=timg.real ai_bytes=4908224 fuse2=yes kind=AppImage
+tine dload=109894136 install=- appimage=yes ai_file=tine ai_bytes=109894136 fuse2=no kind=AppImage
+ting dload=344045932 install=- appimage=yes ai_file=ting ai_bytes=344045932 fuse2=no kind=AppImage
+tinkerbox dload=128322196 install=- appimage=yes ai_file=tinkerbox.real ai_bytes=128322196 fuse2=yes kind=AppImage
+tinkr dload=145600837 install=- appimage=yes ai_file=tinkr.real ai_bytes=145600837 fuse2=yes kind=AppImage
+tiny-player dload=34834936 install=- appimage=yes ai_file=tiny-player ai_bytes=34834936 fuse2=no kind=AppImage
+tinyclient dload=62069240 install=- appimage=yes ai_file=tinyclient ai_bytes=62069240 fuse2=no kind=AppImage
+tinywiibackupmanager dload=8813048 install=- appimage=yes ai_file=tinywiibackupmanager ai_bytes=8813048 fuse2=no kind=AppImage
+tipcl dload=39877112 install=- appimage=yes ai_file=tipcl ai_bytes=39877112 fuse2=no kind=AppImage
+tipitaka-pali-reader dload=212804800 install=- appimage=yes ai_file=tipitaka-pali-reader.real ai_bytes=212804800 fuse2=yes kind=AppImage
+tipsy dload=116455928 install=- appimage=yes ai_file=tipsy ai_bytes=116455928 fuse2=no kind=AppImage
+titaniuminspector dload=85559800 install=- appimage=yes ai_file=titaniuminspector ai_bytes=85559800 fuse2=no kind=AppImage
+tits dload=122355712 install=122391651 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+titusbooks dload=48941560 install=- appimage=yes ai_file=titusbooks ai_bytes=48941560 fuse2=no kind=AppImage
+tixati dload=36586967 install=- appimage=yes ai_file=tixati ai_bytes=34175480 fuse2=no kind=AppImage
+tizen-sim dload=86764024 install=- appimage=yes ai_file=tizen-sim ai_bytes=86764024 fuse2=no kind=AppImage
+tkmm dload=65964536 install=- appimage=yes ai_file=tkmm ai_bytes=65964536 fuse2=no kind=AppImage
+tldraw-offline-nightly dload=134231054 install=- appimage=yes ai_file=tldraw-offline-nightly ai_bytes=134231054 fuse2=no kind=AppImage
+tlkrecomp dload=17267192 install=- appimage=yes ai_file=tlkrecomp ai_bytes=17267192 fuse2=no kind=AppImage
+tlock dload=2935973 install=7679365 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+tlum dload=322140664 install=- appimage=yes ai_file=tlum ai_bytes=322140664 fuse2=no kind=AppImage
+tmd-cli dload=98163192 install=- appimage=yes ai_file=tmd-cli ai_bytes=98163192 fuse2=no kind=AppImage
+tmon dload=28069864 install=- appimage=yes ai_file=tmon.real ai_bytes=28069864 fuse2=yes kind=AppImage
+tmop dload=10971640 install=- appimage=yes ai_file=tmop ai_bytes=10971640 fuse2=no kind=AppImage
+tmplayer dload=115100152 install=- appimage=yes ai_file=tmplayer ai_bytes=115100152 fuse2=no kind=AppImage
+tmux dload=5749240 install=- appimage=yes ai_file=tmux ai_bytes=5749240 fuse2=no kind=AppImage
+tmuxy dload=94898680 install=- appimage=yes ai_file=tmuxy ai_bytes=94898680 fuse2=no kind=AppImage
+tn5250-terminal dload=7092728 install=- appimage=yes ai_file=tn5250-terminal ai_bytes=7092728 fuse2=no kind=AppImage
+tnt dload=81121256 install=- appimage=yes ai_file=tnt.real ai_bytes=81121256 fuse2=yes kind=AppImage
+toaster dload=104163832 install=- appimage=yes ai_file=toaster ai_bytes=104163832 fuse2=no kind=AppImage
+tockler dload=124671033 install=- appimage=yes ai_file=tockler.real ai_bytes=124671033 fuse2=yes kind=AppImage
+tocky-voice dload=87452152 install=- appimage=yes ai_file=tocky-voice ai_bytes=87452152 fuse2=no kind=AppImage
+tod dload=3585719 install=10594796 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+todo-bash dload=204840 install=- appimage=yes ai_file=todo-bash.real ai_bytes=204840 fuse2=yes kind=AppImage
+todobench dload=54503928 install=- appimage=yes ai_file=todobench ai_bytes=54503928 fuse2=no kind=AppImage
+todofy dload=88214008 install=- appimage=yes ai_file=todofy ai_bytes=88214008 fuse2=no kind=AppImage
+todoist dload=132903629 install=- appimage=yes ai_file=todoist.real ai_bytes=132903629 fuse2=yes kind=AppImage
+todolator dload=88065216 install=- appimage=yes ai_file=todolator.real ai_bytes=88065216 fuse2=yes kind=AppImage
+todometer dload=146323909 install=- appimage=yes ai_file=todometer.real ai_bytes=146323909 fuse2=yes kind=AppImage
+todorant dload=77052840 install=- appimage=yes ai_file=todorant.real ai_bytes=77052840 fuse2=yes kind=AppImage
+todorust dload=70210752 install=- appimage=yes ai_file=todorust.real ai_bytes=70210752 fuse2=yes kind=AppImage
+toerings dload=91878592 install=- appimage=yes ai_file=toerings.real ai_bytes=91878592 fuse2=yes kind=AppImage
+together-client dload=98540024 install=- appimage=yes ai_file=together-client ai_bytes=98540024 fuse2=no kind=AppImage
+toipe dload=1053055 install=2268806 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+tokai dload=85293560 install=- appimage=yes ai_file=tokai ai_bytes=85293560 fuse2=no kind=AppImage
+token-dashboard dload=88070648 install=- appimage=yes ai_file=token-dashboard ai_bytes=88070648 fuse2=no kind=AppImage
+token-monitor dload=143514321 install=- appimage=yes ai_file=token-monitor.real ai_bytes=143514321 fuse2=yes kind=AppImage
+token-station dload=100936184 install=- appimage=yes ai_file=token-station ai_bytes=100936184 fuse2=no kind=AppImage
+tokenicode dload=88615416 install=- appimage=yes ai_file=tokenicode ai_bytes=88615416 fuse2=no kind=AppImage
+tokenmonitor dload=90446328 install=- appimage=yes ai_file=tokenmonitor ai_bytes=90446328 fuse2=no kind=AppImage
+tokenova dload=84990456 install=- appimage=yes ai_file=tokenova ai_bytes=84990456 fuse2=no kind=AppImage
+tokenpass-desktop dload=119843089 install=- appimage=yes ai_file=tokenpass-desktop.real ai_bytes=119843089 fuse2=yes kind=AppImage
+tokenpulse dload=127306220 install=- appimage=yes ai_file=tokenpulse.real ai_bytes=127306220 fuse2=yes kind=AppImage
+tokensmith dload=323548352 install=- appimage=yes ai_file=tokensmith.real ai_bytes=323548352 fuse2=yes kind=AppImage
+tokentracker dload=144603640 install=- appimage=yes ai_file=tokentracker ai_bytes=144603640 fuse2=no kind=AppImage
+toko dload=87423480 install=- appimage=yes ai_file=toko ai_bytes=87423480 fuse2=no kind=AppImage
+tokodon dload=180862132 install=- appimage=yes ai_file=tokodon ai_bytes=180862132 fuse2=no kind=AppImage
+tolaria dload=100305400 install=- appimage=yes ai_file=tolaria ai_bytes=100305400 fuse2=no kind=AppImage
+tomarigi-desktop dload=87374328 install=- appimage=yes ai_file=tomarigi-desktop ai_bytes=87374328 fuse2=no kind=AppImage
+tomatox dload=53127923 install=- appimage=yes ai_file=tomatox.real ai_bytes=53127923 fuse2=yes kind=AppImage
+tombarecomp dload=86010360 install=- appimage=yes ai_file=tombarecomp ai_bytes=86010360 fuse2=no kind=AppImage
+tomblauncher dload=60963320 install=- appimage=yes ai_file=tomblauncher ai_bytes=60963320 fuse2=no kind=AppImage
+tomodachi-ltd-recomp dload=40622584 install=- appimage=yes ai_file=tomodachi-ltd-recomp ai_bytes=40622584 fuse2=no kind=AppImage
+tomotexture-steamos dload=52099576 install=- appimage=yes ai_file=tomotexture-steamos ai_bytes=52099576 fuse2=no kind=AppImage
+ton-of-able dload=200280568 install=- appimage=yes ai_file=ton-of-able ai_bytes=200280568 fuse2=no kind=AppImage
+tonepush dload=14694904 install=- appimage=yes ai_file=tonepush ai_bytes=14694904 fuse2=no kind=AppImage
+tonnet-browser dload=187359237 install=- appimage=yes ai_file=tonnet-browser.real ai_bytes=187359237 fuse2=yes kind=AppImage
+tonuino-toolbox dload=83416858 install=- appimage=yes ai_file=tonuino-toolbox.real ai_bytes=83416858 fuse2=yes kind=AppImage
+toolbelt dload=83069432 install=- appimage=yes ai_file=toolbelt ai_bytes=83069432 fuse2=no kind=AppImage
+toolblex dload=67906040 install=- appimage=yes ai_file=toolblex ai_bytes=67906040 fuse2=no kind=AppImage
+toolforge dload=107289080 install=- appimage=yes ai_file=toolforge ai_bytes=107289080 fuse2=no kind=AppImage
+toona dload=87681528 install=- appimage=yes ai_file=toona ai_bytes=87681528 fuse2=no kind=AppImage
+toontown-multitool dload=73136632 install=- appimage=yes ai_file=toontown-multitool ai_bytes=73136632 fuse2=no kind=AppImage
+toot-r dload=308906488 install=- appimage=yes ai_file=toot-r ai_bytes=308906488 fuse2=no kind=AppImage
+tootawersrecomp dload=182131192 install=- appimage=yes ai_file=tootawersrecomp ai_bytes=182131192 fuse2=no kind=AppImage
+top-gear-2-genesis-pc dload=8264184 install=- appimage=yes ai_file=top-gear-2-genesis-pc ai_bytes=8264184 fuse2=no kind=AppImage
+top-player-linux dload=108468728 install=- appimage=yes ai_file=top-player-linux ai_bytes=108468728 fuse2=no kind=AppImage
+top-spin-4-launcher dload=49170936 install=- appimage=yes ai_file=top-spin-4-launcher ai_bytes=49170936 fuse2=no kind=AppImage
+topgrade dload=6942063 install=18512570 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+toph dload=187892234 install=- appimage=yes ai_file=toph.real ai_bytes=187892234 fuse2=yes kind=AppImage
+toposaic dload=96455160 install=- appimage=yes ai_file=toposaic ai_bytes=96455160 fuse2=no kind=AppImage
+topstatsaio dload=140312721 install=- appimage=yes ai_file=topstatsaio.real ai_bytes=140312721 fuse2=yes kind=AppImage
+tor-browser dload=150176148 install=375507360 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
+tor-browser-alpha dload=153230464 install=378855405 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Portable_Bundle
+torchat dload=10220736 install=- appimage=yes ai_file=torchat.real ai_bytes=10220736 fuse2=yes kind=AppImage
+torchlight-recomp dload=28133880 install=- appimage=yes ai_file=torchlight-recomp ai_bytes=28133880 fuse2=no kind=AppImage
+torcs dload=439867896 install=- appimage=yes ai_file=torcs ai_bytes=439867896 fuse2=no kind=AppImage
+tore-fighters dload=83913208 install=- appimage=yes ai_file=tore-fighters ai_bytes=83913208 fuse2=no kind=AppImage
+torflix dload=143480587 install=- appimage=yes ai_file=torflix.real ai_bytes=143480587 fuse2=yes kind=AppImage
+torii dload=181929317 install=- appimage=yes ai_file=torii ai_bytes=181929317 fuse2=no kind=AppImage
+torii-osu dload=181929317 install=- appimage=yes ai_file=torii-osu ai_bytes=181929317 fuse2=no kind=AppImage
+toril dload=85522936 install=- appimage=yes ai_file=toril ai_bytes=85522936 fuse2=no kind=AppImage
+torosu dload=89410040 install=- appimage=yes ai_file=torosu ai_bytes=89410040 fuse2=no kind=AppImage
+torrentdeck dload=127658280 install=- appimage=yes ai_file=torrentdeck ai_bytes=127658280 fuse2=no kind=AppImage
+torrentplayer dload=158538232 install=- appimage=yes ai_file=torrentplayer ai_bytes=158538232 fuse2=no kind=AppImage
+torrents_digger dload=14842360 install=- appimage=yes ai_file=torrents_digger ai_bytes=14842360 fuse2=no kind=AppImage
+torrenttools dload=35390656 install=- appimage=yes ai_file=torrenttools.real ai_bytes=35390656 fuse2=yes kind=AppImage
+torrify dload=117986834 install=- appimage=yes ai_file=torrify.real ai_bytes=117986834 fuse2=yes kind=AppImage
+torrserver dload=24263160 install=- appimage=yes ai_file=torrserver ai_bytes=24263160 fuse2=no kind=AppImage
+toru dload=5498606 install=5514910 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+torzu dload=115111197 install=- appimage=yes ai_file=torzu ai_bytes=115111197 fuse2=no kind=AppImage
+tost dload=65468920 install=- appimage=yes ai_file=tost ai_bytes=65468920 fuse2=no kind=AppImage
+tote dload=129516158 install=- appimage=yes ai_file=tote.real ai_bytes=129516158 fuse2=yes kind=AppImage
+totk-pc-recomp dload=252361208 install=- appimage=yes ai_file=totk-pc-recomp ai_bytes=252361208 fuse2=no kind=AppImage
+totk-ps5-recomp dload=202041848 install=- appimage=yes ai_file=totk-ps5-recomp ai_bytes=202041848 fuse2=no kind=AppImage
+totk-recomp-mod-manager dload=24971768 install=- appimage=yes ai_file=totk-recomp-mod-manager ai_bytes=24971768 fuse2=no kind=AppImage
+totoronext-avalonia dload=139176440 install=- appimage=yes ai_file=totoronext-avalonia ai_bytes=139176440 fuse2=no kind=AppImage
+touchhle dload=31751524 install=- appimage=yes ai_file=touchhle ai_bytes=31751524 fuse2=no kind=AppImage
+touri dload=129677816 install=- appimage=yes ai_file=touri ai_bytes=129677816 fuse2=no kind=AppImage
+toyxyz-rgbmocap dload=21809656 install=- appimage=yes ai_file=toyxyz-rgbmocap ai_bytes=21809656 fuse2=no kind=AppImage
+tp2intervals dload=235962868 install=- appimage=yes ai_file=tp2intervals.real ai_bytes=235962868 fuse2=yes kind=AppImage
+tpf2-multiplayer dload=88132088 install=- appimage=yes ai_file=tpf2-multiplayer ai_bytes=88132088 fuse2=no kind=AppImage
+trace dload=147395984 install=- appimage=yes ai_file=trace.real ai_bytes=147395984 fuse2=yes kind=AppImage
+trace-boardviewer dload=126686335 install=- appimage=yes ai_file=trace-boardviewer ai_bytes=126686335 fuse2=no kind=AppImage
+traceroost dload=115364904 install=- appimage=yes ai_file=traceroost ai_bytes=115364904 fuse2=no kind=AppImage
+trackaudio dload=142145943 install=- appimage=yes ai_file=trackaudio.real ai_bytes=142145943 fuse2=yes kind=AppImage
+tracky-mouse dload=157915640 install=- appimage=yes ai_file=tracky-mouse ai_bytes=157915640 fuse2=no kind=AppImage
+tractedit dload=183331320 install=- appimage=yes ai_file=tractedit ai_bytes=183331320 fuse2=no kind=AppImage
+tradicted-journal dload=125658490 install=- appimage=yes ai_file=tradicted-journal.real ai_bytes=125658490 fuse2=yes kind=AppImage
 trae-workbuddy-switch dload=100129272 install=- appimage=yes ai_file=trae-workbuddy-switch ai_bytes=100129272 fuse2=no
 trailinspector dload=87984632 install=- appimage=yes ai_file=trailinspector ai_bytes=87984632 fuse2=no
 trajectory dload=81213944 install=- appimage=yes ai_file=trajectory ai_bytes=81213944 fuse2=no
@@ -8998,10 +9848,12 @@ transmissionic dload=102417328 install=- appimage=yes ai_file=transmissionic.rea
 tranzit dload=90633408 install=- appimage=yes ai_file=tranzit.real ai_bytes=90633408 fuse2=yes
 travel-agent dload=188409127 install=- appimage=yes ai_file=travel-agent.real ai_bytes=188409127 fuse2=yes
 traycer dload=195764233 install=- appimage=yes ai_file=traycer.real ai_bytes=195764233 fuse2=yes
+treasureplanetrecomp dload=25737720 install=- appimage=yes ai_file=treasureplanetrecomp ai_bytes=25737720 fuse2=no kind=AppImage
 tree-monk dload=209586461 install=- appimage=yes ai_file=tree-monk.real ai_bytes=209586461 fuse2=yes
 tree-todo dload=83151352 install=- appimage=yes ai_file=tree-todo ai_bytes=83151352 fuse2=no
 treeix dload=94845432 install=- appimage=yes ai_file=treeix ai_bytes=94845432 fuse2=no
 treesheets dload=42424824 install=- appimage=yes ai_file=treesheets ai_bytes=42424824 fuse2=no
+trek dload=60017144 install=- appimage=yes ai_file=trek ai_bytes=60017144 fuse2=no kind=AppImage
 trelby dload=52214316 install=- appimage=yes ai_file=trelby ai_bytes=52214316 fuse2=no
 trellis dload=87489016 install=- appimage=yes ai_file=trellis ai_bytes=87489016 fuse2=no
 trellis-card dload=78977528 install=- appimage=yes ai_file=trellis-card ai_bytes=78977528 fuse2=no
@@ -9019,6 +9871,7 @@ trilium dload=191265272 install=- appimage=yes ai_file=trilium ai_bytes=19126527
 trim dload=247280150 install=- appimage=yes ai_file=trim.real ai_bytes=247280150 fuse2=yes
 trinity-desktop dload=108753124 install=- appimage=yes ai_file=trinity-desktop.real ai_bytes=108753124 fuse2=yes
 trinity-launcher dload=190040568 install=- appimage=yes ai_file=trinity-launcher ai_bytes=190040568 fuse2=no
+trio dload=126322507 install=- appimage=yes ai_file=trio.real ai_bytes=126322507 fuse2=yes kind=AppImage
 trip-viewer dload=85506552 install=- appimage=yes ai_file=trip-viewer ai_bytes=85506552 fuse2=no
 trndi dload=4400320 install=- appimage=yes ai_file=trndi.real ai_bytes=4400320 fuse2=yes
 tron dload=121570070 install=- appimage=yes ai_file=tron.real ai_bytes=121570070 fuse2=yes
@@ -9039,11 +9892,13 @@ ttrpg-convert-cli-ui dload=85826040 install=- appimage=yes ai_file=ttrpg-convert
 tts-now dload=139364633 install=- appimage=yes ai_file=tts-now.real ai_bytes=139364633 fuse2=yes
 ttth dload=93635483 install=- appimage=yes ai_file=ttth.real ai_bytes=93635483 fuse2=yes
 tty7 dload=42969592 install=- appimage=yes ai_file=tty7 ai_bytes=42969592 fuse2=no
+ttydrecomp dload=85588472 install=- appimage=yes ai_file=ttydrecomp ai_bytes=85588472 fuse2=no kind=AppImage
 ttyper dload=854949 install=1997833 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
 tube-ultimate-player dload=425564664 install=- appimage=yes ai_file=tube-ultimate-player ai_bytes=425564664 fuse2=no
 tube2go dload=368011768 install=- appimage=yes ai_file=tube2go ai_bytes=368011768 fuse2=no
 tubefast dload=6740472 install=- appimage=yes ai_file=tubefast ai_bytes=6740472 fuse2=no
 tubeglass dload=39385592 install=- appimage=yes ai_file=tubeglass ai_bytes=39385592 fuse2=no
+tubehaus dload=78993912 install=- appimage=yes ai_file=tubehaus ai_bytes=78993912 fuse2=no kind=AppImage
 tucano dload=138600099 install=- appimage=yes ai_file=tucano ai_bytes=138600099 fuse2=no
 tuck dload=335419896 install=- appimage=yes ai_file=tuck ai_bytes=335419896 fuse2=no
 tuck-filemanager dload=47739710 install=- appimage=yes ai_file=tuck-filemanager ai_bytes=47739710 fuse2=no
@@ -9072,6 +9927,7 @@ tusk dload=78686442 install=- appimage=yes ai_file=tusk.real ai_bytes=78686442 f
 tusk-gnome dload=6416888 install=- appimage=yes ai_file=tusk-gnome ai_bytes=6416888 fuse2=no
 tutabridge dload=89532920 install=- appimage=yes ai_file=tutabridge ai_bytes=89532920 fuse2=no
 tutanota dload=150912122 install=- appimage=yes ai_file=tutanota ai_bytes=150912122 fuse2=no
+tux-doctor dload=46709240 install=- appimage=yes ai_file=tux-doctor ai_bytes=46709240 fuse2=no kind=AppImage
 tux-manager dload=29104632 install=- appimage=yes ai_file=tux-manager ai_bytes=29104632 fuse2=no
 tuxfootball dload=35343698 install=- appimage=yes ai_file=tuxfootball ai_bytes=35343698 fuse2=no
 tuxlink dload=168991224 install=- appimage=yes ai_file=tuxlink ai_bytes=168991224 fuse2=no
@@ -9091,6 +9947,7 @@ tweaksophia dload=76356933 install=- appimage=yes ai_file=tweaksophia.real ai_by
 tweet-tray dload=48759259 install=- appimage=yes ai_file=tweet-tray.real ai_bytes=48759259 fuse2=yes
 twetter dload=49788530 install=- appimage=yes ai_file=twetter.real ai_bytes=49788530 fuse2=yes
 twig dload=114378236 install=- appimage=yes ai_file=twig.real ai_bytes=114378236 fuse2=yes
+twimshelf dload=864087882 install=- appimage=yes ai_file=twimshelf.real ai_bytes=864087882 fuse2=yes kind=AppImage
 twindesk dload=153704894 install=- appimage=yes ai_file=twindesk.real ai_bytes=153704894 fuse2=yes
 twinmap-forever dload=160583012 install=- appimage=yes ai_file=twinmap-forever ai_bytes=160583012 fuse2=no
 twinova dload=91048440 install=- appimage=yes ai_file=twinova ai_bytes=91048440 fuse2=no
@@ -9104,7 +9961,9 @@ twitch-retold dload=132202176 install=- appimage=yes ai_file=twitch-retold.real 
 twitch-wrapper dload=63832040 install=- appimage=yes ai_file=twitch-wrapper.real ai_bytes=63832040 fuse2=yes
 tx dload=4273383 install=11049862 appimage=no ai_file=- ai_bytes=- fuse2=no
 txdedit dload=31820280 install=- appimage=yes ai_file=txdedit ai_bytes=31820280 fuse2=no
+tyler-rss dload=90868216 install=- appimage=yes ai_file=tyler-rss ai_bytes=90868216 fuse2=no kind=AppImage
 typability dload=73102528 install=- appimage=yes ai_file=typability.real ai_bytes=73102528 fuse2=yes
+typealoud dload=90601976 install=- appimage=yes ai_file=typealoud ai_bytes=90601976 fuse2=no kind=AppImage
 typefree dload=106400248 install=- appimage=yes ai_file=typefree ai_bytes=106400248 fuse2=no
 typer dload=81639928 install=- appimage=yes ai_file=typer ai_bytes=81639928 fuse2=no
 typewriter-nocturne dload=109313495 install=- appimage=yes ai_file=typewriter-nocturne.real ai_bytes=109313495 fuse2=yes
@@ -9116,6 +9975,7 @@ typst-ide dload=109533688 install=- appimage=yes ai_file=typst-ide ai_bytes=1095
 tysa dload=173799010 install=- appimage=yes ai_file=tysa.real ai_bytes=173799010 fuse2=yes
 tyslin-studio dload=134489872 install=- appimage=yes ai_file=tyslin-studio.real ai_bytes=134489872 fuse2=yes
 tyutool dload=87067128 install=- appimage=yes ai_file=tyutool ai_bytes=87067128 fuse2=no
+tz-ps-conductor dload=642676870 install=- appimage=yes ai_file=tz-ps-conductor.real ai_bytes=642676870 fuse2=yes kind=AppImage
 u-download dload=225118712 install=- appimage=yes ai_file=u-download ai_bytes=225118712 fuse2=no
 u1-filament-automation dload=232740032 install=- appimage=yes ai_file=u1-filament-automation.real ai_bytes=232740032 fuse2=yes
 u2-cht dload=15131840 install=- appimage=yes ai_file=u2-cht.real ai_bytes=15131840 fuse2=yes
@@ -9125,17 +9985,20 @@ uartx dload=27441656 install=- appimage=yes ai_file=uartx ai_bytes=27441656 fuse
 ubiquity dload=124032192 install=- appimage=yes ai_file=ubiquity.real ai_bytes=124032192 fuse2=yes
 ubports-installer dload=135072944 install=- appimage=yes ai_file=ubports-installer.real ai_bytes=135072944 fuse2=yes
 ubuntu-macos-theme dload=194988536 install=- appimage=yes ai_file=ubuntu-macos-theme ai_bytes=194988536 fuse2=no
+uc2 dload=47491576 install=- appimage=yes ai_file=uc2 ai_bytes=47491576 fuse2=no kind=AppImage
 udcalc dload=56052216 install=- appimage=yes ai_file=udcalc ai_bytes=56052216 fuse2=no
 udcap-control dload=101210616 install=- appimage=yes ai_file=udcap-control ai_bytes=101210616 fuse2=no
 udeler-reborn dload=143966163 install=- appimage=yes ai_file=udeler-reborn.real ai_bytes=143966163 fuse2=yes
 uefitool dload=23811608 install=- appimage=yes ai_file=uefitool ai_bytes=23811608 fuse2=no
 ueli dload=217256937 install=- appimage=yes ai_file=ueli.real ai_bytes=217256937 fuse2=yes
 ufc3mons dload=69818872 install=- appimage=yes ai_file=ufc3mons ai_bytes=69818872 fuse2=no
+ugurugu dload=66255352 install=- appimage=yes ai_file=ugurugu ai_bytes=66255352 fuse2=no kind=AppImage
 uhk.agent dload=136063247 install=- appimage=yes ai_file=uhk.agent ai_bytes=136063247 fuse2=no
 uivonim dload=103464199 install=- appimage=yes ai_file=uivonim.real ai_bytes=103464199 fuse2=yes
 ulbox360 dload=14308544 install=- appimage=yes ai_file=ulbox360.real ai_bytes=14308544 fuse2=yes
 ultima5 dload=202188793 install=- appimage=yes ai_file=ultima5.real ai_bytes=202188793 fuse2=yes
 ultimate-discord-selfbot dload=84847096 install=- appimage=yes ai_file=ultimate-discord-selfbot ai_bytes=84847096 fuse2=no
+ultimate-file-manager-pro dload=5888504 install=- appimage=yes ai_file=ultimate-file-manager-pro ai_bytes=5888504 fuse2=no kind=AppImage
 ultimate-nag52-config-app dload=19081720 install=- appimage=yes ai_file=ultimate-nag52-config-app ai_bytes=19081720 fuse2=no
 ultimate-video-tool dload=131717949 install=- appimage=yes ai_file=ultimate-video-tool.real ai_bytes=131717949 fuse2=yes
 ultimate64-manager dload=15935992 install=- appimage=yes ai_file=ultimate64-manager ai_bytes=15935992 fuse2=no
@@ -9157,6 +10020,7 @@ umless dload=15006200 install=- appimage=yes ai_file=umless ai_bytes=15006200 fu
 ums dload=233421304 install=- appimage=yes ai_file=ums ai_bytes=233421304 fuse2=no
 unbagrnd dload=87853560 install=- appimage=yes ai_file=unbagrnd ai_bytes=87853560 fuse2=no
 unbox dload=3831 install=5260 appimage=no ai_file=- ai_bytes=- fuse2=no
+uncentral dload=7051768 install=- appimage=yes ai_file=uncentral ai_bytes=7051768 fuse2=no kind=AppImage
 uncertradio dload=96456219 install=15538 appimage=no ai_file=- ai_bytes=- fuse2=no
 unchained dload=148322808 install=- appimage=yes ai_file=unchained ai_bytes=148322808 fuse2=no
 uncov dload=17994944 install=- appimage=yes ai_file=uncov.real ai_bytes=17994944 fuse2=yes
@@ -9167,6 +10031,7 @@ underworld-exhumed dload=3267064 install=- appimage=yes ai_file=underworld-exhum
 unecm dload=1255928 install=- appimage=yes ai_file=unecm ai_bytes=1255928 fuse2=no
 unetbootin dload=5373532 install=5389069 appimage=no ai_file=- ai_bytes=- fuse2=no
 unfocus dload=83823096 install=- appimage=yes ai_file=unfocus ai_bytes=83823096 fuse2=no
+unfour dload=121473528 install=- appimage=yes ai_file=unfour ai_bytes=121473528 fuse2=no kind=AppImage
 ungoogled-chromium dload=221424120 install=- appimage=yes ai_file=ungoogled-chromium ai_bytes=221424120 fuse2=no
 uni-switch dload=101837304 install=- appimage=yes ai_file=uni-switch ai_bytes=101837304 fuse2=no
 uniclipboard dload=110434808 install=- appimage=yes ai_file=uniclipboard ai_bytes=110434808 fuse2=no
@@ -9183,6 +10048,7 @@ unissh dload=110324216 install=- appimage=yes ai_file=unissh ai_bytes=110324216 
 unitctrl dload=36076024 install=- appimage=yes ai_file=unitctrl ai_bytes=36076024 fuse2=no
 unity dload=327431360 install=- appimage=yes ai_file=unity.real ai_bytes=327431360 fuse2=yes
 unityhub dload=206640636 install=- appimage=yes ai_file=unityhub ai_bytes=206640636 fuse2=no
+unityversioncontrol dload=334718557 install=- appimage=yes ai_file=unityversioncontrol.real ai_bytes=334718557 fuse2=yes kind=AppImage
 universal-session-viewer dload=115341442 install=- appimage=yes ai_file=universal-session-viewer.real ai_bytes=115341442 fuse2=yes
 universial-file-converter dload=138258676 install=- appimage=yes ai_file=universial-file-converter.real ai_bytes=138258676 fuse2=yes
 university-helper dload=134855160 install=- appimage=yes ai_file=university-helper ai_bytes=134855160 fuse2=no
@@ -9192,6 +10058,7 @@ unlimotion dload=60363968 install=- appimage=yes ai_file=unlimotion.real ai_byte
 unlocr dload=78715384 install=- appimage=yes ai_file=unlocr ai_bytes=78715384 fuse2=no
 unnamed-sdvx-clone dload=48595356 install=- appimage=yes ai_file=unnamed-sdvx-clone ai_bytes=48595356 fuse2=no
 unofficial-homestuck-collection dload=148319839 install=- appimage=yes ai_file=unofficial-homestuck-collection.real ai_bytes=148319839 fuse2=yes
+unr dload=9914872 install=- appimage=yes ai_file=unr ai_bytes=9914872 fuse2=no kind=AppImage
 unreal-ng dload=148371960 install=- appimage=yes ai_file=unreal-ng ai_bytes=148371960 fuse2=no
 unrealeasypackage dload=84732408 install=- appimage=yes ai_file=unrealeasypackage ai_bytes=84732408 fuse2=no
 unreallauncher dload=124367460 install=- appimage=yes ai_file=unreallauncher.real ai_bytes=124367460 fuse2=yes
@@ -9223,6 +10090,7 @@ usagedeck dload=90016248 install=- appimage=yes ai_file=usagedeck ai_bytes=90016
 usbsid-configtool dload=46557688 install=- appimage=yes ai_file=usbsid-configtool ai_bytes=46557688 fuse2=no
 usdx dload=74678784 install=- appimage=yes ai_file=usdx.real ai_bytes=74678784 fuse2=yes
 usg dload=70523384 install=- appimage=yes ai_file=usg ai_bytes=70523384 fuse2=no
+usque dload=41740792 install=- appimage=yes ai_file=usque ai_bytes=41740792 fuse2=no kind=AppImage
 utool dload=82369016 install=- appimage=yes ai_file=utool ai_bytes=82369016 fuse2=no
 utsuwa dload=152635896 install=- appimage=yes ai_file=utsuwa ai_bytes=152635896 fuse2=no
 uv dload=18933118 install=45160309 appimage=no ai_file=- ai_bytes=- fuse2=no
@@ -9241,6 +10109,7 @@ vacs dload=102210040 install=- appimage=yes ai_file=vacs ai_bytes=102210040 fuse
 vacuumtube dload=120356549 install=- appimage=yes ai_file=vacuumtube ai_bytes=120356549 fuse2=no
 vail-zoomer dload=83159544 install=- appimage=yes ai_file=vail-zoomer ai_bytes=83159544 fuse2=no
 vailabel-studio dload=96864760 install=- appimage=yes ai_file=vailabel-studio ai_bytes=96864760 fuse2=no
+vajra dload=104933880 install=- appimage=yes ai_file=vajra ai_bytes=104933880 fuse2=no kind=AppImage
 valen dload=321448440 install=- appimage=yes ai_file=valen ai_bytes=321448440 fuse2=no
 valeronoi dload=33921528 install=- appimage=yes ai_file=valeronoi ai_bytes=33921528 fuse2=no
 vandalhearts-pcport dload=9488888 install=- appimage=yes ai_file=vandalhearts-pcport ai_bytes=9488888 fuse2=no
@@ -9258,6 +10127,7 @@ vars dload=151851361 install=- appimage=yes ai_file=vars.real ai_bytes=151851361
 varve dload=166156792 install=- appimage=yes ai_file=varve ai_bytes=166156792 fuse2=no
 vasya-go-to-home dload=27204088 install=- appimage=yes ai_file=vasya-go-to-home ai_bytes=27204088 fuse2=no
 vaulted-money dload=156008597 install=- appimage=yes ai_file=vaulted-money.real ai_bytes=156008597 fuse2=yes
+vaultime dload=94198264 install=- appimage=yes ai_file=vaultime ai_bytes=94198264 fuse2=no kind=AppImage
 vaultite dload=226765379 install=- appimage=yes ai_file=vaultite ai_bytes=226765379 fuse2=no
 vaultsync dload=51619008 install=- appimage=yes ai_file=vaultsync.real ai_bytes=51619008 fuse2=yes
 vayu dload=148200758 install=- appimage=yes ai_file=vayu.real ai_bytes=148200758 fuse2=yes
@@ -9278,10 +10148,12 @@ ve-foundry-client dload=119106946 install=- appimage=yes ai_file=ve-foundry-clie
 vease dload=551684841 install=- appimage=yes ai_file=vease.real ai_bytes=551684841 fuse2=yes
 vechain dload=57687517 install=- appimage=yes ai_file=vechain.real ai_bytes=57687517 fuse2=yes
 vectile dload=93759992 install=- appimage=yes ai_file=vectile ai_bytes=93759992 fuse2=no
+vecto dload=345434616 install=- appimage=yes ai_file=vecto ai_bytes=345434616 fuse2=no kind=AppImage
 vector dload=136374776 install=- appimage=yes ai_file=vector ai_bytes=136374776 fuse2=no
 vectorcraft dload=214759928 install=- appimage=yes ai_file=vectorcraft ai_bytes=214759928 fuse2=no
 ved dload=7206080 install=- appimage=yes ai_file=ved.real ai_bytes=7206080 fuse2=yes
 veditor dload=131238324 install=- appimage=yes ai_file=veditor.real ai_bytes=131238324 fuse2=yes
+veeco dload=133387522 install=- appimage=yes ai_file=veeco.real ai_bytes=133387522 fuse2=yes kind=AppImage
 vega-desktop dload=249842168 install=- appimage=yes ai_file=vega-desktop ai_bytes=249842168 fuse2=no
 vegeta dload=4309032 install=10962482 appimage=no ai_file=- ai_bytes=- fuse2=no
 vegha dload=85641720 install=- appimage=yes ai_file=vegha ai_bytes=85641720 fuse2=no
@@ -9290,6 +10162,7 @@ veil dload=83139064 install=- appimage=yes ai_file=veil ai_bytes=83139064 fuse2=
 vela dload=243193886 install=- appimage=yes ai_file=vela.real ai_bytes=243193886 fuse2=yes
 velashell dload=101505528 install=- appimage=yes ai_file=velashell ai_bytes=101505528 fuse2=no
 veld dload=127597598 install=- appimage=yes ai_file=veld.real ai_bytes=127597598 fuse2=yes
+veldra-mesh dload=109435384 install=- appimage=yes ai_file=veldra-mesh ai_bytes=109435384 fuse2=no kind=AppImage
 vellium dload=159135920 install=- appimage=yes ai_file=vellium.real ai_bytes=159135920 fuse2=yes
 vellora dload=35080696 install=- appimage=yes ai_file=vellora ai_bytes=35080696 fuse2=no
 vellum dload=93690360 install=- appimage=yes ai_file=vellum ai_bytes=93690360 fuse2=no
@@ -9333,7 +10206,9 @@ vesktop dload=119450044 install=- appimage=yes ai_file=vesktop ai_bytes=11945004
 vespera dload=43006456 install=- appimage=yes ai_file=vespera ai_bytes=43006456 fuse2=no
 vessel-browser dload=135875917 install=- appimage=yes ai_file=vessel-browser.real ai_bytes=135875917 fuse2=yes
 veyamux dload=116320760 install=- appimage=yes ai_file=veyamux ai_bytes=116320760 fuse2=no
+veydan-space dload=147589624 install=- appimage=yes ai_file=veydan-space ai_bytes=147589624 fuse2=no kind=AppImage
 veyndesk dload=85903864 install=- appimage=yes ai_file=veyndesk ai_bytes=85903864 fuse2=no
+veyra dload=99871563 install=- appimage=yes ai_file=veyra.real ai_bytes=99871563 fuse2=yes kind=AppImage
 vfinder dload=143292920 install=- appimage=yes ai_file=vfinder ai_bytes=143292920 fuse2=no
 vgmtrans dload=28714176 install=- appimage=yes ai_file=vgmtrans.real ai_bytes=28714176 fuse2=yes
 vhs dload=9474207 install=23843132 appimage=no ai_file=- ai_bytes=- fuse2=no
@@ -9348,6 +10223,7 @@ vibe-shot dload=127109466 install=- appimage=yes ai_file=vibe-shot.real ai_bytes
 vibe-station dload=107805176 install=- appimage=yes ai_file=vibe-station ai_bytes=107805176 fuse2=no
 vibe-tree dload=127122292 install=- appimage=yes ai_file=vibe-tree.real ai_bytes=127122292 fuse2=yes
 vibe-typer dload=104126968 install=- appimage=yes ai_file=vibe-typer ai_bytes=104126968 fuse2=no
+vibe-usage dload=126823016 install=- appimage=yes ai_file=vibe-usage.real ai_bytes=126823016 fuse2=yes kind=AppImage
 vibe3d dload=21828800 install=- appimage=yes ai_file=vibe3d.real ai_bytes=21828800 fuse2=yes
 vibearound dload=103868920 install=- appimage=yes ai_file=vibearound ai_bytes=103868920 fuse2=no
 vibebasic dload=86903288 install=- appimage=yes ai_file=vibebasic ai_bytes=86903288 fuse2=no
@@ -9370,6 +10246,7 @@ vice dload=37654615 install=- appimage=yes ai_file=vice ai_bytes=37654615 fuse2=
 vicelauncher dload=1202680 install=- appimage=yes ai_file=vicelauncher ai_bytes=1202680 fuse2=no
 vici dload=128007827 install=- appimage=yes ai_file=vici.real ai_bytes=128007827 fuse2=yes
 vicinae dload=129636856 install=- appimage=yes ai_file=vicinae ai_bytes=129636856 fuse2=no
+victory-launcher dload=8288760 install=- appimage=yes ai_file=victory-launcher ai_bytes=8288760 fuse2=no kind=AppImage
 vicu dload=143874059 install=- appimage=yes ai_file=vicu ai_bytes=143874059 fuse2=no
 vicut dload=4703240 install=4711677 appimage=no ai_file=- ai_bytes=- fuse2=no
 vid-translate dload=103291384 install=- appimage=yes ai_file=vid-translate ai_bytes=103291384 fuse2=no
@@ -9379,11 +10256,13 @@ vidcord dload=3327975 install=20883 appimage=no ai_file=- ai_bytes=- fuse2=no
 vidcutter dload=158535656 install=- appimage=yes ai_file=vidcutter.real ai_bytes=158535656 fuse2=yes
 viddy dload=3623684 install=20892 appimage=no ai_file=- ai_bytes=- fuse2=no
 video-cut dload=205380088 install=- appimage=yes ai_file=video-cut ai_bytes=205380088 fuse2=no
+video-fetch dload=198466040 install=- appimage=yes ai_file=video-fetch ai_bytes=198466040 fuse2=no kind=AppImage
 video-helper dload=378715368 install=- appimage=yes ai_file=video-helper.real ai_bytes=378715368 fuse2=yes
 video-hub dload=176414743 install=- appimage=yes ai_file=video-hub.real ai_bytes=176414743 fuse2=yes
 video-trimmer dload=109942373 install=- appimage=yes ai_file=video-trimmer ai_bytes=109942373 fuse2=no
 video-uniquifier dload=307705024 install=- appimage=yes ai_file=video-uniquifier.real ai_bytes=307705024 fuse2=yes
 video2x dload=231232704 install=- appimage=yes ai_file=video2x.real ai_bytes=231232704 fuse2=yes
+videocull dload=144329012 install=- appimage=yes ai_file=videocull ai_bytes=144329012 fuse2=no kind=AppImage
 videojanai dload=159881720 install=- appimage=yes ai_file=videojanai ai_bytes=159881720 fuse2=no
 videomass dload=196293824 install=- appimage=yes ai_file=videomass.real ai_bytes=196293824 fuse2=yes
 videoswarm dload=123168451 install=- appimage=yes ai_file=videoswarm.real ai_bytes=123168451 fuse2=yes
@@ -9422,7 +10301,9 @@ virtualtabletop dload=68946424 install=- appimage=yes ai_file=virtualtabletop ai
 vis dload=85273080 install=- appimage=yes ai_file=vis ai_bytes=85273080 fuse2=no
 visigit dload=220290755 install=- appimage=yes ai_file=visigit.real ai_bytes=220290755 fuse2=yes
 visigrid dload=46494912 install=- appimage=yes ai_file=visigrid.real ai_bytes=46494912 fuse2=yes
+vision dload=121620984 install=- appimage=yes ai_file=vision ai_bytes=121620984 fuse2=no kind=AppImage
 vision-export-studio dload=83622392 install=- appimage=yes ai_file=vision-export-studio ai_bytes=83622392 fuse2=no
+visionmpv dload=122755576 install=- appimage=yes ai_file=visionmpv ai_bytes=122755576 fuse2=no kind=AppImage
 visipics dload=219869584 install=- appimage=yes ai_file=visipics ai_bytes=219869584 fuse2=no
 visual-define-xml-editor dload=89652212 install=- appimage=yes ai_file=visual-define-xml-editor.real ai_bytes=89652212 fuse2=yes
 visual-lvm dload=6261240 install=- appimage=yes ai_file=visual-lvm ai_bytes=6261240 fuse2=no
@@ -9435,6 +10316,7 @@ visualhub dload=14341312 install=- appimage=yes ai_file=visualhub.real ai_bytes=
 visualmark-studio dload=171868062 install=- appimage=yes ai_file=visualmark-studio.real ai_bytes=171868062 fuse2=yes
 vita3k dload=90902594 install=- appimage=yes ai_file=vita3k ai_bytes=90902594 fuse2=no
 vitaeum-ac dload=12413432 install=- appimage=yes ai_file=vitaeum-ac ai_bytes=12413432 fuse2=no
+vitasharp dload=93223416 install=- appimage=yes ai_file=vitasharp ai_bytes=93223416 fuse2=no kind=AppImage
 vitathemecreator dload=151407096 install=- appimage=yes ai_file=vitathemecreator ai_bytes=151407096 fuse2=no
 vitomu dload=99653696 install=- appimage=yes ai_file=vitomu.real ai_bytes=99653696 fuse2=yes
 viu dload=4627056 install=4634603 appimage=no ai_file=- ai_bytes=- fuse2=no
@@ -9451,6 +10333,113 @@ vk-desktop dload=82499792 install=- appimage=yes ai_file=vk-desktop.real ai_byte
 vk-fast dload=15723000 install=- appimage=yes ai_file=vk-fast ai_bytes=15723000 fuse2=no
 vk-music-fs dload=3544256 install=- appimage=yes ai_file=vk-music-fs.real ai_bytes=3544256 fuse2=yes
 vkdt dload=12855800 install=- appimage=yes ai_file=vkdt ai_bytes=12855800 fuse2=no
+vkn dload=173684661 install=- appimage=yes ai_file=vkn.real ai_bytes=173684661 fuse2=yes kind=AppImage
+vkomic dload=7650762 install=7687214 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+vkquake dload=15682040 install=- appimage=yes ai_file=vkquake ai_bytes=15682040 fuse2=no kind=AppImage
+vkrt dload=111794680 install=- appimage=yes ai_file=vkrt ai_bytes=111794680 fuse2=no kind=AppImage
+vlc dload=150620664 install=- appimage=yes ai_file=vlc ai_bytes=150620664 fuse2=no kind=AppImage
+vlc-git dload=181344760 install=- appimage=yes ai_file=vlc-git ai_bytes=181344760 fuse2=no kind=AppImage
+vlc-redesign dload=176032248 install=- appimage=yes ai_file=vlc-redesign ai_bytes=176032248 fuse2=no kind=AppImage
+vlcmediaplayerv2 dload=119634424 install=- appimage=yes ai_file=vlcmediaplayerv2 ai_bytes=119634424 fuse2=no kind=AppImage
+vleapp dload=53922296 install=- appimage=yes ai_file=vleapp ai_bytes=53922296 fuse2=no kind=AppImage
+vltn-tone-studio dload=234984256 install=- appimage=yes ai_file=vltn-tone-studio.real ai_bytes=234984256 fuse2=yes kind=AppImage
+vm-curator dload=2344128 install=- appimage=yes ai_file=vm-curator.real ai_bytes=2344128 fuse2=yes kind=AppImage
+vmix-utility dload=88316408 install=- appimage=yes ai_file=vmix-utility ai_bytes=88316408 fuse2=no kind=AppImage
+vn dload=900723101 install=- appimage=yes ai_file=vn ai_bytes=900723101 fuse2=no kind=AppImage
+vnote dload=238307832 install=- appimage=yes ai_file=vnote ai_bytes=238307832 fuse2=no kind=AppImage
+vocabmaster dload=295940392 install=- appimage=yes ai_file=vocabmaster.real ai_bytes=295940392 fuse2=yes kind=AppImage
+vocabsieve dload=199821816 install=- appimage=yes ai_file=vocabsieve ai_bytes=199821816 fuse2=no kind=AppImage
+vocal-teleprompter dload=133052920 install=- appimage=yes ai_file=vocal-teleprompter ai_bytes=133052920 fuse2=no kind=AppImage
+vocalinux dload=110553592 install=- appimage=yes ai_file=vocalinux ai_bytes=110553592 fuse2=no kind=AppImage
+vocap dload=98780207 install=- appimage=yes ai_file=vocap.real ai_bytes=98780207 fuse2=yes kind=AppImage
+vocript dload=128633336 install=- appimage=yes ai_file=vocript ai_bytes=128633336 fuse2=no kind=AppImage
+vodka dload=247192056 install=- appimage=yes ai_file=vodka ai_bytes=247192056 fuse2=no kind=AppImage
+voice-chat-minecraft-pc-vcmc dload=23622848 install=- appimage=yes ai_file=voice-chat-minecraft-pc-vcmc.real ai_bytes=23622848 fuse2=yes kind=AppImage
+voice-prompt dload=92912120 install=- appimage=yes ai_file=voice-prompt ai_bytes=92912120 fuse2=no kind=AppImage
+voice-to-text dload=90364408 install=- appimage=yes ai_file=voice-to-text ai_bytes=90364408 fuse2=no kind=AppImage
+voice-transcriber dload=1136663072 install=- appimage=yes ai_file=voice-transcriber ai_bytes=1136663072 fuse2=no kind=AppImage
+voiceai dload=96999928 install=- appimage=yes ai_file=voiceai ai_bytes=96999928 fuse2=no kind=AppImage
+voicebox dload=831195640 install=- appimage=yes ai_file=voicebox ai_bytes=831195640 fuse2=no kind=AppImage
+voicecut dload=151140856 install=- appimage=yes ai_file=voicecut ai_bytes=151140856 fuse2=no kind=AppImage
+voiceflow dload=910440952 install=- appimage=yes ai_file=voiceflow ai_bytes=910440952 fuse2=no kind=AppImage
+voicekey dload=163368359 install=- appimage=yes ai_file=voicekey.real ai_bytes=163368359 fuse2=yes kind=AppImage
+voiceolator dload=40217080 install=- appimage=yes ai_file=voiceolator ai_bytes=40217080 fuse2=no kind=AppImage
+voicestudio dload=198463975 install=- appimage=yes ai_file=voicestudio ai_bytes=198463975 fuse2=no kind=AppImage
+voicetransleter-v2 dload=344790970 install=- appimage=yes ai_file=voicetransleter-v2.real ai_bytes=344790970 fuse2=yes kind=AppImage
+voicetransleter-v3 dload=330429368 install=- appimage=yes ai_file=voicetransleter-v3.real ai_bytes=330429368 fuse2=yes kind=AppImage
+voicevox dload=1073741824 install=- appimage=yes ai_file=voicevox ai_bytes=115303201 fuse2=no kind=AppImage
+voiden dload=144584470 install=- appimage=yes ai_file=voiden.real ai_bytes=144584470 fuse2=yes kind=AppImage
+voidsprite dload=30407160 install=- appimage=yes ai_file=voidsprite ai_bytes=30407160 fuse2=no kind=AppImage
+voidstrap dload=109754872 install=- appimage=yes ai_file=voidstrap ai_bytes=109754872 fuse2=no kind=AppImage
+voidwriter dload=80927224 install=- appimage=yes ai_file=voidwriter ai_bytes=80927224 fuse2=no kind=AppImage
+vokoscreenng dload=205123998 install=- appimage=yes ai_file=vokoscreenng ai_bytes=205123998 fuse2=no kind=AppImage
+voktty dload=125409784 install=- appimage=yes ai_file=voktty ai_bytes=125409784 fuse2=no kind=AppImage
+volaris dload=85345472 install=- appimage=yes ai_file=volaris.real ai_bytes=85345472 fuse2=yes kind=AppImage
+volcasm dload=19085816 install=- appimage=yes ai_file=volcasm ai_bytes=19085816 fuse2=no kind=AppImage
+volt dload=110205432 install=- appimage=yes ai_file=volt ai_bytes=110205432 fuse2=no kind=AppImage
+voltip dload=123771384 install=- appimage=yes ai_file=voltip ai_bytes=123771384 fuse2=no kind=AppImage
+voltius dload=105273848 install=- appimage=yes ai_file=voltius ai_bytes=105273848 fuse2=no kind=AppImage
+volum dload=107784696 install=- appimage=yes ai_file=volum ai_bytes=107784696 fuse2=no kind=AppImage
+volyx-lens dload=172400490 install=- appimage=yes ai_file=volyx-lens.real ai_bytes=172400490 fuse2=yes kind=AppImage
+voquill dload=111798776 install=- appimage=yes ai_file=voquill ai_bytes=111798776 fuse2=no kind=AppImage
+vorn dload=46021112 install=- appimage=yes ai_file=vorn ai_bytes=46021112 fuse2=no kind=AppImage
+vortex-linux dload=492610752 install=- appimage=yes ai_file=vortex-linux.real ai_bytes=492610752 fuse2=yes kind=AppImage
+vorynth dload=158271992 install=- appimage=yes ai_file=vorynth ai_bytes=158271992 fuse2=no kind=AppImage
+vosub dload=86043128 install=- appimage=yes ai_file=vosub ai_bytes=86043128 fuse2=no kind=AppImage
+vovis dload=93190648 install=- appimage=yes ai_file=vovis ai_bytes=93190648 fuse2=no kind=AppImage
+vox-obscurus dload=53750264 install=- appimage=yes ai_file=vox-obscurus ai_bytes=53750264 fuse2=no kind=AppImage
+voxa dload=121597856 install=- appimage=yes ai_file=voxa.real ai_bytes=121597856 fuse2=yes kind=AppImage
+voxalocal dload=134461944 install=- appimage=yes ai_file=voxalocal ai_bytes=134461944 fuse2=no kind=AppImage
+voxarium dload=142375621 install=- appimage=yes ai_file=voxarium.real ai_bytes=142375621 fuse2=yes kind=AppImage
+voxbento-local dload=129026552 install=- appimage=yes ai_file=voxbento-local ai_bytes=129026552 fuse2=no kind=AppImage
+voxctrl dload=904 install=21963 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+voxelxclient dload=202480455 install=- appimage=yes ai_file=voxelxclient.real ai_bytes=202480455 fuse2=yes kind=AppImage
+voxtulateclient dload=74913017 install=- appimage=yes ai_file=voxtulateclient.real ai_bytes=74913017 fuse2=yes kind=AppImage
+voyageai-cli dload=118474808 install=- appimage=yes ai_file=voyageai-cli.real ai_bytes=118474808 fuse2=yes kind=AppImage
+voyager dload=98068984 install=- appimage=yes ai_file=voyager ai_bytes=98068984 fuse2=no kind=AppImage
+vpaint dload=30654504 install=- appimage=yes ai_file=vpaint.real ai_bytes=30654504 fuse2=yes kind=AppImage
+vpkmerge dload=79206904 install=- appimage=yes ai_file=vpkmerge ai_bytes=79206904 fuse2=no kind=AppImage
+vpn-parser dload=12347896 install=- appimage=yes ai_file=vpn-parser ai_bytes=12347896 fuse2=no kind=AppImage
+vpnrouter dload=67672568 install=- appimage=yes ai_file=vpnrouter ai_bytes=67672568 fuse2=no kind=AppImage
+vproxy dload=12347896 install=- appimage=yes ai_file=vproxy ai_bytes=12347896 fuse2=no kind=AppImage
+vr-wakerhd dload=65423864 install=- appimage=yes ai_file=vr-wakerhd ai_bytes=65423864 fuse2=no kind=AppImage
+vrc-avatar-explorer dload=121530872 install=- appimage=yes ai_file=vrc-avatar-explorer ai_bytes=121530872 fuse2=no kind=AppImage
+vrcd dload=125306328 install=- appimage=yes ai_file=vrcd.real ai_bytes=125306328 fuse2=yes kind=AppImage
+vrcft-avalonia dload=65869426 install=- appimage=yes ai_file=vrcft-avalonia ai_bytes=65869426 fuse2=no kind=AppImage
+vrchat-livetranslate dload=41998840 install=- appimage=yes ai_file=vrchat-livetranslate ai_bytes=41998840 fuse2=no kind=AppImage
+vrchat-photo-uploader dload=85858808 install=- appimage=yes ai_file=vrchat-photo-uploader ai_bytes=85858808 fuse2=no kind=AppImage
+vrchat-scanner dload=92648640 install=- appimage=yes ai_file=vrchat-scanner.real ai_bytes=92648640 fuse2=yes kind=AppImage
+vrcnext dload=74185208 install=- appimage=yes ai_file=vrcnext ai_bytes=74185208 fuse2=no kind=AppImage
+vrcpulse dload=85744120 install=- appimage=yes ai_file=vrcpulse ai_bytes=85744120 fuse2=no kind=AppImage
+vrcs dload=97528312 install=- appimage=yes ai_file=vrcs ai_bytes=97528312 fuse2=no kind=AppImage
+vrcx dload=188137461 install=- appimage=yes ai_file=vrcx ai_bytes=188137461 fuse2=no kind=AppImage
+vrcx-0 dload=96901624 install=- appimage=yes ai_file=vrcx-0 ai_bytes=96901624 fuse2=no kind=AppImage
+vrest-ng dload=133752304 install=- appimage=yes ai_file=vrest-ng.real ai_bytes=133752304 fuse2=yes kind=AppImage
+vs-modsupdater-v2 dload=33704440 install=- appimage=yes ai_file=vs-modsupdater-v2 ai_bytes=33704440 fuse2=no kind=AppImage
+vscode dload=335112696 install=- appimage=yes ai_file=vscode ai_bytes=335112696 fuse2=no kind=AppImage
+vscode-ternimal dload=114110576 install=- appimage=yes ai_file=vscode-ternimal.real ai_bytes=114110576 fuse2=yes kind=AppImage
+vscodium dload=194749973 install=- appimage=yes ai_file=vscodium ai_bytes=194749973 fuse2=no kind=AppImage
+vsl dload=61319672 install=- appimage=yes ai_file=vsl ai_bytes=61319672 fuse2=no kind=AppImage
+vsrustium dload=226642424 install=- appimage=yes ai_file=vsrustium ai_bytes=226642424 fuse2=no kind=AppImage
+vst-ace dload=54606328 install=- appimage=yes ai_file=vst-ace ai_bytes=54606328 fuse2=no kind=AppImage
+vt dload=8638962 install=15976319 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
+vtm dload=3436692 install=12288899 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+vtubeleaf dload=185588216 install=- appimage=yes ai_file=vtubeleaf ai_bytes=185588216 fuse2=no kind=AppImage
+vtx dload=210536952 install=- appimage=yes ai_file=vtx ai_bytes=210536952 fuse2=no kind=AppImage
+vue-calc dload=56991908 install=- appimage=yes ai_file=vue-calc.real ai_bytes=56991908 fuse2=yes kind=AppImage
+vuerd dload=52880474 install=- appimage=yes ai_file=vuerd.real ai_bytes=52880474 fuse2=yes kind=AppImage
+vulide dload=2394616 install=- appimage=yes ai_file=vulide ai_bytes=2394616 fuse2=no kind=AppImage
+vup dload=16803008 install=- appimage=yes ai_file=vup.real ai_bytes=16803008 fuse2=yes kind=AppImage
+vutronmusic dload=213478672 install=- appimage=yes ai_file=vutronmusic.real ai_bytes=213478672 fuse2=yes kind=AppImage
+vyact dload=262606545 install=- appimage=yes ai_file=vyact.real ai_bytes=262606545 fuse2=yes kind=AppImage
+vypresschat dload=4019902 install=- appimage=yes ai_file=vypresschat ai_bytes=4019902 fuse2=no kind=AppImage
+vysetv dload=109529592 install=- appimage=yes ai_file=vysetv ai_bytes=109529592 fuse2=no kind=AppImage
+vzor dload=129755640 install=- appimage=yes ai_file=vzor ai_bytes=129755640 fuse2=no kind=AppImage
+vzt-flow dload=14175912 install=20895 appimage=no ai_file=- ai_bytes=- fuse2=no kind=other
+w2vgrep dload=3331259 install=3350644 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+wabcut dload=172780024 install=- appimage=yes ai_file=wabcut ai_bytes=172780024 fuse2=no kind=AppImage
+waddamburo dload=83352056 install=- appimage=yes ai_file=waddamburo ai_bytes=83352056 fuse2=no kind=AppImage
+waftmail dload=93800952 install=- appimage=yes ai_file=waftmail ai_bytes=93800952 fuse2=no kind=AppImage
 xenia-canary dload=43006790 install=- appimage=yes ai_file=xenia-canary ai_bytes=43006790 fuse2=no
 xournalpp dload=40549828 install=- appimage=yes ai_file=xournalpp ai_bytes=40549828 fuse2=no kind=AppImage
 zk dload=11082007 install=19434125 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Binary
