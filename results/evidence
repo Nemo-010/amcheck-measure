@@ -479,6 +479,7 @@ appherder MAIN=- NEEDED=- DLOPEN=- BUNDLED=-
 appify MAIN=- NEEDED=- DLOPEN=- BUNDLED=-
 appimage-builder MAIN=bin/bash NEEDED=libc.so.6,libdl.so.2,libtinfo.so.6 DLOPEN=ld-linux-x86-64.so.2 BUNDLED=ld-linux-x86-64.so.2,libc.so.6,libdl.so.2,libtinfo.so.6
 appimage-creator MAIN=- NEEDED=- DLOPEN=- BUNDLED=-
+appimage-vault MAIN=- NEEDED=- DLOPEN=- BUNDLED=-
 appimagecraft MAIN=- NEEDED=- DLOPEN=- BUNDLED=-
 appimagelauncher MAIN=- NEEDED=- DLOPEN=- BUNDLED=-
 appimagelint MAIN=- NEEDED=- DLOPEN=- BUNDLED=-

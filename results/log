@@ -124233,3 +124233,15 @@ GITHUB='yes'
 SITE="oneincase/wallpaperem"
 DURATION=31
 -----------------------------------------------------------------
+APP="appimage-vault"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="metalmike17/appimage-vault"
+DURATION=67
+-----------------------------------------------------------------
+APP="matrix-duo"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="matrix-hardline/matrix-duo"
+DURATION=1877
+-----------------------------------------------------------------

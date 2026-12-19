@@ -486,6 +486,7 @@ appherder dload=14875128 install=- appimage=yes ai_file=appherder ai_bytes=14875
 appify dload=66456056 install=- appimage=yes ai_file=appify ai_bytes=66456056 fuse2=no
 appimage-builder dload=56038592 install=- appimage=yes ai_file=appimage-builder.real ai_bytes=56038592 fuse2=yes
 appimage-creator dload=24863936 install=- appimage=yes ai_file=appimage-creator.real ai_bytes=24863936 fuse2=yes
+appimage-vault dload=185956856 install=- appimage=yes ai_file=appimage-vault ai_bytes=185956856 fuse2=no kind=AppImage
 appimagecraft dload=160745976 install=- appimage=yes ai_file=appimagecraft ai_bytes=160745976 fuse2=no
 appimagelauncher dload=36563448 install=- appimage=yes ai_file=appimagelauncher ai_bytes=36563448 fuse2=no
 appimagelint dload=127007224 install=- appimage=yes ai_file=appimagelint ai_bytes=127007224 fuse2=no
