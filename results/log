@@ -124251,3 +124251,15 @@ GITHUB='yes'
 SITE="matrix-hardline/matrix-duo"
 DURATION=1862
 -----------------------------------------------------------------
+APP="matrix-duo"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="matrix-hardline/matrix-duo"
+DURATION=1883
+-----------------------------------------------------------------
+APP="pg-ai-status"
+APPIMAGE='yes'
+GITHUB='no'
+SITE="https://gitlab.com/kazam0180/pg-ai-status"
+DURATION=52
+-----------------------------------------------------------------

@@ -1219,6 +1219,7 @@ performous opengl=needs_libraries_from_host vulkan=needs_libraries_from_host ope
 permastead opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 persian-typo-desktop opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 personal-agent-watermelon opengl=no vulkan=no opengl_missing=- vulkan_missing=-
+pg-ai-status opengl=no vulkan=no opengl_missing=- vulkan_missing=-
 pgnimbus opengl=needs_libraries_from_host vulkan=needs_libraries_from_host opengl_missing=- vulkan_missing=-
 phantom opengl=yes vulkan=no opengl_missing=- vulkan_missing=-
 phantom-satellite opengl=yes vulkan=no opengl_missing=- vulkan_missing=-

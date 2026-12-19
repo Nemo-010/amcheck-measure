@@ -7188,6 +7188,7 @@ pext dload=102327488 install=- appimage=yes ai_file=pext.real ai_bytes=102327488
 pezmax-go dload=242744432 install=- appimage=yes ai_file=pezmax-go.real ai_bytes=242744432 fuse2=yes kind=AppImage
 pezzhub dload=194808987 install=- appimage=yes ai_file=pezzhub.real ai_bytes=194808987 fuse2=yes kind=AppImage
 pfetch-rs dload=1434512 install=2967736 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
+pg-ai-status dload=10102192 install=- appimage=yes ai_file=pg-ai-status ai_bytes=10102192 fuse2=no kind=AppImage
 pg-tracker dload=172096819 install=- appimage=yes ai_file=pg-tracker.real ai_bytes=172096819 fuse2=yes kind=AppImage
 pget dload=2906571 install=6828768 appimage=no ai_file=- ai_bytes=- fuse2=no kind=Static_Binary
 pgnimbus dload=27789816 install=- appimage=yes ai_file=pgnimbus ai_bytes=27789816 fuse2=no kind=AppImage
