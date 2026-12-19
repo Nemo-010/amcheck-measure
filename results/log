@@ -124245,3 +124245,9 @@ GITHUB='yes'
 SITE="matrix-hardline/matrix-duo"
 DURATION=1877
 -----------------------------------------------------------------
+APP="matrix-duo"
+APPIMAGE='yes'
+GITHUB='yes'
+SITE="matrix-hardline/matrix-duo"
+DURATION=1862
+-----------------------------------------------------------------
